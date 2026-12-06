@@ -1,0 +1,45 @@
+@ba_trebinje|42.5|17.9|ba|Trebinje
+The Red Door|mo||5||||1oz|3kd|o
+Konak kod Danke|mh||2|Jovana R. Deretića 41|89101||1pu|3hv|o
+Apartamenti Jelena|mo|||Vožda Karađorđa bb|||1mn|3bc|o
+Guesthouse Vrelo Oko|mh|||Zasadska 43|89101||1n3|3di|o
+Hotel Apis|h|||Voja Koraća 17|89101||1l9|3il|o
+Hotel Central Park|h||||||1mv|3ff|o
+Hotel Integra|h|||Trg Travunije 1|89101||1mn|3fw|o
+Hotel Leotar|h|||Obala Luke Vukalovića 1|89101||1ml|3gw|o
+Hotel Nar|h|||Republike Srpske 35|89101||1kx|3i9|o
+Hotel Platani|h|||Cvijetni Trg 12|89101||1mp|3fs|o
+Hotel SL Industry|h||||||1ot|3ka|o
+Hotel SL Panorama|h||||||1lj|2zq|o
+Hotel Viv|h||||||1m6|3h9|o
+Humsko|h|||Stari grad|89101||1mo|3gd|o
+Iva apartments|mh||||||1jz|3fw|o
+Jazina Club 1972|h|||Jazina 1|89101||1kx|4o3|o
+Motel San|mo||||||1ms|3hq|o
+Polako|ah|||Vožda Karađorđa 7|89101||1n2|3e1|o
+Sesto Senso|h|||Obala Mića Ljubibratića 3|89101||1mw|3gq|o
+Vila Zlatan|mh||||||18l|224|o
+Vinarija Andjusic|mh|||Dracevo bb Popovo polje Dracevo|89000||2qu|19v|o
+Apartman Nadja|ap||2|Преображенска 8|89101||1m4|3fz|mo
+Forest Relax|ap||2|Dobrovoljačka 9|89101||1o4|3f6|mo
+Tamara Vinogradi|ap||2|Јефта Дедијера 1|89101||1pl|3h3|mo
+Apartman Nikolić|ap||||||1q5|3hu|mo
+Apartmani Sladjo|ap||||||1mk|3cp|mo
+Apartment Vukojević|ap|||Vojvode Sinđelića 11|89101||1l4|3j1|mo
+Chalet (nom non renseigné)|ch||||||1mp|3g6|mo
+Chalet (nom non renseigné)|ch||||||ze|4fg|mo
+Chalet (nom non renseigné)|ch||||||xw|4is|mo
+Chalet (nom non renseigné)|ch||||||xw|4jm|mo
+Chalet (nom non renseigné)|ch||||||zq|4i3|mo
+Chalet (nom non renseigné)|ch||||||yr|4gl|mo
+Chalet (nom non renseigné)|ch||||||yg|4g7|mo
+Chalet (nom non renseigné)|ch||||||y3|4gg|mo
+Chalet (nom non renseigné)|ch||||||xr|4g3|mo
+Chalet (nom non renseigné)|ch||||||x8|4gv|mo
+Chalet (nom non renseigné)|ch||||||z2|4hj|mo
+Chalet (nom non renseigné)|ch||||||z0|4id|mo
+Chalet (nom non renseigné)|ch||||||wt|4m8|mo
+City Apartmets Trebinje|ap||||||1mw|3dp|mo
+Lea apartmani|ap|||Republike Srpske|||1ky|3id|mo
+Villa Marija|ap|||Svetosavska 21|||1ls|3fv|mo
+Апартман Космај|ap||||||1n6|3ep|mo

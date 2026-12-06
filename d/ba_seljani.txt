@@ -1,0 +1,18 @@
+@ba_seljani|43.5|17.6|ba|Seljani
+Maksumić|mo||27||||19r|1au|o
+Hotel Oaza|h|3|12|Maršala Tita 69|||16e|2sy|o
+Musafir|ah||3|Hadžizulfikara|||15i|2sk|o
+Apartments and rooms MN|mh||||||15l|2sn|o
+Garden City|h||||||12x|2ur|o
+Hostel Stećak|ah||||||17m|2sk|o
+Hotel Jablanica|h|4||Zeljeznika 7|||18t|195|o
+Hotel Konak|h||||||15v|2sm|o
+Motel Konjic|mo||||||17l|2pc|o
+Orahovica|h||||||1cb|2ex|o
+Palma|mo||||||1fe|27g|o
+S&R Hostel|mh||||||1bo|2fx|o
+Appartement touristique (nom non renseigné)|ap||||||1fn|25g|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||y7|2u3|mo
+Motel (nom non renseigné)|mo||||||18i|18v|mo
+Royal Terrace|ap||||||1fp|25b|mo
+Spago Apartment|ap|||Čelebići 20|88404||1ey|2bt|mo

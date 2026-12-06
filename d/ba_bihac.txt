@@ -1,0 +1,27 @@
+@ba_bihac|44.6|15.7|ba|Bihać
+Ada-M|mo||9|Husrefa Redžića|77000||1ns|1c6|o
+Kuća Delić|mh||3||||14u|1ti|o
+Iapodian Treehouse|mh||1||||14y|1tl|o
+Apartment Magnolija|mh||||||1op|197|o
+Avlija|mo||||||1ns|1b7|o
+Guest House Centar|mh||||||1o4|1b8|o
+Hotel Emporium|h|||Dr. Irfana Ljubijankića 90|77000||1pd|17w|o
+Hotel Opal|h||||||1ov|1bc|o
+Hotel Park|h||||||1n0|1b3|o
+Hotel Paviljon|h||||||1n8|1bk|o
+Irish Hotel|h||||||1mc|1a1|o
+Konak Kod Hame|h|||Grabeška 11|||1n8|1gk|o
+Konak na Uni|mo|||Husrefa Redžića 3|77000||1nt|1c4|o
+Motel Rekić|h|||Ribarska 1|77000||1py|178|o
+Motel Rio Mare|mo|||Jablanska bb|77000||1t3|1ed|o
+Neron Turistički centar|ah||||||122|1pz|o
+Prenoćište Kolibrić|ah|||Franjevačka 6|77000||1ld|18i|o
+Una Rosa|ah|||Krupska 28|||1og|1bh|o
+Villa Una|mo||||||1nj|1cy|o
+Apartman Family|ap||||||1kx|18d|mo
+Apartmani Aman|ap|||Dobrih Bošnjana|77000||1nm|18c|mo
+Apartments Aida|ap|||Dr. Irfana Ljubijankića 62|77000||1ox|19d|mo
+Luxury apartments OENEUS|ap||||||14b|1tu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bihaćkih branilaca 70|||1o3|1ed|mo
+Mila Holiday Home|ap||||||13u|1pb|mo
+Natura Art|ap|||Kućerine|||113|1qy|mo

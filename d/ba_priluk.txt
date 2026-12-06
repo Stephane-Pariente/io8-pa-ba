@@ -1,0 +1,8 @@
+@ba_priluk|44.3|18.3|ba|Priluk
+Hostel Zenit|ah||||||1lo|1kf|o
+Hotel Svatovac|h||||||1ay|1ca|o
+Robinson|h||||||1lh|1k2|o
+Senad od Bosne|h||||||1l4|1l1|o
+Vezira Sobe|h||||||1lh|1ke|o
+Motel (nom non renseigné)|mo||||||1ct|1be|mo
+Villa MULTI|ap|||Priluk|75275||1dn|1rv|mo

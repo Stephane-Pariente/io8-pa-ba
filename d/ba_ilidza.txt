@@ -1,0 +1,20 @@
+@ba_ilidza|43.6|18.1|ba|Ilidža
+Dar Zayed Vacation Hotel|h|5|6|Uglješe Uzelca|||1yd|1h3|o
+Banja Therme Ilidža complex|h||||||1qv|1le|o
+Crystal|h||||||1ql|1l8|o
+Hotel Austria|h||||||1qu|1l3|o
+Hotel Bosna|h||||||1qz|1l1|o
+Hotel Bosna 1|h||||||1s8|1ma|o
+Hotel Elegance|h|3|||||1sp|1kq|o
+Hotel Hercegovina|h||||||1qr|1lf|o
+Hotel Hills|h|||Butmirska cesta 18|71210||1r0|1n8|o
+Hotel Hollywood|h|||Dr. Mustafe Pintola 23|71000||1ro|1m2|o
+Hotel Terme|h||||||1r1|1lp|o
+Hotel Terme main building|h||||||1r2|1ln|o
+Malak Regency Hotel|h|||Hrasnička cesta|71210||1q1|1m3|o
+Spajalica|ah||||||1r6|1kw|o
+Vikend kuća|mh||||||26n|1ip|o
+Hôtel (nom non renseigné)|h||||||1qo|1ko|mo
+Hôtel (nom non renseigné)|h||||||1qq|1ld|mo
+Hôtel (nom non renseigné)|h||||||1r4|1lk|mo
+Motel (nom non renseigné)|mo||||||1jg|1n0|mo

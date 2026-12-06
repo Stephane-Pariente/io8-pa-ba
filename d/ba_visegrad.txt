@@ -1,0 +1,33 @@
+@ba_visegrad|43.6|19.0|ba|Višegrad
+Pansion Jelena|mh||3|Mihajla Pupina 10|73240||1h5|27a|o
+Andrićev konak|h|||Trg palih boraca 4|73240||1en|28f|o
+Lotika Apartment|mh||||||1eo|28j|o
+Motel Aura|mo|||Gavrila Principa 2a|73240||1gm|28y|o
+Motel Okuka|mo||||||1gg|2a3|o
+Rehabilitacioni centar Vilina Vlas|h||||||1pa|2e1|o
+Tomix|mo||||||1ck|2xl|o
+V&P Blagojević|mh||||||1ec|2bz|o
+Višegrad|h||||||1em|28g|o
+Камп „Стари брод“|mh||||||294|1kh|o
+Мотел Браће Ћеска|h||||||2ky|1az|o
+13|ap||||||1dx|27o|mo
+A|ap||||||1e2|27v|mo
+Apartman|ap|||Kralja Petra Prvog 15|73240||1eo|28z|mo
+Apartmani Nikolić|ap||||||1e4|28v|mo
+Atos|ap||||||1ft|2b9|mo
+Center|ap||||||1et|293|mo
+D|ap||||||1f2|2ag|mo
+Dan i noć|ap||||||1e5|28c|mo
+Danijel|ap||||||1fc|286|mo
+Harmony|ap||||||1eo|28y|mo
+Hedonia|ap||||||1fe|2ac|mo
+Helena|ap||||||1fb|289|mo
+Ive Andrića 3|ap||||||1f7|27z|mo
+Lazaro|ap||||||1f6|2ai|mo
+Lučić|ap||||||1fg|2ad|mo
+Maison d'hôtes (nom non renseigné)|mh||||||297|1kl|mo
+Relax|ap||||||1hq|29x|mo
+Ružica|ap||||||1f8|2a3|mo
+Sofija|ap||||||1f7|2a6|mo
+Čugurović|ap||||||1en|28p|mo
+Šarac|ap||||||1et|2ab|mo

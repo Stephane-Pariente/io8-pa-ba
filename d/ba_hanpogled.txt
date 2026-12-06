@@ -1,0 +1,5 @@
+@ba_hanpogled|43.9|18.8|ba|Han Pogled
+Restoran Pogled,|mo||7|Kraljevo polje|||1v4|14h|o
+Hotel M|h|3|||||26c|159|o
+Мотел Милићи / Motel Milići|mo|3|||||22h|24h|o
+Chalet (nom non renseigné)|ch||||||10b|1uv|mo

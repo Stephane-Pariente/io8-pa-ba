@@ -1,0 +1,19 @@
+@ba_vlasic|44.2|17.3|ba|Vlasic
+Babanovac|h||||||vc|23h|o
+BellaMonte|mh||||||tt|25g|o
+Blanca Resort & Spa|h|5||Babanovac|72270||v9|23u|o
+Central|mo||||||v3|23q|o
+M-Libertas|mo||||||v0|24l|o
+Pahuljica|h||||||vl|23x|o
+Relax|mo||||||vs|23p|o
+Sandy|mh||||||tu|25d|o
+Sunce|h||||||vh|237|o
+Vikend-kuća Luna Vlašić|mh||||||vy|23g|o
+Villa Resident|mo||||||vh|244|o
+Villa Ugar|h||||||va|240|o
+Vlašić|h||||||ve|23x|o
+WinterSport|h||||||vk|238|o
+Chalet (nom non renseigné)|ch||||||sg|1hw|mo
+Chalet (nom non renseigné)|ch||||||t2|1hs|mo
+Pasha|ap||||||v2|23m|mo
+Vikendica Runolist|ap||||||v6|24h|mo

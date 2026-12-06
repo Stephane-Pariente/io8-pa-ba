@@ -1,0 +1,19 @@
+@ba_brcko|44.6|18.3|ba|Brčko
+365 Restaurant & Hotel|h|||Vuka Stefanovića Karadžića 37|||252|3yy|o
+Antunovic|h||||||26f|3po|o
+Aparthotel Park|ap||||76100||22z|3ws|o
+Arco|ah||||||26p|3p7|o
+Bakarni Lonac|h||||||2cz|3jh|o
+Evropa|h||||||28b|3m4|o
+Harmonija|mo||||||1mm|1wr|o
+Hotel Jelena|h|||Bulevar mira 5|76100||24w|3y7|o
+Hotel Park|h||||||sw|1hs|o
+Majevička Kuća|mo|||Semberska 81|||1yf|44h|o
+Motel Gradina|mo||||||ss|1hh|o
+Orion|h||||||1c6|1nm|o
+Brcko Rent|ap||3|Bulevar mira 4|76120||254|3xr|mo
+Appartement touristique (nom non renseigné)|ap||||||247|3zq|mo
+Berlin Apartman|ap||||||24m|3xu|mo
+Felicita|ap||||||20x|41e|mo
+Hôtel (nom non renseigné)|h||||||25d|3um|mo
+Moskva Apartman|ap||||||24m|3xu|mo

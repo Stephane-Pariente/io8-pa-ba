@@ -1,0 +1,12 @@
+@ba_capljina|42.9|17.5|ba|Čapljina
+Bregava|h||||||1f1|3iq|o
+Hotel Karaotok|h||||||19y|1ya|o
+Hotel President|h|4||Tasovčići bb|88300||1lk|1nu|o
+Hotel Stolac|h||||||1ev|3hj|o
+J&b|mo||||||1nm|1jy|o
+Lav|mo||||||1bb|1gv|o
+Motel Hrasno|mo|||Zrinsko Franskopanska 36|88300||1nk|1l6|o
+Neretva Apartments|ap||6|Zrinjsko-Frankopanska 100|88300||1o5|1jo|mo
+Apartman Jurica|ap||1|57|88307||15z|1jh|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ep|3jh|mo
+Sunny House|ap||||||1ow|1l6|mo

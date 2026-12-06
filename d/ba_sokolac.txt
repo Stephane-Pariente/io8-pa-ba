@@ -1,0 +1,4 @@
+@ba_sokolac|43.8|18.6|ba|Sokolac
+Hotel Zlatni Bor|h||13|Gruja Novakovića 31a|71350||11y|1hn|o
+Frenč|mh||||||11r|1hc|o
+Konoba Ognjiste|mh||||||sw|1h4|o

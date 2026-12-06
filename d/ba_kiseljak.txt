@@ -1,0 +1,5 @@
+@ba_kiseljak|43.7|17.9|ba|Kiseljak
+Dalmacija|h||||||1ue|1es|o
+Hotel "Bank"|h|||Obala Hrvatske mladeži|71250||1w6|1dk|o
+Motel Maks|mo||||||1sk|1gb|o
+Zigi|mo||||||1hn|1zr|o

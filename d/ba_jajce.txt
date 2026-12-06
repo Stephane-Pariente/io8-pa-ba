@@ -1,0 +1,37 @@
+@ba_jajce|44.1|16.8|ba|Jajce
+Domacinstvo na Kraju svijeta|mh||2||||133|1oi|o
+Apartment Stanic|mh||||||18o|1ul|o
+Galić Vila|mh||||||2hn|1v8|o
+Hotel Balkana|h||||||2fp|1wq|o
+Hotel Stari Grad|h|||Svetog Luke 3|70101||1uk|3mr|o
+Jajce Youth Hostel|ah||||||1uy|3kh|o
+Jajce Youth Hostel Central|ah||||||1ui|3mt|o
+Janj|h||||||1de|28n|o
+Janjska kuća|h|4|||||157|2bu|o
+Lovačka kuca - Grabovača|mh||||||22x|3g9|o
+Milić Apartmani|mh||||||2h5|1v1|o
+Motel Ilomska|mo||||||30e|4gm|o
+Motel Kanjon|mo||||||2po|4ez|o
+Motel LAV|mo||||||2xw|2tv|o
+Motel MG Turist|mo||||||1ph|128|o
+Motel Plaža|mo||||||1wh|38m|o
+Outdoor resort Pecka|mh|||Gornja Pecka bb|70267||1p7|sy|o
+Pecka visitor center|mh||||||1p3|ss|o
+Salon Nina|h||||||2dp|27g|o
+Sobe Zizi Guesthouse|mh||||||1uq|3kj|o
+Turist 98|h||||||1un|3ls|o
+Vinac guest house|h||||||1cc|3qs|o
+Zelenkovac|mh||||||298|1ev|o
+Apartman Ema|ap|||Kralja Tvrtka II|70101||1x3|3ib|mo
+Apartman Sunce|ap||||||1uy|3lj|mo
+Apartment Nadija|ap||||||1x3|3ih|mo
+Appartement touristique (nom non renseigné)|ap||||||w8|2is|mo
+Chalet (nom non renseigné)|ch||||||1un|3lf|mo
+Chalet (nom non renseigné)|ch||||||1wh|3ab|mo
+Horizont Apartmans|ap||||||1vs|3mh|mo
+Hôtel (nom non renseigné)|h||||||2fn|1wp|mo
+Nomad Glamping|ch||||||12s|1os|mo
+Pliva|ap|||Hrvoja Vukčića Hrvatinića|70101||1u9|3mn|mo
+Pliva Lake House|ap|||M5, Jajce,|||1xi|3bb|mo
+Rose Apartment|ap||||||1uz|3n0|mo
+Villa Pliva Lake|ap|||Veliko Plivsko jezero|||1ut|39k|mo

@@ -1,0 +1,12 @@
+@ba_ostrozacnauni|44.7|15.7|ba|Ostrožac na Uni
+Hotel|h||||||1fn|3gs|o
+Hotel "Stari grad"|h||||||1f9|3i2|o
+Hotel Opal Bihać|h||||||1hp|1rj|o
+Hotel Sedra|h||||||1j9|1tm|o
+Hotel Tazz|h|||Srbljani bb|77228||1iw|1t0|o
+Kostelski Buk|h||||||1eh|1jq|o
+Max|ap||||||1k3|2kl|mo
+Motel (nom non renseigné)|mo||||||1cu|1gp|mo
+Motel (nom non renseigné)|mo||||||1fw|1ep|mo
+Vikendica Una|ap|||Ostrozac na Uni bb|77228||1jz|1up|mo
+Šaha|ap||||||1hx|1rn|mo

@@ -1,0 +1,13 @@
+@ba_pale|43.6|18.4|ba|Pale
+Alsel doo|mh|||Sumbulovac|||242|1iz|o
+Damis|h||||||1ox|17x|o
+Dva Goluba|h|||Pribanjska 2|71420||1pv|17u|o
+Hotel "Džet set"|h|||Karađorđeva 27|71420||1nw|192|o
+Hotel Forest|h|||Jahorinska 48|71420||1l3|16i|o
+Panorama|h||||||1pm|16q|o
+Planinska kraljica|h||||||1fr|1ex|o
+Tihe Noci Motel|mo|||Pribanjska 1|71420||1pq|17u|o
+Apartman GM|ap||2|Pribanjska 66|71420||1p2|15b|mo
+Apartman Pale|ap||||||1m3|1bm|mo
+Apartmani Berg|ap|||Solunskih dobrovoljaca 43|71420||1rm|1bh|mo
+Appartement touristique (nom non renseigné)|ap||||||1kk|16q|mo

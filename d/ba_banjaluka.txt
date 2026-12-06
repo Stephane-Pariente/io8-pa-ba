@@ -1,0 +1,79 @@
+@ba_banjaluka|44.5|16.9|ba|Banja Luka
+Courtyard by Marriott Banja Luka|h|4|118|Prvog krajiškog korpusa 33|78000||253|29n|o
+Hotel Integra|h|4|67|Kralja Petra I Karađorđevića 129|78000||24z|2a2|o
+Hotel Palace|h|4|66|Kralja Petra I Karađorđevića 60|78000||22v|287|o
+Hotel Jelena|h|4|54|Jovana Dučića 25|78000||24y|27g|o
+Hotel Slavija|h|3|48|Kralja Petra I Karađorđevića 85a|78000||22s|27v|o
+Hotel Moskva|h|4|40|Skendera Kulenovića 83|78000||215|26t|o
+Hotel Grand|h|4|28|Subotička 3|78000||2dq|2af|o
+Hotel Galeria|h|4|25|Novice Cerovića 30|78000||22l|2b8|o
+Hotel Zlatna Kruna|h|4|24|Knjaza Miloša 100|78000||2c9|2ds|o
+Motel Orthodox|mo|3|16|Vojvode Uroša Drenovića 101|78000||1qt|1z4|o
+Motel Mig|mo||15|Filipa Macure 23|78000||20m|250|o
+Hotel Tanja|h|3|13|Rade Vranješević 1|78000||23i|2dr|o
+Dragana|mo||12|Vojvode Uroša Drenovića 129|78000||1ol|21e|o
+Dass|h||3|Dr Jovana Raškovića 55|78000||25w|24j|o
+"PRAG" Banja Luka|ah||||||278|23l|o
+Apart Hotel Integra|h|||Trg Republike Srpske 8|78000||259|2b1|o
+City Hostel Banja Luka|ah||||||26r|2ds|o
+Herz|ah|||Milana Rakića 22|||22a|2a2|o
+Hostel Banja Luka|ah|||Srpskih ustanika 26|78000||202|2bi|o
+Hostel Cuba|ah|||Đure Jakšića 18|78000||224|26e|o
+Hostel Evropa|ah|||Marka Lipovca 29|78000||2ah|2c4|o
+Hostel Havana|ah|||Prvog krajiškog korpusa|||24y|29r|o
+Hostel Room|ah|||Knjaza Miloša 118|78000||2cb|2dr|o
+Hotel Astorya|h|4||Krajiških brigada 3|78000||23n|262|o
+Hotel Banja Luka|h|3||Ivana Gorana Kovačića 56|78000||2am|2at|o
+Hotel Bosna|h|4||Kralja Petra I Karađorđevića 97|78000||23v|28t|o
+Hotel Cezar|h|4||Dr Mladena Stojanovića 123|78000||27g|2cr|o
+Hotel Fortuna|h|4||Rakovačkih rudara 12|78000||29v|29p|o
+Hotel IN|h|4||Knjaza Miloša 10a|78000||28y|2d8|o
+Hotel Ideja|h|3||Meše Selimovića 6|78000||22b|27g|o
+Hotel Jola|h|4||Ivana Gorana Kovačića bb|78000||28l|2bd|o
+Hotel Kamel|h|3||Slobodana Jovanovića 41|78000||25u|288|o
+Hotel SistemS|h|4||Marka Lipovca 165|78000||2a9|2b6|o
+Hotel St.Georgije|h|4||Krajiških brigada 2|78000||242|26b|o
+Hotel Talija|h|4||Srpska 9|78000||23d|29l|o
+Hotel Vidović|h|4||Ivana Franje Jukića 11|78000||230|290|o
+Hotel Vila Vrbas|h|3||Brace Potkonjaka 1|78000||21m|28k|o
+Kumovi konaci|mh||||||1j9|1as|o
+Motel Alibi|mo|||Od Zmijanja Rajka 6|78000||1xw|240|o
+Motel Kobilj|mo|3||Od Zmijanja Rajka 70|78000||1x1|1zk|o
+Motel Signal|mo|||Ciglane 65|78000||2j6|285|o
+Provence|mh||||78000||20l|284|o
+Sajo|mh|||Patrijarha Arsenija Čarnojevića 13|78000||20g|28h|o
+Snek|mh||||||23f|295|o
+Tradicija|mh|||Veljka Mlađenovića bb|78000||22z|2hq|o
+Vendela Club|ah|||Jovice Savinovića 131|78000||286|26p|o
+Villa Dvorište|mh|||Patre 5|78000||225|27o|o
+Villa Elon|mh|||bb|78000||291|1n9|o
+Zeleni most hostel|ah||||||20k|26e|o
+Vila Tawil|ap||8|Solunska 35|78000||21p|26a|mo
+Ajax apartman|ap|||Njegoševa 2|78000||25z|295|mo
+All White|ap|||Branka Ćopića 13|||24q|2c7|mo
+Apartman Jelena|ap||||||268|26r|mo
+Apartman Olivia|ap|||Dragiše Vasića 7|||25x|29x|mo
+Banja Luka|ap||||||22a|27h|mo
+Bingo apartmani|ap||||||2eo|2f1|mo
+Casa Rustica|ap|||Starog Vujadina bb|78000||1w0|2bk|mo
+Chalet (nom non renseigné)|ch||||||1pi|21t|mo
+Chalet (nom non renseigné)|ch||||||1p1|22f|mo
+Chalet (nom non renseigné)|ch||||||1oy|24b|mo
+Chalet (nom non renseigné)|ch||||||1ov|268|mo
+Chalet (nom non renseigné)|ch||||||1pd|25i|mo
+Chalet (nom non renseigné)|ch||||||1pu|252|mo
+Chalet (nom non renseigné)|ch||||||1qb|24x|mo
+Chalet (nom non renseigné)|ch||||||1q3|27e|mo
+Chalet (nom non renseigné)|ch||||||1tf|20f|mo
+Chalet (nom non renseigné)|ch||||||1in|2k3|mo
+Cozy Apartment City Center|ap||||||225|27f|mo
+Hacienda Pavić|ap|||Starog Vujadina 46|78000||1xd|2a6|mo
+Ideal|ap||||||23f|29w|mo
+M Lux apartments|ap|||Krajiških brigada 103|78000||255|26w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||268|25c|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vasilija Ostroškog 30|78000||2bg|2eg|mo
+Motel (nom non renseigné)|mo||||||28m|2bu|mo
+Ranč Vranješ|ap||||||1xh|2aa|mo
+Royal Apartmani|ap|||Miloša Crnjanskog 63|||28l|2a7|mo
+Swiss|ap||||||28q|2ah|mo
+Villa Štern|ap|||Branka Radičevića 2|78000||23u|28a|mo

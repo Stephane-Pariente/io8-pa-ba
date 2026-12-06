@@ -1,0 +1,8 @@
+@ba_blagaj|42.9|17.7|ba|Blagaj
+Ada|h||||||2s4|1e5|o
+Hotel Blagaj|h||||||2rf|1io|o
+Villa Velagic|mh||||||2qw|1hk|o
+Villa Daris Blagaj|ap||4|Matera bb|88201||2qx|1ge|mo
+Janina Hiša|ap||||||1fl|20o|mo
+Motel (nom non renseigné)|mo||||||1fh|20d|mo
+Villa ATL|ap|||BLAGAJ Pograde BB 1|88201||2ti|1e3|mo

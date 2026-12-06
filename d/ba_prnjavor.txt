@@ -1,0 +1,12 @@
+@ba_prnjavor|44.6|17.5|ba|Prnjavor
+Banja Kulaši|h||||||1bu|1vj|o
+Hostel Vinčić|ah|||Vuka Karadžića 45|78430||23o|173|o
+Hotel Biser|h|3|||||2y0|35f|o
+Hotel City|h|||Svetog Save 1|78430||22h|197|o
+Hotel Maximilian|h||||||202|1ec|o
+Hotel Novi Nacional|h||||||22k|19b|o
+Motel Dvor|mo||||||2zz|33h|o
+Appartement touristique (nom non renseigné)|ap||||||1yc|1un|mo
+Appartement touristique (nom non renseigné)|ap||||||3fa|2v2|mo
+Hôtel (nom non renseigné)|h||||||2y1|35g|mo
+Ukrinski cvijet - EPHEMERA|ch||||||22b|2cj|mo

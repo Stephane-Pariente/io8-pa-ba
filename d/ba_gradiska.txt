@@ -1,0 +1,4 @@
+@ba_gradiska|45.0|17.1|ba|Gradiška
+Motel Taxi Bar|mo|3|24|Put srpske vojske 210|78400||x5|1eo|o
+Motel Eureka|mo||11|Put srpske vojske 226|78400||wc|1fj|o
+Hostel Art Gradiska REAL ADDRESS|ah||||||12i|15r|o

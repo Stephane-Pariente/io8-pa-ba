@@ -1,0 +1,213 @@
+@ba_mostar|43.1|17.4|ba|Mostar
+Hotel Mostar|h|4|100|Kneza Domagoja bb|88000||1w7|34r|o
+Pasha|h|4|27|Maršala Tita bb|88000||1w0|36v|o
+Kalima Resort|h|4|15||||1nd|3xu|o
+Lakisic House|h||5|Adema Buća 86|88000||1uq|35r|o
+Mostar Downtown Hostel|ah||3|Maršala Tita 165|88000||1tf|37v|o
+A-Rooms Serviced Accomodation|mh|||Hadžiomerovića 24|||1uo|36d|o
+Adi Guesthouse|mh||||||1wg|36d|o
+Amicus Aparthotel|h|4|||88000||20v|382|o
+Apartman Dalila|mh|||XVI. ulica 115|88000||1sy|39k|o
+Apartmani Oasis|h||||||1mt|3bg|o
+Apartmani Platz|mh|||25a|88000||204|37e|o
+Apartment Lollipop|mh||||||1ve|37t|o
+Apartment Panorama Mostar|mh|||Mehe Tase|88000||1x7|37p|o
+Apartments & Rooms Lena|mh||||||1wl|36r|o
+Apartments Galeria Nura|mh||||||1ud|37t|o
+Apartments Ćamila|mh||||||1uu|37s|o
+Aurelia B&B|mh|||Drage Palavestre 15|88104||1v0|37l|o
+B&B Shark|mh||||||18d|5sm|o
+Backpackers|ah|||Braće Fejića 67|88000||1uk|374|o
+Boutique Hostel Sky Lounge|mh||||||1um|373|o
+Bubamara / Ladybug|ah|||Soldina|||1um|376|o
+Carpe Diem|h||||||1mz|3bo|o
+City Hotel|h|4||Vukovarska bb|88000||1y1|32q|o
+Dompes|ah||||||1tt|35x|o
+Dream Apartments Mostar|mh|||Rizikala 8|88000||1va|36w|o
+Edem|mo|3|||||1si|37a|o
+Elite Guest House|mh|||Kljunova 6|||1vg|36k|o
+Emporia Hotel - Carski Vinogradi|h||||88000||1fb|3j2|o
+Guest House Goa Mostar|mh|||Stari Pazar 9|||1tf|37f|o
+Guest House Mostar|mh||||||1wc|36m|o
+Guest House Nova|mh|||Tekija|88000||1ro|38j|o
+Guesthouse Liska|mh||||||1ul|35b|o
+Ha|h|4||Maršala Tita|88000||1ox|3av|o
+Heritage hotel Villa Fortuna|h|||Rade Bitange 34|88000||1uh|361|o
+Hipp|mh||||||1zn|2vf|o
+Hostel Balkaneros|ah|||Maršala Tita 189|88000||1sz|381|o
+Hostel Dada|ah|||B. Knežića 7|88000||1v5|37y|o
+Hostel David|ah|||Pere Lažetića 6|88000||1wc|36f|o
+Hostel Enardi|ah|||Fra Ambre Miletića 21|||1tn|35m|o
+Hostel Fig|ah||||||1wd|36h|o
+Hostel Golden Bridge|ah|||Mladena Balorde 45|88000||1wi|36l|o
+Hostel Hercegovina|ah|||Trg 1. Maj Br. 11|||1us|36s|o
+Hostel Majdas|ah||||||1w9|36c|o
+Hostel Miran|ah|||Pere Lažetića|||1wb|36a|o
+Hostel Mirror|ah|||Braće Krpo 7|||1wg|36c|o
+Hostel Musala|ah|||Krpina 2|||1vz|372|o
+Hostel Nina|ah|||Celebica 18|88000||1sz|38a|o
+Hotel|h||||||167|3dh|o
+Hotel Almira|h||||||1u2|36s|o
+Hotel BUNA|h|4||Buna bb|88000||148|3e9|o
+Hotel Bristol|h|4||Mostarskog bataljona|88000||1vt|35v|o
+Hotel Bulevar|h||||||1ug|35r|o
+Hotel Emen|h|||Oneščukova 32|88000||1tw|36o|o
+Hotel Emerald|h||||||1l7|3c4|o
+Hotel Hercegovina|h|||Bišće Polje|88104||1mn|3bj|o
+Hotel Kriva Ćuprija 1|h||||||1ts|36l|o
+Hotel Malta|h||||||1n1|3bb|o
+Hotel Mepas|h|||Kneza Višeslava bb|88000||1wz|34e|o
+Hotel Neretva - Tapestry Collection by Hilton|h|||Lacina|88000||1vw|364|o
+Hotel Old Town Mostar|h||||||1u1|36p|o
+Hotel Park|h||||||26c|1h9|o
+Hotel Patria|h|||Franjevačka 24|88000||1u3|34y|o
+Hotel Pellegrino|h||||||1vg|36j|o
+Hotel Radobolja|h||||||1u7|321|o
+Hotel Rivero|h||||||1x3|37u|o
+Hotel Tere|h||||||1xf|36r|o
+Kapetanovina|h||||||1tk|36z|o
+Kolo|mo||||||14b|3hh|o
+Kriva Ćuprija|mo||||||1ts|36p|o
+Kriva Ćuprija II|h|4||Maršala Tita 186|88000||1ta|37u|o
+Ljetnikovac Radobolja|h||||||1wa|2vc|o
+Lovely Bosnian Home|mh|||Husrefovica 16|||1vj|36a|o
+Lovely Home|ah|||Braće Fejića 26|88000||1vi|36k|o
+M17|mo||||||un|32i|o
+Marriott - Ruža|h||||||1u5|36g|o
+MontaNaro|mo|||Podvelezje bb|88000||1ly|3y1|o
+Most|h|||Adema Buća 100|||1uk|35y|o
+Motel Aura|h||||||1ku|3cd|o
+Omer Lakise|ah||||||1w9|36g|o
+Pansion Fenix|mo||||||1o7|37o|o
+Pansion Infinity|mh|||Gojka Vukovića 20b|88000||1te|372|o
+Pansion Nur|h|||Jusovina 8b|88000||1tp|36z|o
+Pansion Oscar Summer Garden|h|||Oneščukova 33|||1ts|36n|o
+Pansion Čardak|h|||Jusovina 3|88000||1tp|36x|o
+Pansioni Centar|mh||||||1jz|3e5|o
+Pasion Nur|ah|||Kneza Mihajla Viševića Humskog|||1un|35i|o
+Rooms Deny|ah|||Čelebića|||1sz|384|o
+Royal|h||||||25u|1d8|o
+Sinan Han|mo|||Gojka Vukovića|||1te|374|o
+Snježna kuća|h||||||2sw|4cd|o
+StarMO Hostel|ah||||||1ua|37z|o
+Stari Grad|mh||||||1uh|35v|o
+Studentski Centar Mostar|ah||||||1wy|31t|o
+Tabhana Apartenment|mh||||||1tz|372|o
+Taso Guest House|ah|||Maršala Tita 187|88000||1sz|381|o
+Tetka Mana house|mh||||||1cs|353|o
+Verso|h||||||1ud|35j|o
+Vienna Story|mh||||||1v6|37r|o
+Vila Delux|mh||||||12b|3ix|o
+Vila Vežić|mh||||||215|380|o
+Villa Anja|mh||||||1s2|37l|o
+Villa Anna|h||||||2bz|3k3|o
+Villa Anri|h||||||1ti|36z|o
+Villa Bojčić|h||||||1yn|36n|o
+Villa Demadino|h|||Muje Bajevića 5a|88000||1tp|36f|o
+Villa EDEN|h||||||1ub|38f|o
+Villa FELLINI|mh||||||1un|37j|o
+Villa Floris|h|||Fra Ambre Miletića 50|88000||1tr|352|o
+Villa Globus|mh|||Drage Palavestre 6|88104||1uy|37b|o
+Villa Hum|mh||||||1u0|34m|o
+Villa Ivanković|mo||||||157|3el|o
+Villa Lejla|h||||||1tl|37t|o
+Villa Milas|h|3|||||1tt|35v|o
+Villa Monera|h||||||1t1|371|o
+Villa Nar|mh||||||1s5|37h|o
+Villa Palma|h|3|||||1sf|394|o
+Villa Polonia|h||||||1u0|32p|o
+Villa Salvia|h|3||K. A. de Rivere 1|88000||1tw|35k|o
+Villa Sann|h||||||1wh|368|o
+Villa Sara|h|||Lacina|88000||1w9|366|o
+Villa Zlatni dol|h|3|||||2gb|2li|o
+Đulić|h||||||23n|1ht|o
+Šeherzada|mo||||||259|1kt|o
+MM Residence|ap||14||88000||1v1|35h|mo
+Apartments Aldi Mostar|ap||6|H. Zahirovića lace 69A|88000||1x5|36c|mo
+Villa Zulfikar|ap||5|Kosor bb|||14w|3k0|mo
+Mostar View|ap||4||||1v1|37x|mo
+Holiday Resort Bevel|ap||2||||1us|2x7|mo
+Apartman Mostar|ap||1|Franjevačka 16|88000||1u5|35f|mo
+CityMO|ap||1|Vukovarska bb|88000||1y1|32n|mo
+Stan na dan Zrinjski|ap||1|Stjepana Radića bb|88000||1wo|322|mo
+Anonimelove|ap|||Lacina 5|88000||1w0|365|mo
+Apart AS|ap||||||1ui|366|mo
+Apartman Balkon|ap|||Mostarskog bataljona 3|88000||1vq|35u|mo
+Apartman Dva|ap||||||1v9|35y|mo
+Apartman Filip|ap||||||1tj|32j|mo
+Apartman Nicol|ap||||||1um|333|mo
+Apartman Pranić|ap|||84|88000||1as|3c8|mo
+Apartment Andjela|ap|||Franjevačka 52a|88000||1u6|34o|mo
+Apartment Angels|ap||||||1w8|32w|mo
+Apartment Cactus|ap||||||1to|36x|mo
+Apartment Cupcake|ap||||||1wy|33x|mo
+Apartment Leonis|ap||||||1wf|35i|mo
+Apartment Lucija|ap||||||1x3|32i|mo
+Apartment Marina|ap|||Ciglana|88000||1tg|31z|mo
+Apartment Merak|ap||||||1xk|36i|mo
+Apartment Nene|ap|||Gojka Vukovića bb|||1tk|36u|mo
+Apartment Oasis|ap||||||1xx|31w|mo
+Apartment Solis|ap||||||1w8|36r|mo
+Apartment Thea|ap||||||1wk|36a|mo
+Apartment White Hill|ap||||||1wr|31e|mo
+Apartments Ajla|ap||||||1ta|37d|mo
+Apartments Deni|ap||||||1uf|37s|mo
+Apartments L&U|ap||||||1wj|31e|mo
+Appartement touristique (nom non renseigné)|ap|||224|88000||1z2|33g|mo
+Appartement touristique (nom non renseigné)|ap|||Vukovarska 19|||1xs|330|mo
+Appartement touristique (nom non renseigné)|ap|||Kralja Tomislava 11 D|||1vt|32s|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vw|36j|mo
+Behmen's Resort Apartments & Family House|ap||||||1wo|36k|mo
+BlueSky Apartments|ap|||Braće Đukića 9|88000||1te|36x|mo
+Boutique Apartment Mostar|ap||||||1wk|367|mo
+Casablanca Apartment|ap||||||1vx|38f|mo
+Centropolis|ap||||||1xd|34p|mo
+CheapSleep|ap||||||1uz|35m|mo
+City Apartment One|ap|||Tutina 1a|||1v0|360|mo
+City Appartments|ap||||||1y0|32l|mo
+City Mid Apartment|ap||||||1uu|330|mo
+Duplex Apartment|ap||||||1wq|349|mo
+Eka|ap|||Hadžiomerovića|88000||1uo|365|mo
+Guest House "Nana"|ap|||Maršala Tita 14|||1wk|36r|mo
+Guest House Vanja|ap||||||1v1|35a|mo
+Gunga|ap||||||1tu|36q|mo
+Hacienda Sunrise|ap|||B. Knežića 9|88000||1v7|37z|mo
+HelloSky Apartment|ap||||||1x9|33g|mo
+Holiday Home Rozić|ap||||||1v1|2xc|mo
+Hôtel (nom non renseigné)|h||||||1wm|368|mo
+Julian|ap||||||1u2|34v|mo
+Lugalo Apartment|ap||||||1u1|34c|mo
+Luxury Apartment Concept|ap||||||1xf|36j|mo
+Luxury Apartment Crystal|ap||||||1tt|35o|mo
+Luxury Studio Yasmine|ap|||Mostarskog bataljona 4|||1vs|35r|mo
+Luxury apartment black and gold|ap||||||1uw|35o|mo
+MT Apartment|ap||||||1ug|330|mo
+Maslo apartment|ap||||||1vy|38e|mo
+Mlinica|ap|||Oneščukova|88000||1ty|378|mo
+Motel (nom non renseigné)|mo|||Ulica XII 87|88000||1vc|386|mo
+Old Bridge Terrace Apartment|ap||||||1tr|37g|mo
+Orca Centar|ap||||||1xg|34f|mo
+Pansion Bubalo|ch|3|||||1tu|321|mo
+Pansion Isa|ap||||||1v5|36p|mo
+Pansion Ponte|ap||||||1s2|37g|mo
+Pansion Ćosić|ch||||||1u0|32l|mo
+Platz|ap|||Zalik|88000||20b|37i|mo
+Podhum Apartments|ap|||Fra Ambre Miletića 88|88000||1tz|34i|mo
+Royal Apartments|ap||||||1v3|354|mo
+Smart Home Mostar|ap||||||1vy|34r|mo
+Stan Joker|ap||||||1vn|32y|mo
+Stan na dan Alfa|ap||||||1xy|32v|mo
+Stan na dan Aria lux|ap||||||1uk|33j|mo
+Stan na dan Bony|ap|||Dr. Mile Budaka|88000||1x7|35a|mo
+Stan na dan Mostar apartman DEVETKE|ap||||||1yu|31g|mo
+Sun Valley Apartments|ap||||||1pw|3a5|mo
+Sundari Guest House|ap||||||1wg|36f|mo
+Varda|ch||||||2wl|4cv|mo
+Vila Guma|ap||||||23j|3dy|mo
+Vila Mostar|ap||||||1wd|36d|mo
+Vila Zahumka|ap||||||1uv|34p|mo
+Villa Botticelli|ap|||Muje Bajevića|||1tp|36e|mo
+Villa Hodžić|ap||||||1va|35y|mo
+Villa Nadin|ap||||||1s4|37i|mo
+Villa Tamara|ap|||Akademika Ivana Zovke 14A|88000||1ub|33o|mo
+Wild River Apartments|ap|||Gojka Vukovića|88000||1st|37g|mo

@@ -1,0 +1,7 @@
+@ba_sarajevotrnovo|43.5|18.1|ba|Sarajevo, Trnovo
+Aparthotel Phoenix|h|||Ulica Babin Do bb|71220||1p2|1el|o
+Bed and Breakfast Honey Valley|mh||||||1iy|1me|o
+Hotel Bjelašnica|h|4||Babin Do bb|71220||1p8|1et|o
+Maršal|h||||||1o1|1gf|o
+Srebrna Lisica|h||||||1ns|1fw|o
+Hôtel (nom non renseigné)|h||||||1p8|1en|mo

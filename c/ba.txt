@@ -1,0 +1,1592 @@
+@ba_sarajevo|43.6|18.0|ba|Sarajevo
+Hotel Aziza|h||17|Saburina 2|71000||214|3d6|o
+Hotel Hecco Deluxe|h|4|15|Ferhadija 2|71000||1zu|399|o
+Samm Šeher Hotel|h|3|12|Safvet-bega Bašagića 34|71000||20y|3bu|o
+Ottoman Castle|mh||6|Hamdije Kreševljakovića 33|71000||1z5|38y|o
+Villa Old Town|ah||6|Safvet-bega Bašagića 93|71000||22h|3c9|o
+Olywood guest house|mh||4|Zelengorska hambina carina 59|71000||1vr|383|o
+Secret Rooms Sarajevo|mh||4|Alifakovac 19|71000||1zl|3d3|o
+Vila Presjenica|mh||4|Presjenica bb|71220||y0|2sj|o
+The Good Place Hostel|ah||3|Ćemaluša 7|71000||1zt|39c|o
+Apartment near the Airport|mh||2|Hajrudina Šabanije 91|71000||1s2|2kg|o
+Ahar|h|3||Pijačna 82|71000||1v2|2ff|o
+Aida Fazlagić|mh|||Kromolj 18|||26e|36q|o
+Alić Azra priv.stan|mh|||Alipašina 13|||204|36b|o
+Aparthotel Centar Sarajevo|h|4|||||1y3|366|o
+Apartman Uma Stari Grad|mh|||Garaplina 5|71000||1yk|3cp|o
+Apartmens Orange a&a|mh|||Karpuzova 9|||20u|3an|o
+Apartment "Relaxation"|mh||||||1s1|29e|o
+Apartment Berković|mh|||Porodice Font 2b|71000||1x2|35m|o
+Apartment Kirlic|mh|||Branilaca Sarajeva 35|||1zo|394|o
+Apartment Luna|mh||||||1xv|2w3|o
+Apartment View Sarajevo|mh|||Šekerova|71000||21y|394|o
+Bakalović Ernest priv.kuća|mh|||Antuna Hangija 107|||20k|34b|o
+Barcelone|h||||||1zw|3c6|o
+Bešlić Akif|mh|||Koševsko brdo 6|||234|353|o
+Biser|mh||||||20k|3ce|o
+Bosmal Arjaan By Rotana|h||||||1wf|2w1|o
+Boss|mo||||||20u|2g1|o
+Bossova Kuća|mh||||||1zr|2vf|o
+Boutique 36|h|||Safvet-bega Bašagića 36|||20z|3bu|o
+Boutique Guest House EMPL 74|mh|||Sutjeska br. 18/3|71000||20k|36k|o
+Bp|h|||Nerkeza Smailagića 14 A|||1vd|2my|o
+City Boutique Hotel|h|||Mula Mustafe Bašeskije 2|71000||1zz|39f|o
+City One Diamond|h|||Hadžiristića|71000||1zl|3aq|o
+Courtyard|h|||Hamdije Kreševljakovića 1|||1z0|37e|o
+Dani|mh|||Himze Polovine 33|||23k|38i|o
+Delimanović Elvedina priv.kuća|mh|||Nahorevska 238|||277|37r|o
+Dom Barice|mo|||Barice 52|||28m|3fj|o
+Dom Faletići|mo||||||25h|3ld|o
+Doršner Zoran priv.kuća|mh|||Maria Mikulića 1|||21u|34v|o
+Downtown Apartments|h|||Mjedenica 50|71000||1z3|3ab|o
+Džaferović Mensura priv.kuća|mh|||Garaplina 6|||1yl|3cn|o
+ETN hotel|h||||||20q|3c5|o
+Exotic Nature Hostel|ah|||Budžak|71000||1z0|3cb|o
+FG Boutique Hostel|ah|||Mula Mustafe Bašeskije 8|71000||200|39w|o
+Ferhat Tuzlak priv.kuća|mh|||Očaktanum|||21o|3ca|o
+Ferijalac|ah|||Omera Stupca 19|||206|345|o
+Fočin han|h||||||20f|3bw|o
+Franz Ferdinand|ah|||Jelića 4|||204|3ae|o
+Grabonjić Sanjin priv.kuća|mh|||Avdage Šahinagića 28|||1za|3co|o
+Guest House Bistrik|ah|||Garaplina 14|71000||1yg|3cm|o
+Guesthouse Hill Sarajevo|mh|||Urijan Dedina 116|||1xl|36d|o
+Guesthouse Nina|ah|||Kovači čikma 1|||20b|3c1|o
+Guesthouse Relax and Fly Sarajevo|mh||||||1sk|2l6|o
+Haris Youth Hostel|ah||||||20u|3e1|o
+Haris Youth Hostel Central|ah||||||202|3cv|o
+Haru's home|mh||||||1yx|3ch|o
+Heritage Hotel Petrakija|h|||Petrakijina 16|71000||20b|39r|o
+Hodžić Kenan priv.stan|mh|||Kromolj 25b|||264|368|o
+Hostel Balkan Han|ah|||Dalmatinska 6|71000||20b|38t|o
+Hostel City Center Sarajevo|ah||||||1zs|3ai|o
+Hostel Denal|ah|||Dugi sokak 17|71000||1zc|3ch|o
+Hostel Eternal Flame|h||||||1zu|390|o
+Hostel Inn|ah|||Sime Milutinovića Sarajlije 15|||1zo|3ai|o
+Hostel Kucha|ah|||Zaima Šarca 24|71000||220|391|o
+Hostel Like|ah|||Nevjestina 7|71000||201|3ea|o
+Hostel Ljubicica|ah|||Mula Mustafe Bašeskije 65|71000||20a|3bp|o
+Hostel Lucky|ah|||Mehmeda Mujezinovića 12|71000||1z3|3cx|o
+Hostel MASSIMO|ah|||Dženetića čikma 8|71000||208|39p|o
+Hostel Mak|ah|||Ferhadija|71000||202|39z|o
+Hostel Residence|mh|||Saliha Hadžihusejnovića Muvekita 1|||1zs|3ag|o
+Hotal VIP|h||||||208|3al|o
+Hotel "Palas"|mo||||||20o|30b|o
+Hotel Art|h||||||1zz|3as|o
+Hotel Astra|h|||Zelenih beretki 9|71000||1zr|3ai|o
+Hotel Astra Garni|h||||||1zs|3b9|o
+Hotel Bastina|h||||||208|3be|o
+Hotel Bastina|h|||Mudželiti mali 2|||1zv|3b1|o
+Hotel Belvedere|h|||Višnjik 2|||224|37o|o
+Hotel Bosnia|h||||||1zp|38r|o
+Hotel Brass|h||||||1tf|2gz|o
+Hotel Braća Mujić|h|||Džemala Bijedića 212|||1v1|2h4|o
+Hotel Central|h||||||1zn|3ac|o
+Hotel Cosmopolit|h||||||1zm|37w|o
+Hotel Delminium|h|||Bojnička 100|71210||1y2|2c2|o
+Hotel Eleven|h|||Branilaca Sarajeva 53|71000||1zn|39o|o
+Hotel Europe|h|||Vladislava Skarića 8|||1zt|3ap|o
+Hotel Exclusive|h|||Safeta Zajke 420|||24s|2f5|o
+Hotel Grad|h|4||Safeta Hadžića 19|71000||1wd|2wl|o
+Hotel Grand|h||||||214|330|o
+Hotel Hecco|h|3|||||220|3c6|o
+Hotel Holiday|h|||Zmaja od Bosne 4|71000||1z9|348|o
+Hotel Hondo|h|||Zaima Šarca 23|71000||21u|394|o
+Hotel Imzit|h|||IV Viteške brigade 1|71000||1rt|2a7|o
+Hotel Irmak|h||||||20l|3ca|o
+Hotel Italia|h||||||204|2zj|o
+Hotel Jezero|h||||||24u|36m|o
+Hotel Mujanic|mo||||||1vg|1yn|o
+Hotel Noble|h|||Čurčiluk veliki 1|71000||1zv|3b0|o
+Hotel Old Sarajevo|h|||Bravadžiluk 38|71000||1zx|3c3|o
+Hotel Ovo malo duše|h|||Čurčiluk veliki 1|||1zw|3b0|o
+Hotel President|h|||Bazardžani 1|||1zq|3bh|o
+Hotel Rimski Most|h||||||1sn|27l|o
+Hotel Saraj|h|||Nevjestina 5|||205|3e0|o
+Hotel Seos|h|3|||||1q8|1lb|o
+Hotel Sokak|h||||||207|3al|o
+Hotel Story|h|||Saliha Hadžihusejnovića Muvekita 4|71000||1zw|3ah|o
+Hotel Suljović|h||||||1ty|2jc|o
+Hotel Unica|h||||||1yz|38l|o
+Hotel Union|h||||||1zz|347|o
+Hotel old town|h|||Čurčiluk mali 11A|71000||1zt|3b5|o
+Ibis Styles|h||||||1wz|2p2|o
+Isa begov hotel|h||||||1zh|3bh|o
+Jusubašić|mh|||Alipašina|||23z|34b|o
+Kadrić Sulejman priv.stan|mh|||Obala Kulina bana|||1zg|3ad|o
+Kapetanović Maida priv.kuća|mh|||Mihrivode 3|||22n|3ca|o
+Kapetanović Smajil priv.kuća|mh|||Varaždinska 1|||1w7|2xy|o
+Konak Kandilj|h||||||1yy|3bb|o
+Krunić priv.kuća|mh|||Zatikuša 16|||21n|38z|o
+Krvavac Senada priv.stan|mh|||Asima Ferhatovića 17|||242|370|o
+Le Petit Prince|h|||Safvet-bega Bašagića 63|71000||21l|3bw|o
+Lejla Apartman|mh|||Višnjik 27|71000||224|37y|o
+Lejla Apartment Sarajevo|mh||||71000||224|37y|o
+Leopold Chillout Hostel|ah|||Saliha Hadžihusejnovića Muvekita 2|71000||1zt|3ai|o
+Libris Hotel|h||||||203|3cw|o
+M Jasmin|h||||||1wo|30x|o
+Maglić Valida|mh|||Halim-hodžina|||21y|3b1|o
+Meris's|mh|||Braće Kadić|71000||253|387|o
+Mersudin Arnautović priv.kuća|mh|||Tvornička|||1ue|2dt|o
+Mevluda Demirdžić \ Gradilište|mh|||Adžemovića|||211|3ap|o
+Miladinović Milivoje i Ksenija priv.stan|mh|||Alekse Šantića 3|||20t|36y|o
+Mirsen|mo||||||23e|2ed|o
+Mod|h||||||1z0|38r|o
+Mostarlic|mo|||Mostarsko raskršće bb|71240||1xi|1u8|o
+Motel|mo||||||1ws|2hf|o
+Motel Europa|mo|||Aleja Bosne Srebrene 34|||1v1|2lq|o
+Motel FS|mo|||Zovik 42|71000||1fi|1cn|o
+Mujović Mediha priv.stan|mh|||Braće Begić|||21v|34h|o
+Mövenpick Sarajevo|h|||Fra Filipa Lastrića 3|71000||1y7|30b|o
+Nova Bentbasa|h|||Bentbaša bb|71000||207|3dk|o
+ONE LOVE Hostel|ah|||Pehlivanuša 67|71000||21c|39l|o
+OldTown Rooms|ah|||Hamdije Kreševljakovića 90|71000||1z6|3aj|o
+One Love 2|ah|||Safvet-bega Bašagića 124|71000||22c|3cl|o
+Opal Home|h|||Despićeva|71000||1zl|3ap|o
+Ornament Hotel|h||||||1zi|3ba|o
+Osmanagić Muzafer priv.stan|mh|||Hamdije Kreševljakovića 12|||1yz|37s|o
+Ovadija Mirko priv.kuća|mh|||Avdage Šahinagića 20|||1zc|3cm|o
+Pansion Otoka|h||||||1y3|2ti|o
+Pansion Stari Grad|h|||Sagrdžije 29|||20g|3br|o
+Pansion Vijećnica|h|||Mustaj-pašin Mejdan 5|71000||201|3cm|o
+Pekara Inn|mo||||||22x|37y|o
+Pension Sebilj|ah|||Bravadžiluk mali|71000||1zv|3bx|o
+Perla Hotel|h|||Bentbaša 11|||206|3d3|o
+Pešto Senad priv.kuća|mh|||Jekovac|||20g|3d3|o
+Pigeon Square Rooms|ah|||Safvet-bega Bašagića 4|71000||20a|3bw|o
+Planinarsko turistički dom Čavljak|h|||bb|71000||2bx|3gc|o
+Plavi zamak|h||||||1wr|2zu|o
+Radon Plaza Hotel|h|||Džemala Bijedića 185|71000||1vo|2l8|o
+Rahmanović Elma \ Bašić|mh|||Obala Kulina bana 17|||1zc|39m|o
+Ranch Svjetla Sarajeva|mh|||Nahorevska bb|||2kx|3i5|o
+Redžić Almira priv.kuća|mh|||Hulusina 2|||1yy|3br|o
+Residence Inn|h|4||Skenderija 43|71000||1z3|393|o
+SHL house|h||||||1tb|2gk|o
+Sadžak Aida priv.kuća|mh|||Ramića sokak|||20y|3ec|o
+Sana|h||||||20b|3bb|o
+Saraybosna|mh||||||23f|32h|o
+Skend|mh||||||1yh|36k|o
+Soukbunar 173|mh|||Soukbunar 173|||1xg|370|o
+Sretno|mo||||||sc|3f5|o
+Stari Točak|mh||||||1sk|2jd|o
+Studentski domovi Bjelave|ah|||Bardakčije 1|||22c|392|o
+Swissôtel SCC|h|||Vrbanja 1|||1yx|357|o
+Tarčin Forest Resort|h||||||1g9|t4|o
+Tower Hostel|ah||||||21h|3d6|o
+Traveller's Home|ah|||Ćumurija 4|71000||1zi|3af|o
+Tufna Hotel|h||||||201|3as|o
+Tuka Maja priv.stan|mh|||27|||23i|37w|o
+Tuzović Bajazit priv.stan|mh|||Himze Polovine 21|||23e|38z|o
+Vagabond|ah|||Stari Pazar|||200|3ah|o
+Vila Como A Casa|h|||Braće Eškenazi 5|||21a|3a9|o
+Villa Atelier|ah||||||22f|3gy|o
+Villa Basamak|h||||||20q|3a9|o
+Villa Orient|h|3|||||201|3c1|o
+Villa Sky|h||||||1zp|3d8|o
+Waterfall hostel|ah||||||1zn|3bs|o
+Zebax|mh||||||213|2g0|o
+at Oggy's|ah|||Budžak|71000||1z0|3c5|o
+priv.kuća Muratović Osmana|mh|||Jukićeva 98|||247|346|o
+priv.kuća Ušanović Jasenka|mh|||Šejh-Mehmedova|||226|39k|o
+priv.stan Armim Efendić|mh|||38|||22f|38t|o
+priv.stan Imamović Samir|mh|||Mehmedbega Kapetanovića Ljubušaka 1|||20i|372|o
+priv.stan Tuzović Sabina|mh|||Branilaca Šipa 18|||263|339|o
+prv.kuća dir.Asim|mh|||Zaima Šarca|||21n|390|o
+Đulić Jasmina i Amira|mh|||Avde Jabučice 43 i 45|||20d|35j|o
+Đurić Amira i Jasmina|mh|||Avde Jabučice 45 i 43|||20d|35j|o
+Đuzo Adis priv.kuća|mh|||Dejzina Bikića 2|||25w|320|o
+Šabić Malik priv.kuća|mh|||Ahmeda Muradbegovića 1|||23z|384|o
+Šarene zgrade|mh||||||1zk|2tq|o
+Apartment Bellevue Sarajevo|ap||20|Streljačka 41|71000||235|3ex|mo
+Armin|ap||3|Blažuj 27|71000||1u1|1z4|mo
+Apartment CENTER|ap||2||||1zh|351|mo
+Apartment CITY|ap||2||||1zo|355|mo
+Heart of the nature by Armin|ap||2|Blažuj 27|71000||1u3|1z5|mo
+Apartment BONBON1|ap||1|Muhameda Kantardžića 1|||1zp|39p|mo
+Apartman Leon|ap|3|||||1xu|2vj|mo
+Apartmani Tuffo|ap|||Oprkanj 6|||1zz|3c1|mo
+Apartment Incognito|ap||||||219|3er|mo
+Apartment Lulu|ap||||||1z6|3ai|mo
+Apartments Alifakovac|ap||||||1zp|3cy|mo
+Apartments RUBIK|ap||||||212|3al|mo
+Appartement touristique (nom non renseigné)|ap|||Mehmeda Handžića 18|71000||21j|39l|mo
+Appartement touristique (nom non renseigné)|ap||||||202|35h|mo
+Atifa Apartments|ap||||||20r|377|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Očaktanum 84|||21r|3c7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vw|2sv|mo
+Central Apartments|ap|||Mis Irbina 24|71000||1zn|37t|mo
+Cityscape Luxury Flat|ap||||||1z5|39v|mo
+Ferhadija A&E Apartment|ap||||||1zz|39w|mo
+Green Gate Appartements|ap|||Hamida Svrze 14|||21j|3bo|mo
+Hôtel (nom non renseigné)|h||||||1tk|22f|mo
+Hôtel (nom non renseigné)|h||||||1vu|2ss|mo
+Hôtel (nom non renseigné)|h|||Sarajevskih gazija|||22t|3hg|mo
+Hôtel (nom non renseigné)|h||||||1y1|362|mo
+Ivanjska 4|ap|||Ivanjska 4|71000||20a|30b|mo
+Majdan Appartements|ap|||Porčina 1|||20y|3er|mo
+Musemić Nedžida priv.stan|ap|||Štrosmajerova|||1zu|3aa|mo
+Old Town Sarajevo center apartment|ap|||Ferhadija 27|||201|3am|mo
+Paradise Garden|ch|4|||||22f|3fy|mo
+SJJ Apartment|ap|||Stupska 19/II 1|71000||1up|2i8|mo
+Safehouse|ap||||||20k|2zy|mo
+Sarajevo Rooms|ap|||Karpuzova 32|||20u|3am|mo
+Stara Pošta|ap||||||1z8|3bv|mo
+Stara pruga|ap||||||1yw|3dl|mo
+Stilski apartman|ap|||Hamdije Kreševljakovića 61|71000||1z9|3aj|mo
+T&N Apartment|ap||||||209|34g|mo
+Talirević Ismet priv.stan|ap|||Hasana Sušića 44|||23f|38k|mo
+The One - Sarajevo|ap|||Muamera Omerbegovića 5|||1y8|36b|mo
+Villa Stadler|ap|||Josipa Štadlera 34|||20j|3aw|mo
+Čurćić Marija\Herman priv.stan|ap|||Avde Hume 2|||20z|35o|mo
+Šemić Senad priv.stan|ap|||Hakije Kulenovića|||22c|358|mo
+Žubi Edmond priv.stan|ap|||Ferhadija 1|||1zv|39f|mo
+@ba_mostar|43.1|17.4|ba|Mostar
+Hotel Mostar|h|4|100|Kneza Domagoja bb|88000||1w7|34r|o
+Pasha|h|4|27|Maršala Tita bb|88000||1w0|36v|o
+Kalima Resort|h|4|15||||1nd|3xu|o
+Lakisic House|h||5|Adema Buća 86|88000||1uq|35r|o
+Mostar Downtown Hostel|ah||3|Maršala Tita 165|88000||1tf|37v|o
+A-Rooms Serviced Accomodation|mh|||Hadžiomerovića 24|||1uo|36d|o
+Adi Guesthouse|mh||||||1wg|36d|o
+Amicus Aparthotel|h|4|||88000||20v|382|o
+Apartman Dalila|mh|||XVI. ulica 115|88000||1sy|39k|o
+Apartmani Oasis|h||||||1mt|3bg|o
+Apartmani Platz|mh|||25a|88000||204|37e|o
+Apartment Lollipop|mh||||||1ve|37t|o
+Apartment Panorama Mostar|mh|||Mehe Tase|88000||1x7|37p|o
+Apartments & Rooms Lena|mh||||||1wl|36r|o
+Apartments Galeria Nura|mh||||||1ud|37t|o
+Apartments Ćamila|mh||||||1uu|37s|o
+Aurelia B&B|mh|||Drage Palavestre 15|88104||1v0|37l|o
+B&B Shark|mh||||||18d|5sm|o
+Backpackers|ah|||Braće Fejića 67|88000||1uk|374|o
+Boutique Hostel Sky Lounge|mh||||||1um|373|o
+Bubamara / Ladybug|ah|||Soldina|||1um|376|o
+Carpe Diem|h||||||1mz|3bo|o
+City Hotel|h|4||Vukovarska bb|88000||1y1|32q|o
+Dompes|ah||||||1tt|35x|o
+Dream Apartments Mostar|mh|||Rizikala 8|88000||1va|36w|o
+Edem|mo|3|||||1si|37a|o
+Elite Guest House|mh|||Kljunova 6|||1vg|36k|o
+Emporia Hotel - Carski Vinogradi|h||||88000||1fb|3j2|o
+Guest House Goa Mostar|mh|||Stari Pazar 9|||1tf|37f|o
+Guest House Mostar|mh||||||1wc|36m|o
+Guest House Nova|mh|||Tekija|88000||1ro|38j|o
+Guesthouse Liska|mh||||||1ul|35b|o
+Ha|h|4||Maršala Tita|88000||1ox|3av|o
+Heritage hotel Villa Fortuna|h|||Rade Bitange 34|88000||1uh|361|o
+Hipp|mh||||||1zn|2vf|o
+Hostel Balkaneros|ah|||Maršala Tita 189|88000||1sz|381|o
+Hostel Dada|ah|||B. Knežića 7|88000||1v5|37y|o
+Hostel David|ah|||Pere Lažetića 6|88000||1wc|36f|o
+Hostel Enardi|ah|||Fra Ambre Miletića 21|||1tn|35m|o
+Hostel Fig|ah||||||1wd|36h|o
+Hostel Golden Bridge|ah|||Mladena Balorde 45|88000||1wi|36l|o
+Hostel Hercegovina|ah|||Trg 1. Maj Br. 11|||1us|36s|o
+Hostel Majdas|ah||||||1w9|36c|o
+Hostel Miran|ah|||Pere Lažetića|||1wb|36a|o
+Hostel Mirror|ah|||Braće Krpo 7|||1wg|36c|o
+Hostel Musala|ah|||Krpina 2|||1vz|372|o
+Hostel Nina|ah|||Celebica 18|88000||1sz|38a|o
+Hotel|h||||||167|3dh|o
+Hotel Almira|h||||||1u2|36s|o
+Hotel BUNA|h|4||Buna bb|88000||148|3e9|o
+Hotel Bristol|h|4||Mostarskog bataljona|88000||1vt|35v|o
+Hotel Bulevar|h||||||1ug|35r|o
+Hotel Emen|h|||Oneščukova 32|88000||1tw|36o|o
+Hotel Emerald|h||||||1l7|3c4|o
+Hotel Hercegovina|h|||Bišće Polje|88104||1mn|3bj|o
+Hotel Kriva Ćuprija 1|h||||||1ts|36l|o
+Hotel Malta|h||||||1n1|3bb|o
+Hotel Mepas|h|||Kneza Višeslava bb|88000||1wz|34e|o
+Hotel Neretva - Tapestry Collection by Hilton|h|||Lacina|88000||1vw|364|o
+Hotel Old Town Mostar|h||||||1u1|36p|o
+Hotel Park|h||||||26c|1h9|o
+Hotel Patria|h|||Franjevačka 24|88000||1u3|34y|o
+Hotel Pellegrino|h||||||1vg|36j|o
+Hotel Radobolja|h||||||1u7|321|o
+Hotel Rivero|h||||||1x3|37u|o
+Hotel Tere|h||||||1xf|36r|o
+Kapetanovina|h||||||1tk|36z|o
+Kolo|mo||||||14b|3hh|o
+Kriva Ćuprija|mo||||||1ts|36p|o
+Kriva Ćuprija II|h|4||Maršala Tita 186|88000||1ta|37u|o
+Ljetnikovac Radobolja|h||||||1wa|2vc|o
+Lovely Bosnian Home|mh|||Husrefovica 16|||1vj|36a|o
+Lovely Home|ah|||Braće Fejića 26|88000||1vi|36k|o
+M17|mo||||||un|32i|o
+Marriott - Ruža|h||||||1u5|36g|o
+MontaNaro|mo|||Podvelezje bb|88000||1ly|3y1|o
+Most|h|||Adema Buća 100|||1uk|35y|o
+Motel Aura|h||||||1ku|3cd|o
+Omer Lakise|ah||||||1w9|36g|o
+Pansion Fenix|mo||||||1o7|37o|o
+Pansion Infinity|mh|||Gojka Vukovića 20b|88000||1te|372|o
+Pansion Nur|h|||Jusovina 8b|88000||1tp|36z|o
+Pansion Oscar Summer Garden|h|||Oneščukova 33|||1ts|36n|o
+Pansion Čardak|h|||Jusovina 3|88000||1tp|36x|o
+Pansioni Centar|mh||||||1jz|3e5|o
+Pasion Nur|ah|||Kneza Mihajla Viševića Humskog|||1un|35i|o
+Rooms Deny|ah|||Čelebića|||1sz|384|o
+Royal|h||||||25u|1d8|o
+Sinan Han|mo|||Gojka Vukovića|||1te|374|o
+Snježna kuća|h||||||2sw|4cd|o
+StarMO Hostel|ah||||||1ua|37z|o
+Stari Grad|mh||||||1uh|35v|o
+Studentski Centar Mostar|ah||||||1wy|31t|o
+Tabhana Apartenment|mh||||||1tz|372|o
+Taso Guest House|ah|||Maršala Tita 187|88000||1sz|381|o
+Tetka Mana house|mh||||||1cs|353|o
+Verso|h||||||1ud|35j|o
+Vienna Story|mh||||||1v6|37r|o
+Vila Delux|mh||||||12b|3ix|o
+Vila Vežić|mh||||||215|380|o
+Villa Anja|mh||||||1s2|37l|o
+Villa Anna|h||||||2bz|3k3|o
+Villa Anri|h||||||1ti|36z|o
+Villa Bojčić|h||||||1yn|36n|o
+Villa Demadino|h|||Muje Bajevića 5a|88000||1tp|36f|o
+Villa EDEN|h||||||1ub|38f|o
+Villa FELLINI|mh||||||1un|37j|o
+Villa Floris|h|||Fra Ambre Miletića 50|88000||1tr|352|o
+Villa Globus|mh|||Drage Palavestre 6|88104||1uy|37b|o
+Villa Hum|mh||||||1u0|34m|o
+Villa Ivanković|mo||||||157|3el|o
+Villa Lejla|h||||||1tl|37t|o
+Villa Milas|h|3|||||1tt|35v|o
+Villa Monera|h||||||1t1|371|o
+Villa Nar|mh||||||1s5|37h|o
+Villa Palma|h|3|||||1sf|394|o
+Villa Polonia|h||||||1u0|32p|o
+Villa Salvia|h|3||K. A. de Rivere 1|88000||1tw|35k|o
+Villa Sann|h||||||1wh|368|o
+Villa Sara|h|||Lacina|88000||1w9|366|o
+Villa Zlatni dol|h|3|||||2gb|2li|o
+Đulić|h||||||23n|1ht|o
+Šeherzada|mo||||||259|1kt|o
+MM Residence|ap||14||88000||1v1|35h|mo
+Apartments Aldi Mostar|ap||6|H. Zahirovića lace 69A|88000||1x5|36c|mo
+Villa Zulfikar|ap||5|Kosor bb|||14w|3k0|mo
+Mostar View|ap||4||||1v1|37x|mo
+Holiday Resort Bevel|ap||2||||1us|2x7|mo
+Apartman Mostar|ap||1|Franjevačka 16|88000||1u5|35f|mo
+CityMO|ap||1|Vukovarska bb|88000||1y1|32n|mo
+Stan na dan Zrinjski|ap||1|Stjepana Radića bb|88000||1wo|322|mo
+Anonimelove|ap|||Lacina 5|88000||1w0|365|mo
+Apart AS|ap||||||1ui|366|mo
+Apartman Balkon|ap|||Mostarskog bataljona 3|88000||1vq|35u|mo
+Apartman Dva|ap||||||1v9|35y|mo
+Apartman Filip|ap||||||1tj|32j|mo
+Apartman Nicol|ap||||||1um|333|mo
+Apartman Pranić|ap|||84|88000||1as|3c8|mo
+Apartment Andjela|ap|||Franjevačka 52a|88000||1u6|34o|mo
+Apartment Angels|ap||||||1w8|32w|mo
+Apartment Cactus|ap||||||1to|36x|mo
+Apartment Cupcake|ap||||||1wy|33x|mo
+Apartment Leonis|ap||||||1wf|35i|mo
+Apartment Lucija|ap||||||1x3|32i|mo
+Apartment Marina|ap|||Ciglana|88000||1tg|31z|mo
+Apartment Merak|ap||||||1xk|36i|mo
+Apartment Nene|ap|||Gojka Vukovića bb|||1tk|36u|mo
+Apartment Oasis|ap||||||1xx|31w|mo
+Apartment Solis|ap||||||1w8|36r|mo
+Apartment Thea|ap||||||1wk|36a|mo
+Apartment White Hill|ap||||||1wr|31e|mo
+Apartments Ajla|ap||||||1ta|37d|mo
+Apartments Deni|ap||||||1uf|37s|mo
+Apartments L&U|ap||||||1wj|31e|mo
+Appartement touristique (nom non renseigné)|ap|||224|88000||1z2|33g|mo
+Appartement touristique (nom non renseigné)|ap|||Vukovarska 19|||1xs|330|mo
+Appartement touristique (nom non renseigné)|ap|||Kralja Tomislava 11 D|||1vt|32s|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vw|36j|mo
+Behmen's Resort Apartments & Family House|ap||||||1wo|36k|mo
+BlueSky Apartments|ap|||Braće Đukića 9|88000||1te|36x|mo
+Boutique Apartment Mostar|ap||||||1wk|367|mo
+Casablanca Apartment|ap||||||1vx|38f|mo
+Centropolis|ap||||||1xd|34p|mo
+CheapSleep|ap||||||1uz|35m|mo
+City Apartment One|ap|||Tutina 1a|||1v0|360|mo
+City Appartments|ap||||||1y0|32l|mo
+City Mid Apartment|ap||||||1uu|330|mo
+Duplex Apartment|ap||||||1wq|349|mo
+Eka|ap|||Hadžiomerovića|88000||1uo|365|mo
+Guest House "Nana"|ap|||Maršala Tita 14|||1wk|36r|mo
+Guest House Vanja|ap||||||1v1|35a|mo
+Gunga|ap||||||1tu|36q|mo
+Hacienda Sunrise|ap|||B. Knežića 9|88000||1v7|37z|mo
+HelloSky Apartment|ap||||||1x9|33g|mo
+Holiday Home Rozić|ap||||||1v1|2xc|mo
+Hôtel (nom non renseigné)|h||||||1wm|368|mo
+Julian|ap||||||1u2|34v|mo
+Lugalo Apartment|ap||||||1u1|34c|mo
+Luxury Apartment Concept|ap||||||1xf|36j|mo
+Luxury Apartment Crystal|ap||||||1tt|35o|mo
+Luxury Studio Yasmine|ap|||Mostarskog bataljona 4|||1vs|35r|mo
+Luxury apartment black and gold|ap||||||1uw|35o|mo
+MT Apartment|ap||||||1ug|330|mo
+Maslo apartment|ap||||||1vy|38e|mo
+Mlinica|ap|||Oneščukova|88000||1ty|378|mo
+Motel (nom non renseigné)|mo|||Ulica XII 87|88000||1vc|386|mo
+Old Bridge Terrace Apartment|ap||||||1tr|37g|mo
+Orca Centar|ap||||||1xg|34f|mo
+Pansion Bubalo|ch|3|||||1tu|321|mo
+Pansion Isa|ap||||||1v5|36p|mo
+Pansion Ponte|ap||||||1s2|37g|mo
+Pansion Ćosić|ch||||||1u0|32l|mo
+Platz|ap|||Zalik|88000||20b|37i|mo
+Podhum Apartments|ap|||Fra Ambre Miletića 88|88000||1tz|34i|mo
+Royal Apartments|ap||||||1v3|354|mo
+Smart Home Mostar|ap||||||1vy|34r|mo
+Stan Joker|ap||||||1vn|32y|mo
+Stan na dan Alfa|ap||||||1xy|32v|mo
+Stan na dan Aria lux|ap||||||1uk|33j|mo
+Stan na dan Bony|ap|||Dr. Mile Budaka|88000||1x7|35a|mo
+Stan na dan Mostar apartman DEVETKE|ap||||||1yu|31g|mo
+Sun Valley Apartments|ap||||||1pw|3a5|mo
+Sundari Guest House|ap||||||1wg|36f|mo
+Varda|ch||||||2wl|4cv|mo
+Vila Guma|ap||||||23j|3dy|mo
+Vila Mostar|ap||||||1wd|36d|mo
+Vila Zahumka|ap||||||1uv|34p|mo
+Villa Botticelli|ap|||Muje Bajevića|||1tp|36e|mo
+Villa Hodžić|ap||||||1va|35y|mo
+Villa Nadin|ap||||||1s4|37i|mo
+Villa Tamara|ap|||Akademika Ivana Zovke 14A|88000||1ub|33o|mo
+Wild River Apartments|ap|||Gojka Vukovića|88000||1st|37g|mo
+@ba_meugorje|43.0|17.5|ba|Međugorje
+Hotel Palace Medjugorje|h|4|67|Bana Josipa Jelačića 4|88266||1ge|1eb|o
+Hotel Quercus|h|4|43|Dr. Franje Tuđmana 9|88266||1i2|1ee|o
+Pansion Stipanović|mh||21||88266||1k7|1au|o
+Casa Dela|h||8|Bencuni 19|88266||1ic|1a9|o
+Aldona|mh||||||1gg|1ei|o
+Ana|h|||Kacide 4|||1fm|1dh|o
+Angela|h|||Kacide 2|||1fm|1dg|o
+Antonio|h||||||1hh|1dx|o
+Aurora|h|||25|||1h0|1fh|o
+B&A&J&A d.o.o.|mh|||2|||1g2|1gl|o
+Barbarić|h||||||1hw|1dp|o
+Bevanda|h||||||1ha|1d5|o
+Bojić|mh|||64|||1fl|1d3|o
+Boženka i Ivan|mh||||||1gu|1fl|o
+Chicago|mh||||||1fp|1gi|o
+Cross|mh|||Franjevačkih Mučenika 71|||1fi|1dg|o
+Damar|h|||Fra Slavka Barbarića 16|||1h2|1ep|o
+Dubrovnik|h|||Pape Ivana Pavla II 10|||1h2|1dq|o
+Ero|h|||Kardinala Stepica 49|||1io|1c0|o
+Family|mh|||Fra Vendelina Vasilja 2|88266||1f3|1d0|o
+Fo'Rest village resort|h||||||1ij|193|o
+Franka|mh|||43|||1g0|1dg|o
+Globtour Inn|h|||Bijakovići bb|88266||1gu|1ff|o
+Glorija|h||||||1hi|1du|o
+Gmv|h||||||1i4|1dm|o
+Haus St. Josef|mh|||60|||1fr|1d8|o
+Herceg Etno Selo|h|4|||||1kh|171|o
+Hotel Brotnjo|h||||||1qv|1hw|o
+Hotel Grace|h||||||1hc|1dd|o
+Hotel Herceg|h||||||1ic|1cu|o
+Hotel IN|h||||||1hi|1d3|o
+Hotel Ivanković|h||||||1f0|1fy|o
+Hotel Joy|h||||||1ax|15t|o
+Hotel Marino|h|3|||||1h7|1eg|o
+Hotel Martin|h||||||1hl|1d2|o
+Hotel Matal|h|3|||||1hc|1ef|o
+Hotel Mir|h|3|||||1g5|1fk|o
+Hotel Quattro|h||||||1j2|1bt|o
+Hotel Sole|h|4|||||1iq|1ea|o
+Hotel Wojtyla|h|||Franjevačkih mučenika 28A|88266||1gc|1db|o
+Ihtis|h||||||1iw|1c8|o
+Ita|mh||||||1fo|1g9|o
+Iva|mh|||Franjevačkih Mučenika 17|||1gf|1dn|o
+Jadranka & Jozo|mh|||Pape Ivana Pavla II 82|88266||1i2|1dw|o
+Jana|h|4|||||1gw|1ep|o
+Jarkić|mh|||Fra Slavka Barbarića 54|||1g2|1fy|o
+Jelka|mh|||Podbrdo 20|||1ec|1fe|o
+Jerko|h|||23|||1gd|1dn|o
+Karolinapen|mh||||||1en|1ci|o
+Kata|mh|||Fra Slavka Barbarića 13|||1h5|1ep|o
+Klara|mh||||||1fj|1d0|o
+Krstine|h|||65 65|88266||1kz|19p|o
+Laudato|h||||||1eg|1fh|o
+Leone|h||||||1gv|1ec|o
+Luburić|h|3|||||1jt|1bx|o
+Luna|h||||||1h3|1ez|o
+Magnificat|h||||||1dh|1f0|o
+Marben|h||||||1hm|1df|o
+Matali|mh||||||1i2|1dt|o
+Medić|mh||||||1gn|1du|o
+Medjugorje Hotel & Spa|h|||Fra Slavka Barbarića 29|88266||1h0|1fp|o
+Merci|h|||45|||1fy|1di|o
+Milina|h|||7|||1hh|1e0|o
+Mir|mh||||||1ic|1dd|o
+Mts|h||||||1ht|1dr|o
+Nicola|h|4|||||1y9|1ng|o
+Obala|mh||||||1h8|1da|o
+Olea Vitis|h||||||1iq|1c5|o
+Olivia|h|||52|||1fy|1db|o
+Orbis 2|h||||||1gh|1dr|o
+Orbis 3|h||||||1gx|1dt|o
+Pansion "NN"|h|||Franjevačkih mučenika 12|88266||1gm|1df|o
+Pansion Ambro|h||||||1im|1cc|o
+Pansion Bencun|h|3|||||1if|18k|o
+Pansion Cago|mo|||Franjevačkih mučenika 28|88266||1ga|1dg|o
+Pansion Ivan|h||||||1j2|1bo|o
+Pansion Ivona|h||||||1ij|1ag|o
+Pansion Maglica|mh|||Franjevačkih mučenika 66|88266||1fk|1d1|o
+Pansion Nada|h||||||1ga|1dn|o
+Pansion Porta|h||||||1it|1ao|o
+Pension Camera Ljubica|mh||||||1iu|197|o
+Pero šego|mh|||51|||1fv|1dg|o
+Pervan|h|5|||||1gk|1e1|o
+Phoenix|h||||||1i8|1dv|o
+Primorac|h||||||1hu|1du|o
+Restaurant - pansion Palma|h|||33|||1g7|1dl|o
+Rooms Sole correct location|mh||||||1hw|1ca|o
+Rosanda|h||||||1i1|1dm|o
+Slavonija|mh|||1|||1fx|1gi|o
+Soldo|h||||||1it|18q|o
+St. Nicola|h|||38|||1gn|1fh|o
+Sulic|h||||||1hd|1ek|o
+Tau|h||||||1fi|1dp|o
+Toni|h|||55|||1fs|1de|o
+Vesna|h|||19|||1ge|1dv|o
+Villa Aurora|h|3|||||1if|184|o
+Villa Gabriel|h|||Fra Vendelina Vasilja 1|88266||1f3|1cw|o
+Villa M|h||||||1fo|1cj|o
+Villa Monaco|h||||||1q6|1di|o
+Villa Monaco|h|||Fra Vendelina Vasilja 9|88266||1ez|1cu|o
+Villa Pace|h||||||1gu|1eh|o
+Villa Regina Hotel|h||||||1hd|1dd|o
+Villa San Antonio|h|||Bana Josipa Jelačića 9|88266||1gk|1ek|o
+Villa Santa Maria Međugorje|h|4||Dr. Franje Tuđmana 7|88266||1i3|1eb|o
+dental grace|h||||||1hi|1ds|o
+hotel dina|h||||||1hf|1d7|o
+Željko|h||||||1fn|1ct|o
+Apartments Laura|ap|||Vukovarska 26c|88266||1hg|1eh|mo
+Beno|ap||||||1ha|1dk|mo
+Glory|ch|3|||||1i6|183|mo
+Ivanka & Rajko Elez|ch||||||1h7|16i|mo
+Pansion Panna Marija|ch||||||1fr|1j6|mo
+Slapovi|ch||||||18f|tn|mo
+Villa Zovko|ch||||||1hu|16q|mo
+Vinoteka Dodig|ch||||||1kb|19s|mo
+villa Mia|ap||||||1h4|1cy|mo
+@ba_banjaluka|44.5|16.9|ba|Banja Luka
+Courtyard by Marriott Banja Luka|h|4|118|Prvog krajiškog korpusa 33|78000||253|29n|o
+Hotel Integra|h|4|67|Kralja Petra I Karađorđevića 129|78000||24z|2a2|o
+Hotel Palace|h|4|66|Kralja Petra I Karađorđevića 60|78000||22v|287|o
+Hotel Jelena|h|4|54|Jovana Dučića 25|78000||24y|27g|o
+Hotel Slavija|h|3|48|Kralja Petra I Karađorđevića 85a|78000||22s|27v|o
+Hotel Moskva|h|4|40|Skendera Kulenovića 83|78000||215|26t|o
+Hotel Grand|h|4|28|Subotička 3|78000||2dq|2af|o
+Hotel Galeria|h|4|25|Novice Cerovića 30|78000||22l|2b8|o
+Hotel Zlatna Kruna|h|4|24|Knjaza Miloša 100|78000||2c9|2ds|o
+Motel Orthodox|mo|3|16|Vojvode Uroša Drenovića 101|78000||1qt|1z4|o
+Motel Mig|mo||15|Filipa Macure 23|78000||20m|250|o
+Hotel Tanja|h|3|13|Rade Vranješević 1|78000||23i|2dr|o
+Dragana|mo||12|Vojvode Uroša Drenovića 129|78000||1ol|21e|o
+Dass|h||3|Dr Jovana Raškovića 55|78000||25w|24j|o
+"PRAG" Banja Luka|ah||||||278|23l|o
+Apart Hotel Integra|h|||Trg Republike Srpske 8|78000||259|2b1|o
+City Hostel Banja Luka|ah||||||26r|2ds|o
+Herz|ah|||Milana Rakića 22|||22a|2a2|o
+Hostel Banja Luka|ah|||Srpskih ustanika 26|78000||202|2bi|o
+Hostel Cuba|ah|||Đure Jakšića 18|78000||224|26e|o
+Hostel Evropa|ah|||Marka Lipovca 29|78000||2ah|2c4|o
+Hostel Havana|ah|||Prvog krajiškog korpusa|||24y|29r|o
+Hostel Room|ah|||Knjaza Miloša 118|78000||2cb|2dr|o
+Hotel Astorya|h|4||Krajiških brigada 3|78000||23n|262|o
+Hotel Banja Luka|h|3||Ivana Gorana Kovačića 56|78000||2am|2at|o
+Hotel Bosna|h|4||Kralja Petra I Karađorđevića 97|78000||23v|28t|o
+Hotel Cezar|h|4||Dr Mladena Stojanovića 123|78000||27g|2cr|o
+Hotel Fortuna|h|4||Rakovačkih rudara 12|78000||29v|29p|o
+Hotel IN|h|4||Knjaza Miloša 10a|78000||28y|2d8|o
+Hotel Ideja|h|3||Meše Selimovića 6|78000||22b|27g|o
+Hotel Jola|h|4||Ivana Gorana Kovačića bb|78000||28l|2bd|o
+Hotel Kamel|h|3||Slobodana Jovanovića 41|78000||25u|288|o
+Hotel SistemS|h|4||Marka Lipovca 165|78000||2a9|2b6|o
+Hotel St.Georgije|h|4||Krajiških brigada 2|78000||242|26b|o
+Hotel Talija|h|4||Srpska 9|78000||23d|29l|o
+Hotel Vidović|h|4||Ivana Franje Jukića 11|78000||230|290|o
+Hotel Vila Vrbas|h|3||Brace Potkonjaka 1|78000||21m|28k|o
+Kumovi konaci|mh||||||1j9|1as|o
+Motel Alibi|mo|||Od Zmijanja Rajka 6|78000||1xw|240|o
+Motel Kobilj|mo|3||Od Zmijanja Rajka 70|78000||1x1|1zk|o
+Motel Signal|mo|||Ciglane 65|78000||2j6|285|o
+Provence|mh||||78000||20l|284|o
+Sajo|mh|||Patrijarha Arsenija Čarnojevića 13|78000||20g|28h|o
+Snek|mh||||||23f|295|o
+Tradicija|mh|||Veljka Mlađenovića bb|78000||22z|2hq|o
+Vendela Club|ah|||Jovice Savinovića 131|78000||286|26p|o
+Villa Dvorište|mh|||Patre 5|78000||225|27o|o
+Villa Elon|mh|||bb|78000||291|1n9|o
+Zeleni most hostel|ah||||||20k|26e|o
+Vila Tawil|ap||8|Solunska 35|78000||21p|26a|mo
+Ajax apartman|ap|||Njegoševa 2|78000||25z|295|mo
+All White|ap|||Branka Ćopića 13|||24q|2c7|mo
+Apartman Jelena|ap||||||268|26r|mo
+Apartman Olivia|ap|||Dragiše Vasića 7|||25x|29x|mo
+Banja Luka|ap||||||22a|27h|mo
+Bingo apartmani|ap||||||2eo|2f1|mo
+Casa Rustica|ap|||Starog Vujadina bb|78000||1w0|2bk|mo
+Chalet (nom non renseigné)|ch||||||1pi|21t|mo
+Chalet (nom non renseigné)|ch||||||1p1|22f|mo
+Chalet (nom non renseigné)|ch||||||1oy|24b|mo
+Chalet (nom non renseigné)|ch||||||1ov|268|mo
+Chalet (nom non renseigné)|ch||||||1pd|25i|mo
+Chalet (nom non renseigné)|ch||||||1pu|252|mo
+Chalet (nom non renseigné)|ch||||||1qb|24x|mo
+Chalet (nom non renseigné)|ch||||||1q3|27e|mo
+Chalet (nom non renseigné)|ch||||||1tf|20f|mo
+Chalet (nom non renseigné)|ch||||||1in|2k3|mo
+Cozy Apartment City Center|ap||||||225|27f|mo
+Hacienda Pavić|ap|||Starog Vujadina 46|78000||1xd|2a6|mo
+Ideal|ap||||||23f|29w|mo
+M Lux apartments|ap|||Krajiških brigada 103|78000||255|26w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||268|25c|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vasilija Ostroškog 30|78000||2bg|2eg|mo
+Motel (nom non renseigné)|mo||||||28m|2bu|mo
+Ranč Vranješ|ap||||||1xh|2aa|mo
+Royal Apartmani|ap|||Miloša Crnjanskog 63|||28l|2a7|mo
+Swiss|ap||||||28q|2ah|mo
+Villa Štern|ap|||Branka Radičevića 2|78000||23u|28a|mo
+@ba_neum|42.7|17.4|ba|Neum
+Apartman Darden|mh||4|Mimoza 116|88390||1oc|1px|o
+Apartmani|mh||||||1ou|1of|o
+Apartmani Iva|mh||||||1rx|1nt|o
+Ero|mh||||88390||1rn|1ki|o
+Grand Hotel Neum|h|||Zagrebačka 2|88390||1p9|1oe|o
+Hotel Adria|h|||Zagrebačka 2a|88390||1p0|1p5|o
+Hotel Agava|h|||Zagrebačka 2d|88390||1ow|1pa|o
+Hotel ORKA|h|||Jazine bb|||1mr|1ra|o
+Hotel Posejdon|h||||88390||1rs|1j5|o
+Jadran|h||||||1q6|1o2|o
+Jadranka|mo||||||1rp|1lh|o
+Luna|h|||Zagrebačka 49a|88930||1pc|1os|o
+Marea Hotel & Spa|h|4||Ulica Ruđera Boškovića|88390||1ra|1mf|o
+More|mo||||||1r6|1nd|o
+Putica|mh||||||1pu|1ns|o
+Ravno Station Hotel|h||||||1g1|4el|o
+Sunce|h||||||1qn|1n0|o
+Suzana|mo||||||1r6|1n8|o
+Vapore|h||||||1qv|1mj|o
+Villa Hortus|mh|||Dalmatinska 12|88390||1ot|1q4|o
+Villa Matić|mh||||||1ot|1qw|o
+Villa Plava|mh|||Ruđera Boškovića 58|88390||1rm|1la|o
+Villa Raguž|h||||||1sg|1hr|o
+Zenit|h||||||1rf|1m3|o
+villa Babić|mh|||Mimoza 177|88390||1ob|1q2|o
+villa Barbara|mh||||||1rk|1l3|o
+villa Bellevue|mh||||||1rk|1ky|o
+villa Bora|mh||||||1rm|1k4|o
+villa Cytrus|mh||||88390||1rz|1iu|o
+villa Karaka|mh||||||1nh|1qj|o
+villa Knežević|mh||||88390||1s0|1it|o
+villa Kresić|mh||||||1rm|1lj|o
+villa Marica|mh||||||1ng|1qm|o
+villa Matusko|mh|||Mimoza 106B|88390||1oj|1q5|o
+villa Millenium|h||||88390||1s3|1ie|o
+villa Nova|mh||||||1rk|1l6|o
+villa Obad|mh|||Mimoza 122|88390||1oa|1pw|o
+villa Obradović|mh||||||1p9|1oy|o
+villa San|mh||||||1nj|1qi|o
+villa Tiha Luka|mh|||Mimoza 124|88390||1o9|1pv|o
+Apartman Villa Luce|ap|||Mimoza 88|88390||1oj|1ph|mo
+Apartmani Hukic|ap|||Mimoza 130|88390||1o5|1ps|mo
+Apartmani Jure|ap||||88390||1ph|1ns|mo
+Apartmani Liberan|ap||||||1r8|1og|mo
+Apartmani Omerbasic|ap|||Mimoza 86|88390||1oj|1pg|mo
+Apartmani Tia|ap||||||1nd|1qt|mo
+Hôtel (nom non renseigné)|h||||||1oq|1pa|mo
+Hôtel (nom non renseigné)|h||||||1qw|1mr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rs|1lu|mo
+Maison d'hôtes (nom non renseigné)|mh||||88390||1oc|1q2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ot|1qv|mo
+Villa Neum|ap|||Primorska 85|||1rz|1im|mo
+Villa Senka|ap|||Hrvatskih velikana 39|88390||1pr|1ns|mo
+@ba_trebinje|42.5|17.9|ba|Trebinje
+The Red Door|mo||5||||1oz|3kd|o
+Konak kod Danke|mh||2|Jovana R. Deretića 41|89101||1pu|3hv|o
+Apartamenti Jelena|mo|||Vožda Karađorđa bb|||1mn|3bc|o
+Guesthouse Vrelo Oko|mh|||Zasadska 43|89101||1n3|3di|o
+Hotel Apis|h|||Voja Koraća 17|89101||1l9|3il|o
+Hotel Central Park|h||||||1mv|3ff|o
+Hotel Integra|h|||Trg Travunije 1|89101||1mn|3fw|o
+Hotel Leotar|h|||Obala Luke Vukalovića 1|89101||1ml|3gw|o
+Hotel Nar|h|||Republike Srpske 35|89101||1kx|3i9|o
+Hotel Platani|h|||Cvijetni Trg 12|89101||1mp|3fs|o
+Hotel SL Industry|h||||||1ot|3ka|o
+Hotel SL Panorama|h||||||1lj|2zq|o
+Hotel Viv|h||||||1m6|3h9|o
+Humsko|h|||Stari grad|89101||1mo|3gd|o
+Iva apartments|mh||||||1jz|3fw|o
+Jazina Club 1972|h|||Jazina 1|89101||1kx|4o3|o
+Motel San|mo||||||1ms|3hq|o
+Polako|ah|||Vožda Karađorđa 7|89101||1n2|3e1|o
+Sesto Senso|h|||Obala Mića Ljubibratića 3|89101||1mw|3gq|o
+Vila Zlatan|mh||||||18l|224|o
+Vinarija Andjusic|mh|||Dracevo bb Popovo polje Dracevo|89000||2qu|19v|o
+Apartman Nadja|ap||2|Преображенска 8|89101||1m4|3fz|mo
+Forest Relax|ap||2|Dobrovoljačka 9|89101||1o4|3f6|mo
+Tamara Vinogradi|ap||2|Јефта Дедијера 1|89101||1pl|3h3|mo
+Apartman Nikolić|ap||||||1q5|3hu|mo
+Apartmani Sladjo|ap||||||1mk|3cp|mo
+Apartment Vukojević|ap|||Vojvode Sinđelića 11|89101||1l4|3j1|mo
+Chalet (nom non renseigné)|ch||||||1mp|3g6|mo
+Chalet (nom non renseigné)|ch||||||ze|4fg|mo
+Chalet (nom non renseigné)|ch||||||xw|4is|mo
+Chalet (nom non renseigné)|ch||||||xw|4jm|mo
+Chalet (nom non renseigné)|ch||||||zq|4i3|mo
+Chalet (nom non renseigné)|ch||||||yr|4gl|mo
+Chalet (nom non renseigné)|ch||||||yg|4g7|mo
+Chalet (nom non renseigné)|ch||||||y3|4gg|mo
+Chalet (nom non renseigné)|ch||||||xr|4g3|mo
+Chalet (nom non renseigné)|ch||||||x8|4gv|mo
+Chalet (nom non renseigné)|ch||||||z2|4hj|mo
+Chalet (nom non renseigné)|ch||||||z0|4id|mo
+Chalet (nom non renseigné)|ch||||||wt|4m8|mo
+City Apartmets Trebinje|ap||||||1mw|3dp|mo
+Lea apartmani|ap|||Republike Srpske|||1ky|3id|mo
+Villa Marija|ap|||Svetosavska 21|||1ls|3fv|mo
+Апартман Космај|ap||||||1n6|3ep|mo
+@ba_jahorina|43.6|18.4|ba|Jahorina
+Aparthotel Rajska|ap||16|Olimpijska bb|71423||yw|1cl|o
+Aparthotel Centrala|h||||||11n|1a1|o
+Aparthotel Vučko|h||||||11k|1b0|o
+Apartmani Vukadin|h||||||11w|1a3|o
+Bord|h|||Olimpijska 16|71423||112|1b4|o
+Dom Partizan|h|||Olimpijska 66|71423||zi|1b7|o
+Horizont aparthotel|ap||||||yd|1df|o
+Hotel Bistrica|h|||Olimpijska 29|||10f|1d0|o
+Hotel Jahorina|h|||Olimpijska 37|71423||zg|1cz|o
+Hotel Košuta|h|||Olimpijska 3|71423||zy|1cl|o
+Hotel Nebojša|h||||||10o|1ci|o
+Hotel Snješko|h|||Miloša Crnjanskog 15|71423||11v|19u|o
+Hotel Termag|h||||||11k|1ak|o
+Hotel Vila Tamara|h||||||191|14o|o
+Jahorina apartmani Jović|h|||Obućina Bare 76|71423||10v|18f|o
+Kristal|h|||Miloša Crnjanskog 13|71423||11z|19t|o
+Lavina|h|||Olimpijska 44|71423||z1|1cf|o
+Pansion Bella|mh|||Obućina bare 10a|71423||118|18m|o
+Pansion Winter|mh|||Obućina bare 69|71423||10w|18p|o
+Rajska Vrata|mh|||Olimpijska 41|71420||yt|1c9|o
+Rajska dolina|h|||Miloša Crnjanskog 2|71423||12e|1a9|o
+Rajska dolina lux|h||||||12d|19t|o
+Ruski dom|h|||Olimpijska 27|71423||10i|1dc|o
+Snježna kraljica|mh||||||121|1a1|o
+Studio Jahorina|h||||||zo|1cc|o
+Vila Danica|mh||||||10d|195|o
+Šator|h|||Miloša Crnjanskog 143|71423||10l|19f|o
+Apartmani Elbrus|ap||4|Obućina Bare 120|||10j|196|mo
+Alpha Ski Camp|ap||||||18x|14o|mo
+Apartman Jahorinski IZLOG|ap|||Miloša Crnjanskog 51|71423||125|19c|mo
+Apartmani Dvosjed|ap||||||zb|1c1|mo
+BESTBLICK Apartments Jahorina|ap||||||10j|17q|mo
+Chalete Pahulja|ch||||||18m|14v|mo
+Galeria|ap||||||11t|1ag|mo
+Groodvy House|ap|||Olimpijska bb|71423||102|1cz|mo
+Hôtel (nom non renseigné)|h||||||19m|14c|mo
+Jahorinski konaci|ap|||Miloša Crnjanskog 5|71423||11y|1a2|mo
+Pater Pan|ap|||Obućina Bare 107|||10k|18m|mo
+Prijatelji|ap|||Obućina Bare 125|71423||10g|192|mo
+Villa In Jahorina|ap|||Miloša Crnjanskog 55|71423||12e|192|mo
+Villa Marmot|ch||||||112|18y|mo
+@ba_jajce|44.1|16.8|ba|Jajce
+Domacinstvo na Kraju svijeta|mh||2||||133|1oi|o
+Apartment Stanic|mh||||||18o|1ul|o
+Galić Vila|mh||||||2hn|1v8|o
+Hotel Balkana|h||||||2fp|1wq|o
+Hotel Stari Grad|h|||Svetog Luke 3|70101||1uk|3mr|o
+Jajce Youth Hostel|ah||||||1uy|3kh|o
+Jajce Youth Hostel Central|ah||||||1ui|3mt|o
+Janj|h||||||1de|28n|o
+Janjska kuća|h|4|||||157|2bu|o
+Lovačka kuca - Grabovača|mh||||||22x|3g9|o
+Milić Apartmani|mh||||||2h5|1v1|o
+Motel Ilomska|mo||||||30e|4gm|o
+Motel Kanjon|mo||||||2po|4ez|o
+Motel LAV|mo||||||2xw|2tv|o
+Motel MG Turist|mo||||||1ph|128|o
+Motel Plaža|mo||||||1wh|38m|o
+Outdoor resort Pecka|mh|||Gornja Pecka bb|70267||1p7|sy|o
+Pecka visitor center|mh||||||1p3|ss|o
+Salon Nina|h||||||2dp|27g|o
+Sobe Zizi Guesthouse|mh||||||1uq|3kj|o
+Turist 98|h||||||1un|3ls|o
+Vinac guest house|h||||||1cc|3qs|o
+Zelenkovac|mh||||||298|1ev|o
+Apartman Ema|ap|||Kralja Tvrtka II|70101||1x3|3ib|mo
+Apartman Sunce|ap||||||1uy|3lj|mo
+Apartment Nadija|ap||||||1x3|3ih|mo
+Appartement touristique (nom non renseigné)|ap||||||w8|2is|mo
+Chalet (nom non renseigné)|ch||||||1un|3lf|mo
+Chalet (nom non renseigné)|ch||||||1wh|3ab|mo
+Horizont Apartmans|ap||||||1vs|3mh|mo
+Hôtel (nom non renseigné)|h||||||2fn|1wp|mo
+Nomad Glamping|ch||||||12s|1os|mo
+Pliva|ap|||Hrvoja Vukčića Hrvatinića|70101||1u9|3mn|mo
+Pliva Lake House|ap|||M5, Jajce,|||1xi|3bb|mo
+Rose Apartment|ap||||||1uz|3n0|mo
+Villa Pliva Lake|ap|||Veliko Plivsko jezero|||1ut|39k|mo
+@ba_visegrad|43.6|19.0|ba|Višegrad
+Pansion Jelena|mh||3|Mihajla Pupina 10|73240||1h5|27a|o
+Andrićev konak|h|||Trg palih boraca 4|73240||1en|28f|o
+Lotika Apartment|mh||||||1eo|28j|o
+Motel Aura|mo|||Gavrila Principa 2a|73240||1gm|28y|o
+Motel Okuka|mo||||||1gg|2a3|o
+Rehabilitacioni centar Vilina Vlas|h||||||1pa|2e1|o
+Tomix|mo||||||1ck|2xl|o
+V&P Blagojević|mh||||||1ec|2bz|o
+Višegrad|h||||||1em|28g|o
+Камп „Стари брод“|mh||||||294|1kh|o
+Мотел Браће Ћеска|h||||||2ky|1az|o
+13|ap||||||1dx|27o|mo
+A|ap||||||1e2|27v|mo
+Apartman|ap|||Kralja Petra Prvog 15|73240||1eo|28z|mo
+Apartmani Nikolić|ap||||||1e4|28v|mo
+Atos|ap||||||1ft|2b9|mo
+Center|ap||||||1et|293|mo
+D|ap||||||1f2|2ag|mo
+Dan i noć|ap||||||1e5|28c|mo
+Danijel|ap||||||1fc|286|mo
+Harmony|ap||||||1eo|28y|mo
+Hedonia|ap||||||1fe|2ac|mo
+Helena|ap||||||1fb|289|mo
+Ive Andrića 3|ap||||||1f7|27z|mo
+Lazaro|ap||||||1f6|2ai|mo
+Lučić|ap||||||1fg|2ad|mo
+Maison d'hôtes (nom non renseigné)|mh||||||297|1kl|mo
+Relax|ap||||||1hq|29x|mo
+Ružica|ap||||||1f8|2a3|mo
+Sofija|ap||||||1f7|2a6|mo
+Čugurović|ap||||||1en|28p|mo
+Šarac|ap||||||1et|2ab|mo
+@ba_tuzla|44.3|18.4|ba|Tuzla
+Hotel Vertigos|h||17|Kulina bana 4|||1ut|243|o
+Apartman Hasić|mh|||Behrambegova 4|||1ud|1yz|o
+Dom Penzionera|h||||||1t6|25i|o
+Fondacija EDUCO - St. centar Tuzla|mh||||||1q9|298|o
+Hotel Lukavac|h||||||1t7|10n|o
+Hotel Minero|h||||||1s6|1ye|o
+Hotel Miris Dunja 88|h|||Goli Brijeg 8|75000||1to|24k|o
+Hotel President|h||||||1en|1no|o
+Hotel Salis|h||||||1sq|1w0|o
+Hotel Soni Lux|h|||Kulina bana 8|||1u1|269|o
+Mellain hotel|h||||||1t0|27t|o
+Motel|mo|||Jevrejska 5|||1u2|24u|o
+Motel Ferguson|mo|||Mihatovići 1|75000||1sr|1d5|o
+Motel Milenium|mo||||||1tv|zx|o
+Motel Royal|mo|3|||||1t9|200|o
+Panonska oaza|h|||Džindić Mahala 19|75000||1v7|24i|o
+Pansion "Centar" Tuzla|h||||||1u1|24p|o
+Pansion Kipovi|mh|||Franjevačka 10|75000||1u3|23y|o
+Prenocište Stari Grad|mh||||||1u1|243|o
+Stan na dan Tuzla Banja Residence Apt. B1.3|ap||2|Srpska Varoš 2|75000||1u4|26x|mo
+Apartmani Roki|ap|||Pavkuša|||1uo|25r|mo
+Apartmani Vila Berta Tuzla|ap|||Strajka Mitrovića 48|75000||1uv|2as|mo
+Appartement touristique (nom non renseigné)|ap|||Amalije Lebeničnik 23|75000||1ss|200|mo
+Aqua|ap||||||1qj|2ny|mo
+Avdagic|ap|||Hukići|||1pf|2h1|mo
+Motel (nom non renseigné)|mo||||||1ti|25p|mo
+Nela|ap|||Bulevar 2. korpusa Armije BiH|75000||1sb|26f|mo
+@ba_bihac|44.6|15.7|ba|Bihać
+Ada-M|mo||9|Husrefa Redžića|77000||1ns|1c6|o
+Kuća Delić|mh||3||||14u|1ti|o
+Iapodian Treehouse|mh||1||||14y|1tl|o
+Apartment Magnolija|mh||||||1op|197|o
+Avlija|mo||||||1ns|1b7|o
+Guest House Centar|mh||||||1o4|1b8|o
+Hotel Emporium|h|||Dr. Irfana Ljubijankića 90|77000||1pd|17w|o
+Hotel Opal|h||||||1ov|1bc|o
+Hotel Park|h||||||1n0|1b3|o
+Hotel Paviljon|h||||||1n8|1bk|o
+Irish Hotel|h||||||1mc|1a1|o
+Konak Kod Hame|h|||Grabeška 11|||1n8|1gk|o
+Konak na Uni|mo|||Husrefa Redžića 3|77000||1nt|1c4|o
+Motel Rekić|h|||Ribarska 1|77000||1py|178|o
+Motel Rio Mare|mo|||Jablanska bb|77000||1t3|1ed|o
+Neron Turistički centar|ah||||||122|1pz|o
+Prenoćište Kolibrić|ah|||Franjevačka 6|77000||1ld|18i|o
+Una Rosa|ah|||Krupska 28|||1og|1bh|o
+Villa Una|mo||||||1nj|1cy|o
+Apartman Family|ap||||||1kx|18d|mo
+Apartmani Aman|ap|||Dobrih Bošnjana|77000||1nm|18c|mo
+Apartments Aida|ap|||Dr. Irfana Ljubijankića 62|77000||1ox|19d|mo
+Luxury apartments OENEUS|ap||||||14b|1tu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bihaćkih branilaca 70|||1o3|1ed|mo
+Mila Holiday Home|ap||||||13u|1pb|mo
+Natura Art|ap|||Kućerine|||113|1qy|mo
+@ba_vogosca|43.7|18.2|ba|Vogošća
+ACRO doo|mh|||Hasana Merdžanovića 18|||1ix|16t|o
+Admir Arnautović (Šmrk)|mh|||Poljine|||1jo|1kp|o
+Arnautović Samir priv.kuća|mh|||Kromolj|||1iv|1lw|o
+Duraković Esad|mh|||Barice|||1g5|1cn|o
+Ermin Sirbubalo|mh|||Stara cesta 12|||1fz|1ek|o
+Home Story|h||||||1k3|11y|o
+Hotel Park|h||||||1kp|136|o
+Hotel Sunce|h||||||1k4|128|o
+Kabašaj Muhamed priv.kuća|mh|||Dejzina Bikića 95|||1e0|1i0|o
+Kuldija Sanjin priv.kuca|mh|||Nahorevska|||1lq|1j1|o
+Kulin Dvor|mo||||||1q1|wz|o
+Maglić Adnan|mh|||Poljine|||1kv|1jy|o
+Mezet Miralem i Sadeta|mh|||Poljine|||1lm|1j8|o
+Miran Karabašić priv.kuća|mh|||Stara cesta 16|||1g2|1ep|o
+Motel Bešlić|mo||||||1s2|10u|o
+Muhamed Saleh Abdula|mh|||Branilaca Hotonja 59|||1il|1eg|o
+Musaed Salem priv.kuća|mh|||Mitra Šućura 215|||1js|1ca|o
+Petko Nešković priv.kuća|mh|||Stara cesta 13|||1g3|1ek|o
+Piknjač Adnan|mh|||Poljine|||1jq|1ko|o
+Pinjo Slobodanka priv.kuća|mh|||Stara cesta 15|||1g2|1ej|o
+Rašid Talić priv.kuća|mh|||Nova Željeznička stanica 19|||1nu|x1|o
+Selimović Emir priv.kuća|mh|||Poljine|||1lp|1j5|o
+Villa Sarajevo Vogosca|h|||54|||1lg|xh|o
+guesthouse Haris|mh|||Donji Hotonj IV 74|71320||1il|1dc|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ku|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Poljine|||1ku|1k0|mo
+@ba_kulenvakuf|44.3|15.9|ba|Kulen Vakuf
+Alan 2|mh||1|Krapalj bb|77206||20x|1hv|o
+Apartment Beganovic|mh||||||216|1gu|o
+Jacin konak|ah||||||2eq|35g|o
+Kod Zore|ah||||||1gn|1vk|o
+Kuća Rakića|mh||||||1zs|3l6|o
+Mlinarev San|mh||||||1i1|1t8|o
+Motel Una-c|mo|||Martin Brod bb|||1gq|1vj|o
+N°9|mo||||||1vy|3lo|o
+Pansion Galijašević|mh||||||20r|1gb|o
+Pansion SARAJ|mh||||||21f|1h3|o
+Vacation home ALAN|mh|||Zagrađe 13|77206||20s|1gx|o
+d.o.o. "Platinium"|h||||||1yh|3lz|o
+Villa Nana|ap||8|Unska|77206||22b|1i7|mo
+Unaqua Apartments|ap||4|Krapalj 14|77206||211|1hj|mo
+Apartment Iman|ap||3|Mumina Kurtagica 4|77206||20h|1gt|mo
+Apartman Amela|ap||||||20h|1gq|mo
+Apartment Beganović-Centar|ap||||||20q|1gi|mo
+Apartment Dil|ap|||Huseina Alica 2|77206||20l|1gm|mo
+Apartments Bioland|ap||||||22g|1hy|mo
+Guesthouse "Una-Ostrovica"|ap|||Donji sastavci 20|77206||20h|1fn|mo
+Villa Artemida|ap|||Gecet 7|77206||226|1k2|mo
+@ba_ilidza|43.6|18.1|ba|Ilidža
+Dar Zayed Vacation Hotel|h|5|6|Uglješe Uzelca|||1yd|1h3|o
+Banja Therme Ilidža complex|h||||||1qv|1le|o
+Crystal|h||||||1ql|1l8|o
+Hotel Austria|h||||||1qu|1l3|o
+Hotel Bosna|h||||||1qz|1l1|o
+Hotel Bosna 1|h||||||1s8|1ma|o
+Hotel Elegance|h|3|||||1sp|1kq|o
+Hotel Hercegovina|h||||||1qr|1lf|o
+Hotel Hills|h|||Butmirska cesta 18|71210||1r0|1n8|o
+Hotel Hollywood|h|||Dr. Mustafe Pintola 23|71000||1ro|1m2|o
+Hotel Terme|h||||||1r1|1lp|o
+Hotel Terme main building|h||||||1r2|1ln|o
+Malak Regency Hotel|h|||Hrasnička cesta|71210||1q1|1m3|o
+Spajalica|ah||||||1r6|1kw|o
+Vikend kuća|mh||||||26n|1ip|o
+Hôtel (nom non renseigné)|h||||||1qo|1ko|mo
+Hôtel (nom non renseigné)|h||||||1qq|1ld|mo
+Hôtel (nom non renseigné)|h||||||1r4|1lk|mo
+Motel (nom non renseigné)|mo||||||1jg|1n0|mo
+@ba_teslic|44.3|17.2|ba|Teslić
+Hotel "Hajdučke vode"|h|3|22||||2ab|32q|o
+Apolon|h|3|||||2fe|1ct|o
+Caffe EDEN|mh||||||2f1|62h|o
+Hotel Hercegovina|h||||||28s|59a|o
+Hotel Kardial|h||||||28y|58h|o
+Hotel Krajina|h||||||28u|591|o
+Hotel Posavina|h||||||290|58t|o
+Hotel Srbija|h||||||28g|58y|o
+Hotel St. Petar|h||||||2fa|1cs|o
+Jesik|mh|3|||||1js|2e3|o
+Motel Jotan|mo|1|||||2b8|31u|o
+Motel Kiseljak|mo||||||28z|57c|o
+Motel Rođo|mo|||Đulić bb|74270||2as|4rg|o
+VILA GAJ Srebrenik|mh||||||1bv|1vx|o
+Јелић|mh||||||2a8|53g|o
+Трогир|h||||||1fv|4ss|o
+Birko|ap||||||2f2|1dc|mo
+Motel (nom non renseigné)|mo||||||2ge|51f|mo
+@ba_brcko|44.6|18.3|ba|Brčko
+365 Restaurant & Hotel|h|||Vuka Stefanovića Karadžića 37|||252|3yy|o
+Antunovic|h||||||26f|3po|o
+Aparthotel Park|ap||||76100||22z|3ws|o
+Arco|ah||||||26p|3p7|o
+Bakarni Lonac|h||||||2cz|3jh|o
+Evropa|h||||||28b|3m4|o
+Harmonija|mo||||||1mm|1wr|o
+Hotel Jelena|h|||Bulevar mira 5|76100||24w|3y7|o
+Hotel Park|h||||||sw|1hs|o
+Majevička Kuća|mo|||Semberska 81|||1yf|44h|o
+Motel Gradina|mo||||||ss|1hh|o
+Orion|h||||||1c6|1nm|o
+Brcko Rent|ap||3|Bulevar mira 4|76120||254|3xr|mo
+Appartement touristique (nom non renseigné)|ap||||||247|3zq|mo
+Berlin Apartman|ap||||||24m|3xu|mo
+Felicita|ap||||||20x|41e|mo
+Hôtel (nom non renseigné)|h||||||25d|3um|mo
+Moskva Apartman|ap||||||24m|3xu|mo
+@ba_doboj|44.4|17.8|ba|Doboj
+Bistrica|mo||||||1d3|29z|o
+Hotel AA Jelah|h||||||1z4|19a|o
+Hotel Brčko gas|h||||||2ii|25y|o
+Hotel Galeb|h||||||14s|2b8|o
+Hotel INTEGRA|h||||||2it|24y|o
+Hotel Park|h|4||Kneza Lazara 1|74000||2kb|26x|o
+Hotel Split|h||||||235|1k5|o
+Motel Gajić|mo||||||3id|205|o
+Ukus Hotel & Boutique|h||||||1q6|1js|o
+Nordsee Holzhaus|ap||2||||3iy|2o9|mo
+Apartmani Kuzmanovic stan na dan|ap||||||2li|27t|mo
+Apartment Katarina|ap|||Busletic BB, Doboj 74000|74000||37r|290|mo
+Apartment Lara|ap|||Svetog Save 31|74000||2jz|27m|mo
+Chalet (nom non renseigné)|ch||||||3l6|1yo|mo
+Chalet (nom non renseigné)|ch||||||22d|1ag|mo
+Laura|ap|||Svetog Save|||2k0|27m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2kw|23o|mo
+Motel (nom non renseigné)|mo||||||2p1|2a2|mo
+@ba_vlasic|44.2|17.3|ba|Vlasic
+Babanovac|h||||||vc|23h|o
+BellaMonte|mh||||||tt|25g|o
+Blanca Resort & Spa|h|5||Babanovac|72270||v9|23u|o
+Central|mo||||||v3|23q|o
+M-Libertas|mo||||||v0|24l|o
+Pahuljica|h||||||vl|23x|o
+Relax|mo||||||vs|23p|o
+Sandy|mh||||||tu|25d|o
+Sunce|h||||||vh|237|o
+Vikend-kuća Luna Vlašić|mh||||||vy|23g|o
+Villa Resident|mo||||||vh|244|o
+Villa Ugar|h||||||va|240|o
+Vlašić|h||||||ve|23x|o
+WinterSport|h||||||vk|238|o
+Chalet (nom non renseigné)|ch||||||sg|1hw|mo
+Chalet (nom non renseigné)|ch||||||t2|1hs|mo
+Pasha|ap||||||v2|23m|mo
+Vikendica Runolist|ap||||||v6|24h|mo
+@ba_seljani|43.5|17.6|ba|Seljani
+Maksumić|mo||27||||19r|1au|o
+Hotel Oaza|h|3|12|Maršala Tita 69|||16e|2sy|o
+Musafir|ah||3|Hadžizulfikara|||15i|2sk|o
+Apartments and rooms MN|mh||||||15l|2sn|o
+Garden City|h||||||12x|2ur|o
+Hostel Stećak|ah||||||17m|2sk|o
+Hotel Jablanica|h|4||Zeljeznika 7|||18t|195|o
+Hotel Konak|h||||||15v|2sm|o
+Motel Konjic|mo||||||17l|2pc|o
+Orahovica|h||||||1cb|2ex|o
+Palma|mo||||||1fe|27g|o
+S&R Hostel|mh||||||1bo|2fx|o
+Appartement touristique (nom non renseigné)|ap||||||1fn|25g|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||y7|2u3|mo
+Motel (nom non renseigné)|mo||||||18i|18v|mo
+Royal Terrace|ap||||||1fp|25b|mo
+Spago Apartment|ap|||Čelebići 20|88404||1ey|2bt|mo
+@ba_autres|42.7|16.2|ba|Bosnie-Herzégovine
+Ada|mh||||||i4t|1el|o
+Domaćinstvo Milijada|mh||||||g66|l4g|o
+Gostionica Zavala|h||||||14x|dqe|o
+Hotel Sanatron|h||||||i4v|1fa|o
+Hotel Una|h||||||i46|1c4|o
+Klub penzionera|ah||||||fli|k7m|o
+Lazić Company|mo||||||ivy|dwv|o
+Metohija|h|||Nemanjina 1|89240||3li|i0w|o
+Motel "La Liberta"|h||||||i1s|1aa|o
+Motel Ada - Donji Rakani|h||||||hqn|t6|o
+Motel Atos|mo|3|||||hsj|8l1|o
+Motel Felikitas|mo||||||hno|8lk|o
+Motel Royal|h||||||fpd|k7l|o
+Mrkaljević|h||||||fjv|k99|o
+Prenoćište TeoTom|h||||||3kr|i1u|o
+Auberge de jeunesse (nom non renseigné)|ah||||||3lh|i1z|mo
+@ba_travnik|44.0|17.4|ba|Travnik
+Aba|mo|3|||||1rf|23n|o
+Hotel "Novi Travnik"|h||||||1c1|215|o
+Hotel IUT|h|3|||||1r3|1wf|o
+Lipa|h||||||1r2|20j|o
+Motel "Andrija"|mo||||||1dw|21x|o
+Oniks|mh||||||1r0|237|o
+Pansion Biletići|mo||||||2ff|1ca|o
+Pansion Vlašić Ski|mo||||||2fc|1c7|o
+Vezir Palace|h||||||1rr|22z|o
+Apartmani Smreka Vlašić|ap|||Babanovac|72270||2fc|1cr|mo
+Apartment Adi|ap||||||1qw|224|mo
+Appartement touristique (nom non renseigné)|ap|||Varoš 10|72270||1r4|231|mo
+Leipzig Square Apartment|ap|||Prnjavor 22|72270||1r3|20a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1en|232|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o8|1v6|mo
+Panorama Travnik|ap|||Gornje Osoje 15|||1r7|23v|mo
+@ba_busovaca|43.8|17.6|ba|Busovača
+City Code Hotel|h||||||32w|2cl|o
+Gajba|h|||9|||31z|2dx|o
+Hotel "Tisa"|h||||||29v|288|o
+Hotel Dubrovnik|h||||||33y|2db|o
+Hotel Zenica|h||||||346|2er|o
+Internacional|h||||||34x|2dq|o
+Motel Bor|mo||||||2o2|1jd|o
+Motel Richi|mo||||||352|2d5|o
+Motel Sunce|mo|||Kaonik|72260||2jx|243|o
+Pansion Mečava|mh|||Busovačke Staje|72260||20l|1kq|o
+Reumal|h||||||19n|2bj|o
+Rudar|h||||||33w|2bw|o
+Ski Mići|mh|||Busovačke Staje|72260||20n|1ks|o
+Chalet (nom non renseigné)|ch||||||17y|169|mo
+Chalet (nom non renseigné)|ch||||||18e|16e|mo
+Hôtel (nom non renseigné)|h||||||33y|2dc|mo
+@ba_blidinje|43.3|17.2|ba|Blidinje
+Bosco|h||||||2po|2t5|o
+Hajdučke Vrleti|mo||||||2q2|2kh|o
+Hotel Posušje|ah||||||1c3|yx|o
+Motel Verdić|mo||||||1u9|1i2|o
+Pansion Vilinac|mh||||||2q8|2u9|o
+Planinska kuća Javorak|mh||||||20u|2se|o
+Achillea|ch||5||||2cn|2d3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1c5|yv|mo
+Aurora|ch||||||2ot|2se|mo
+Jelica|ch|3|||||2sc|2tm|mo
+Motel (nom non renseigné)|mo||||||2pd|2us|mo
+Munika|ch|3|||||2ox|2si|mo
+Pahuljica|ch||||||2q6|2vk|mo
+Tara|ch||||||2py|2u9|mo
+Villa Stone Pearl|ch||||||19h|1b3|mo
+@ba_sinanovici|43.3|17.9|ba|Sinanovici
+Boračko Jezero Motel|mo||||||1x1|10p|o
+Cardak|mh||||||2vb|2il|o
+Eko Selo Bjelimići (kod Džaleta)|mh||||||1up|2jv|o
+Hitko rafting|mh|||Glavatičevo b.b.|88400||1q4|1eg|o
+Hotel Moskva|h||||||1kq|47o|o
+Ljetna Bašta|h||||||2ly|26u|o
+Novi Motel|mo||||||1yk|116|o
+Oko Treskavice|mh||||||266|35p|o
+Pansion Umoljani|mh||||||2vr|2io|o
+Simovica kuce|mh||||||1sl|462|o
+Umoljani Village Hut|mh||||||2uu|2ig|o
+Villa Neretva|h||||||1j1|1qu|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2rc|2td|mo
+Exo log Cottage|ch||||||1sp|1dg|mo
+Planinska kuća Košutić (VIA DINARICA)|ch||||||2gz|2qg|mo
+@ba_istocnosarajevo|43.7|18.2|ba|Istočno Sarajevo
+Apartment Istočno Sarajevo 2|mh|||Hilandarska 7|||xc|19s|o
+Apartment Veletić Istočno Sarajevo|mh|||Aerodromska 33|||u0|140|o
+Barka|mo||||||u2|13w|o
+Green Garden|mo||||||11t|19l|o
+Hotel "Beograd"|h||||||ww|17e|o
+Hotel BOB|h|||Vojvode Momčila Đujića 46a|71123||13h|1lq|o
+Hotel Espana|h|||Ive Andrićа|71123||zh|1a3|o
+M3|h||||||tv|14a|o
+Motel Imzit|mo||||||110|155|o
+Motel Topalović|mo|||Vuka Karadžića 14|71123||zb|1by|o
+Pansion Harmony|h||||||14d|1iu|o
+Veljine|mo||||||yu|19j|o
+Apartment MIA|ap||2|Dabrobosanska 17|71123||yt|17h|mo
+Apartmani Lana (correct location)|ap|||Ferida Srnje 16|71000||11z|18f|mo
+@ba_laktasi|44.7|17.1|ba|Laktaši
+Hotel San|h|4|72|Karađorđeva 44|78250||1kr|1k8|o
+Hotel Pasha|h|3|16|Omladinska 8|78250||1ek|1g0|o
+Hotel Braća Đukić|h||13||||1d5|25n|o
+Motel Antic's|mo|3|9|Omladinska 160|78250||1ig|1ip|o
+Hotel Bijeli dvor|h|3||Svetosavska 136|78250||1co|1eo|o
+Hotel Laktaši|h|4||Karađorđeva 37|78250||1km|1j3|o
+Hotel Vila Viktorija|h|4||Cara Dušana 53|78250||151|107|o
+Hotel Ćubić|h|3||Svetosavska 227|78250||1bg|1de|o
+Kaldera Boutique Hotel|h|||Ulica XVI krajiške motorizovane brigade 103|78250||1zj|1oc|o
+Motel Bomi|mo|3||Prijedorska 2|78250||15p|109|o
+Motel Jezero|mo|3|||||16w|10s|o
+Vikendica Bojan|mh||||||1au|234|o
+Motel (nom non renseigné)|mo||||||1cn|1eo|mo
+@ba_livno|43.6|16.6|ba|Livno
+Motel Bacchus|mo||18|Drinova Međa bb|80101||1jj|32v|o
+Motel Vujeva|mo||10||80101||1vc|2u7|o
+Dinara|h|||Trg branitelja Livna 18|||1r9|34b|o
+Heidi|mo||||||1ev|19g|o
+Hotel Park|h||||||1qe|33h|o
+Motel Panorama|mo||||80101||1kq|31r|o
+Novitas|h|3|||||1pl|322|o
+Apartman Lucija|ap|||Bugojanska 2|80101||1q7|367|mo
+Apartman Luka|ap|||Fra Eugena Matića 17|80101||1po|377|mo
+Apartman Zdenka|ap||||||1oy|2v0|mo
+Appartement touristique (nom non renseigné)|ap||||||1po|377|mo
+Duman|ap||||||1sa|35c|mo
+MaToni Apartment|ap||||||1pz|35h|mo
+@ba_visoko|43.8|18.0|ba|Visoko
+Apartman Balkan|mh||3|Muzaferija 11|71300||1ha|1c0|o
+Aura City Apartman|mh||1|Branilaca 63|71300||1i5|1bx|o
+Bella|mo|3|||||1hp|1qb|o
+Hostel Restaurant Nihad|ah||||||1ml|19t|o
+Hotel "Piramida Sunca"|mo||||||1h6|1ej|o
+Kula Banjer|mh|||1|71300||1ie|1hl|o
+Motel Breza|mo|||Maršala Tita|||1pf|20j|o
+Villa Irena|mh||||||1ho|1co|o
+Apartman Alijagić|ap|||Ibrahima Hodžića 2|||1ic|1ex|mo
+Appartement touristique (nom non renseigné)|ap||||||1bb|1h4|mo
+Green Forest Visoko|ch|||Biskupići bb|71300||1jm|14e|mo
+Holiday Home Nature Neno, Visoko, Bosnia and Herzegovina|ap||||||1eb|199|mo
+Motel (nom non renseigné)|mo||||||1gi|1ef|mo
+@ba_medjugorje|43.0|17.5|ba|Medjugorje
+Forum|h||||||1h7|1f3|o
+Guest house Janja Ostojić|mh|||Kralja Tomislava 34|88266||1ht|1fw|o
+Hotel Kaktus|h|||Neretvanska 25|||1r9|1l4|o
+Ivona|h|||Kralja Tomislava|||1ip|1h2|o
+Leonardo|h||||||1hh|1f6|o
+Pansion Z.M. Susač|mh|||Fra Duje Ostojića 12|88266||1he|1fn|o
+Podrumi Andrija|mh||||||1rp|1u8|o
+Rooms Nikola Ostojic|mh|||Kralja Tomislava 29|||1ip|1fk|o
+Rosabel|h||||||1hd|1fc|o
+Ruža Inn|h||||||1h9|1fa|o
+Verite|mh|||Kralja Tomislava 9|||1hm|1fb|o
+Vionica|mh||||||1m5|1h7|o
+Villa Ivanka|ch||||||1jw|1zm|mo
+@ba_pale|43.6|18.4|ba|Pale
+Alsel doo|mh|||Sumbulovac|||242|1iz|o
+Damis|h||||||1ox|17x|o
+Dva Goluba|h|||Pribanjska 2|71420||1pv|17u|o
+Hotel "Džet set"|h|||Karađorđeva 27|71420||1nw|192|o
+Hotel Forest|h|||Jahorinska 48|71420||1l3|16i|o
+Panorama|h||||||1pm|16q|o
+Planinska kraljica|h||||||1fr|1ex|o
+Tihe Noci Motel|mo|||Pribanjska 1|71420||1pq|17u|o
+Apartman GM|ap||2|Pribanjska 66|71420||1p2|15b|mo
+Apartman Pale|ap||||||1m3|1bm|mo
+Apartmani Berg|ap|||Solunskih dobrovoljaca 43|71420||1rm|1bh|mo
+Appartement touristique (nom non renseigné)|ap||||||1kk|16q|mo
+@ba_bijeljina|44.6|19.0|ba|Bijeljina
+Apartmani|mh||||||1bc|1rb|o
+Hotel "Drina"|h|||Kneza Miloša 1|76300||17n|1pd|o
+Hotel Ras|h||||||1ey|256|o
+Hotel Sveti Stefan|h|||Karađorđeva 102|76311||1lf|21b|o
+Ima Dana|h||||||18c|1pq|o
+Milošević|mo||||||16f|1m1|o
+Motel Braca Lazic|mo||||||1nm|22g|o
+Motel Brđak Ilija|mo||||||18h|1ng|o
+Motel Tomić|mo|||Pantelinska 3|||14c|1k4|o
+Motel Šumice|mo||||||1ap|192|o
+Orhideja|h|||Račanska|||1b3|1qo|o
+Malina Apartmans|ap|||Živojina Mišića 38|||1a5|1ob|mo
+@ba_prijedor|44.8|16.3|ba|Prijedor
+Hotel Bijele vode|h|4|31||||1nm|4q8|o
+Arena - Novi Grad|h||||||29j|th|o
+Bomar|h||||||yc|4qc|o
+Hotel Brčko Gas|mo||||||1ek|368|o
+Hotel Prijedor|h||||||1cb|34m|o
+La pont|h||||||1cf|346|o
+Motel Atlantis|mo|||1. Maja 24|79101||1cp|3bx|o
+Peti Neplan|mo||||||xq|4sa|o
+Apartman Nives 1|ap||1|Славка Родића / Slavka Rodića 2|79000||1ev|38z|mo
+Hôtel (nom non renseigné)|h||||||1nm|4oh|mo
+Maison d'hôtes (nom non renseigné)|mh|||bb|||1ay|3h9|mo
+@ba_capljina|42.9|17.5|ba|Čapljina
+Bregava|h||||||1f1|3iq|o
+Hotel Karaotok|h||||||19y|1ya|o
+Hotel President|h|4||Tasovčići bb|88300||1lk|1nu|o
+Hotel Stolac|h||||||1ev|3hj|o
+J&b|mo||||||1nm|1jy|o
+Lav|mo||||||1bb|1gv|o
+Motel Hrasno|mo|||Zrinsko Franskopanska 36|88300||1nk|1l6|o
+Neretva Apartments|ap||6|Zrinjsko-Frankopanska 100|88300||1o5|1jo|mo
+Apartman Jurica|ap||1|57|88307||15z|1jh|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ep|3jh|mo
+Sunny House|ap||||||1ow|1l6|mo
+@ba_gorazde|43.5|18.7|ba|Goražde
+Ambasador|mh|||Šukrije Kukavice 82|73000||1aa|237|o
+Bijele Vode|h||||||1r8|1or|o
+Dola|mh||||||15n|197|o
+Drinska Bašta|mh||||73000||19b|23f|o
+Hotel Behar|h|||Alije Hodžića|73000||1af|245|o
+Kod Sese|mh|||Šukrije Kukavice|73000||19y|22p|o
+Motel "Jagodić"|mo||||||1gy|306|o
+Pansion Rasadnik|mh||||||18w|25m|o
+Somun|mh||||||1ap|240|o
+Vikend kuća "Brdo"|mh||||||15u|1h0|o
+Motel (nom non renseigné)|mo||||||1b4|23w|mo
+@ba_prnjavor|44.6|17.5|ba|Prnjavor
+Banja Kulaši|h||||||1bu|1vj|o
+Hostel Vinčić|ah|||Vuka Karadžića 45|78430||23o|173|o
+Hotel Biser|h|3|||||2y0|35f|o
+Hotel City|h|||Svetog Save 1|78430||22h|197|o
+Hotel Maximilian|h||||||202|1ec|o
+Hotel Novi Nacional|h||||||22k|19b|o
+Motel Dvor|mo||||||2zz|33h|o
+Appartement touristique (nom non renseigné)|ap||||||1yc|1un|mo
+Appartement touristique (nom non renseigné)|ap||||||3fa|2v2|mo
+Hôtel (nom non renseigné)|h||||||2y1|35g|mo
+Ukrinski cvijet - EPHEMERA|ch||||||22b|2cj|mo
+@ba_ostrozacnauni|44.7|15.7|ba|Ostrožac na Uni
+Hotel|h||||||1fn|3gs|o
+Hotel "Stari grad"|h||||||1f9|3i2|o
+Hotel Opal Bihać|h||||||1hp|1rj|o
+Hotel Sedra|h||||||1j9|1tm|o
+Hotel Tazz|h|||Srbljani bb|77228||1iw|1t0|o
+Kostelski Buk|h||||||1eh|1jq|o
+Max|ap||||||1k3|2kl|mo
+Motel (nom non renseigné)|mo||||||1cu|1gp|mo
+Motel (nom non renseigné)|mo||||||1fw|1ep|mo
+Vikendica Una|ap|||Ostrozac na Uni bb|77228||1jz|1up|mo
+Šaha|ap||||||1hx|1rn|mo
+@ba_foca|43.3|18.3|ba|Foča
+Brioni|mo||||||1h2|3yp|o
+Hotel "Kompas"|h||||||1rf|3p5|o
+Hotel Zelengora|h|||Njegoševa 1|73300||1ls|3ob|o
+Lalovic guesthouse and camping|mh||||||1ed|1di|o
+Motel Bavaria|mo||||73300||1cy|3gg|o
+Pansion Baša|mo||||||26e|3st|o
+Pansion Odmor|mh||||||1hz|3vg|o
+Pavgord|mo||||||1ig|3cg|o
+Ranč Brajlović|mh||||||261|3tl|o
+Vikendica pored Drine|mh||||||1s2|3t0|o
+Apartman Marina|ap||||||1jx|3me|mo
+@ba_prijeel|43.1|18.5|ba|Prijeđel
+Mladost|mo||||||1xp|1ga|o
+Radović|mh||||||23v|1ny|o
+Sastavci|mh||||||1gr|wi|o
+Trioluxresort|h||||||27h|27i|o
+Villas Tjentište|h||||||232|1jn|o
+Chalet (nom non renseigné)|ch||||||1z8|1hs|mo
+Chalet (nom non renseigné)|ch||||||1zl|1i2|mo
+Etno guest house Lalovic|ch||||73311||287|22m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pm|3jw|mo
+Planinska kuća Donje Bare|ch||||||1or|102|mo
+@ba_sanskimost|44.4|16.5|ba|Sanski Most
+Bazen Oaza mira|mo||||||1pi|166|o
+Hotel Sanus|h||||||2ti|1a9|o
+Ključ|h||||||10s|24p|o
+Konak "Crvena Jabuka"|h|||Dubočanska|||z3|29b|o
+Oaza|mo||||||2qg|1br|o
+Prenoćište Borik|mo|||Ulica civilnih žrtava rata 89|79260||2so|17e|o
+Prenoćište Sana|ah||||||2st|1ca|o
+Starački Dom Sana|ah|||Hasana Kikića bb|79260||2vd|17k|o
+Stari hotel|h||||||2tp|1al|o
+Hôtel (nom non renseigné)|h||||||13j|291|mo
+@ba_kalesija|44.2|18.7|ba|Kalesija
+Fontana|mo||||||33b|1x8|o
+Gravic|mh||||||3ay|165|o
+Laguna|mo||||||1io|35f|o
+Motel Košuta|mo||||||1vq|1d4|o
+Motel Victoria|mo||||||1pv|3ak|o
+Plastikal|h||||||1v0|1dp|o
+Vila Ana|h|||Seljublje|75260||2ky|17v|o
+Hôtel (nom non renseigné)|h||||||2ky|17v|mo
+Motel (nom non renseigné)|mo||||||1kl|2k4|mo
+@ba_ljubuski|43.0|17.3|ba|Ljubuški
+Bigeste|h||20||||1jc|1wp|o
+Hotel HUM|h|||Nikole Kordića bb|88320||1gs|1v6|o
+Hotel Otok|h||||||2x7|tt|o
+Ivan experience|mh||||||1fr|1tt|o
+Kiwi|mo||||||2mh|105|o
+Marića Gaj|h||||||2mc|10r|o
+Most|mo||||||1ev|1px|o
+Apartmani Kravica|ap||||||18j|2cs|mo
+@ba_modrica|44.7|18.1|ba|Modriča
+Dvorac|h|||Cara Lazara|74480||20k|1gm|o
+Hotel ATHOS|h||||||22h|1id|o
+Hotel Plaža|h||||||2sl|2ut|o
+Hotel i destilerija Monogram|h||||||1pw|26c|o
+Konak|h|||Husein Kapetana Gradaščevića 92|76250||1ds|2hd|o
+Motel Bellevu|mo||||74480||23d|1da|o
+Nova Lađa|mo||||||32y|1pc|o
+Ranč Ristić|ap||4|Ždreban bb|74480||1jc|26w|mo
+@ba_tomislavgrad|43.5|16.9|ba|Tomislavgrad
+Bosnjak Household|ah||||||1go|1jf|o
+Btg|mo||||||2my|23x|o
+Hotel Tomislav|h|||Mijata Tomića bb|80240||1o2|2j4|o
+Kripton|h|||bb|||2m9|24f|o
+Papić|mo||||||1nj|2m4|o
+Pansion Majo|ch||3||||1dw|1mk|mo
+Appartement touristique (nom non renseigné)|ap||||||18y|1f5|mo
+Hôtel (nom non renseigné)|h|||Mijata Tomića 124|80240||1o3|2j4|mo
+@ba_donjivakuf|43.9|17.0|ba|Donji Vakuf
+Heko|mo||||||17p|39s|o
+Hotel Akvarijum|h||||||133|3g9|o
+Hotel Park Inn|h||||||17o|3ga|o
+Hotel Rostovo|h||||||1jp|4fc|o
+Hotel Vrbas|h||||||1w2|317|o
+Motel Orhideja|h|||Jaz bb|70220||1w8|32l|o
+Pansion "Semešnica"|mo||||||1xd|2ts|o
+Strojice|mo||||||258|191|o
+@ba_blagaj|42.9|17.7|ba|Blagaj
+Ada|h||||||2s4|1e5|o
+Hotel Blagaj|h||||||2rf|1io|o
+Villa Velagic|mh||||||2qw|1hk|o
+Villa Daris Blagaj|ap||4|Matera bb|88201||2qx|1ge|mo
+Janina Hiša|ap||||||1fl|20o|mo
+Motel (nom non renseigné)|mo||||||1fh|20d|mo
+Villa ATL|ap|||BLAGAJ Pograde BB 1|88201||2ti|1e3|mo
+@ba_srebrenica|43.9|19.0|ba|Srebrenica
+Misirlije|mo||||||1i1|2c5|o
+Motel Alić|mo||||||1kf|2b0|o
+Potocari Han|h|||Potocari 90|||20q|2cs|o
+Srebrenica Hostel|ah||||||1ne|291|o
+Vidikovac|mo||||||3ke|vh|o
+Zomerrust|mh||||||20k|2fk|o
+Maison d'hôtes (nom non renseigné)|mh||||||z0|4rn|mo
+@ba_priluk|44.3|18.3|ba|Priluk
+Hostel Zenit|ah||||||1lo|1kf|o
+Hotel Svatovac|h||||||1ay|1ca|o
+Robinson|h||||||1lh|1k2|o
+Senad od Bosne|h||||||1l4|1l1|o
+Vezira Sobe|h||||||1lh|1ke|o
+Motel (nom non renseigné)|mo||||||1ct|1be|mo
+Villa MULTI|ap|||Priluk|75275||1dn|1rv|mo
+@ba_gornjedubrave|44.3|18.5|ba|Gornje Dubrave
+A3 Promet|mo||||||19r|247|o
+Apartments Luke|mh||||||1az|1mh|o
+Guest House Bandović|mh||||||1ag|1mt|o
+Hotel Toplice|h||||||vo|1rz|o
+Sky|mh|||427|||1b8|1ny|o
+Auberge de jeunesse (nom non renseigné)|ah||||||16t|15d|mo
+Paradise Enver|ap||||||1ah|1q4|mo
+@ba_kupres|43.8|17.0|ba|Kupres
+Adria Ski|h||||||157|1gk|o
+Gradska kavana|ah||||||1hk|24s|o
+Hotel Kupres|h||||||1gd|23s|o
+Hotel Maestral|h|||Splitska 2|80320||1hg|256|o
+Konoba|mh|||Splitska 7b|80320||1h9|24x|o
+Kraljica|ah||||||1hf|252|o
+Stožer - Vrana|h|3|||||1hw|2ci|o
+@ba_zavidovici|44.1|17.8|ba|Zavidovici
+Big@|h||||||2gr|2jy|o
+California|h||||||2zl|255|o
+Eko Kuća Ponijeri|mh||||||17q|2zq|o
+Hanoi Motel|mo||||||292|1f8|o
+In|h||||||2i6|1mh|o
+Marić|mo||||||2hz|1lk|o
+Vikend objekti|ap|||Mitrovici bb|72220||1w4|2n1|mo
+@ba_cazin|44.8|15.7|ba|Cazin
+Motel Stovrela|mo||14|Unnamed Road|77220||1et|1v2|o
+Konak|h||||||2yl|tb|o
+Kov-Grad|mo||||||1z1|2k9|o
+Motel Huremagić|mo|||Izeta Nanića bb|||1a7|1re|o
+Una|mo|||Čaršija bb|||187|3pk|o
+Vila anjđelija|mh|||3XC6+FGH, Unnamed Road, Mrcelji, Bosnia & Herzegovina|||23c|20l|o
+@ba_rumboci|43.7|17.3|ba|Rumboci
+Apartmani Baketarić|mh||||88440||zu|1ms|o
+Pegasus|mo||||||1fm|1lh|o
+Radusa|mo||||||1wn|1ye|o
+Seoska kuća "Vidikovac"|mh||||88440||10h|1ia|o
+Vikendica Bošnjak|ch||3||||yj|1o0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wp|1xp|mo
+@ba_sarajevotrnovo|43.5|18.1|ba|Sarajevo, Trnovo
+Aparthotel Phoenix|h|||Ulica Babin Do bb|71220||1p2|1el|o
+Bed and Breakfast Honey Valley|mh||||||1iy|1me|o
+Hotel Bjelašnica|h|4||Babin Do bb|71220||1p8|1et|o
+Maršal|h||||||1o1|1gf|o
+Srebrna Lisica|h||||||1ns|1fw|o
+Hôtel (nom non renseigné)|h||||||1p8|1en|mo
+@ba_olovo|43.9|18.4|ba|Olovo
+Hotel Central|h||||||1c6|189|o
+Luna|mo||||||1zy|1u5|o
+Orlja|h||||||1om|u5|o
+PanoramA|h||||||1os|1e9|o
+Hôtel (nom non renseigné)|h||||||1rk|1g5|mo
+@ba_kresevo|43.7|17.7|ba|Kreševo
+Hotel Adriale|h|||Kraljice Katarine|71260||19v|2mb|o
+Motel Luke|mo||||||17p|1yr|o
+RC Brusnica|h||||||1ra|1f9|o
+Lovačka kuča Čubren|ch||||||1ga|3a7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17q|1zv|mo
+@ba_glamoc|43.9|16.7|ba|Glamoč
+Hotel Split|h|||Trg zrtava fašističkog terora 29|80230||13z|15m|o
+Hotel restoran Split|h|||Trg zrtava fašističkog terora 29|80230||13z|15m|o
+Appartement touristique (nom non renseigné)|ap||||||134|18e|mo
+Etno selo Nenadić|ap||||||133|18d|mo
+Lake Bungalows Glamoč|ch||||||116|1ct|mo
+@ba_hanpogled|43.9|18.8|ba|Han Pogled
+Restoran Pogled,|mo||7|Kraljevo polje|||1v4|14h|o
+Hotel M|h|3|||||26c|159|o
+Мотел Милићи / Motel Milići|mo|3|||||22h|24h|o
+Chalet (nom non renseigné)|ch||||||10b|1uv|mo
+@ba_novabila|44.0|17.6|ba|Nova Bila
+Etno selo "Čardaci"|mh||||||19k|1d1|o
+Motel "Dani"|mo||||72276||1gx|126|o
+Hôtel (nom non renseigné)|h||||||1az|1dq|mo
+Hôtel (nom non renseigné)|h||||||1dp|171|mo
+@ba_kakanj|43.9|18.0|ba|Kakanj
+Hotel Kakanj|h|||Alije Izetbegovića bb|72240||1qp|wc|o
+Motel TIRON|mo|||311. lahke brigade|||1po|tg|o
+Chalet (nom non renseigné)|ch||||||1ej|1a3|mo
+Chalet (nom non renseigné)|ch||||||1l5|1gj|mo
+@ba_gracanica|44.5|18.1|ba|Gračanica
+Etno GEPE|mh||||||1cg|1e3|o
+Hotel Tilia|h||||||1ko|1mk|o
+Sax|mo|||Branilaca grada|||1gy|1h8|o
+Chalet (nom non renseigné)|ch||||||1d9|wa|mo
+@ba_golubic|44.6|15.8|ba|Golubić
+Ada|h||||||1jt|tg|o
+Vila ENA|mh||||||1ez|yl|o
+Vila INA|mh||||||1f3|yo|o
+Vila UNA|mh|||bb|||1eo|ys|o
+@ba_kiseljak|43.7|17.9|ba|Kiseljak
+Dalmacija|h||||||1ue|1es|o
+Hotel "Bank"|h|||Obala Hrvatske mladeži|71250||1w6|1dk|o
+Motel Maks|mo||||||1sk|1gb|o
+Zigi|mo||||||1hn|1zr|o
+@ba_gradiska|45.0|17.1|ba|Gradiška
+Motel Taxi Bar|mo|3|24|Put srpske vojske 210|78400||x5|1eo|o
+Motel Eureka|mo||11|Put srpske vojske 226|78400||wc|1fj|o
+Hostel Art Gradiska REAL ADDRESS|ah||||||12i|15r|o
+@ba_sokolac|43.8|18.6|ba|Sokolac
+Hotel Zlatni Bor|h||13|Gruja Novakovića 31a|71350||11y|1hn|o
+Frenč|mh||||||11r|1hc|o
+Konoba Ognjiste|mh||||||sw|1h4|o
+@ba_srbac|44.9|17.3|ba|Srbac
+LANTerna Boutique Hotel|h||10|Patrijarha Pavla 2|78420||1is|1p9|o
+Motel Bardača|mo||||||1ma|11n|o
+Мотел ХРАСТ|mo||||||1ie|1o2|o
+@ba_bosanakograhovo|44.0|16.2|ba|Bosanako Grahovo
+Kovacevic apartmani|h||3|Novo naselje bb|||1bx|1av|o
+Hotel Drvar|h||||||2wf|1ex|o
+Hôtel (nom non renseigné)|h||||||31g|z2|mo
+@ba_ripci|43.7|17.4|ba|Ripci
+Jozić|mh||||||y2|yh|o
+Kuća za odmor Ravančić|ch||2||||xa|14v|mo
+Chalet (nom non renseigné)|ch||||||sl|138|mo
+@ba_ugljevik|44.5|18.8|ba|Ugljevik
+Hotel Atlas|h|||Trg Draže Mihailovića 11|76330||1hw|1hr|o
+Vinarija Stankić|mh||||||xn|2dw|o
+Maison d'hôtes (nom non renseigné)|mh|||Njegoševa 28|76330||1hr|1gf|mo
+@ba_prozor|43.7|17.4|ba|Prozor
+Hotel Palazzo|h|||Vrbaska bb|||1uq|1dq|o
+Rama|mo|||Splitska|||yy|1lf|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ub|1ff|mo
+@ba_kladanj|44.0|18.4|ba|Kladanj
+Hotel Bosna|h|||Alije Izetbegovića|75280||1qn|29j|o
+Hotel Muška Voda|h||||||1u9|1hc|o
+Mimoza|mo||||||1je|2ai|o
+@ba_vidovice|44.8|18.4|ba|Vidovice
+Motel Zlatko|mo|||Posavskih branitelja 184|||211|1ft|o
+Janjić's|ap|||Podliparska 11|76275||1ff|2jn|mo
+Koliba Brezova šuma|ch|||Palih boraca 21|76373||1c5|1w7|mo
+@ba_orasac|44.5|15.9|ba|Orasac
+Apartments Vasva & Hazim|ap||3|Celije 476|77206||12g|13p|mo
+Apartment Strbački buk|ap||2||||vz|1b2|mo
+@ba_cukovi|44.5|15.9|ba|Ćukovi
+Seosko domacinstvo Halil|mh||3|Celije 477|77000||12b|13q|o
+Sefik Dika|mh||||||11z|141|o
+@ba_crkvice|43.9|18.1|ba|Crkvice
+Lovački dom Igrišta|mh||||||2ff|1cn|o
+Maison d'hôtes (nom non renseigné)|mh|||25|72000||1ha|1r4|mo
+@ba_suica|43.7|17.0|ba|Šuica
+Tikvice|mo||||||1ug|1bw|o
+Maison d'hôtes (nom non renseigné)|mh|||Gluščevine 60|80249||167|1he|mo
+@ba_banovici|44.2|18.4|ba|Banovići
+Hotel Zlača|h|||Branilaca Banovića|75290||16s|18f|o
+Chalet (nom non renseigné)|ch||||||1bh|1u9|mo
+@ba_dovlici|43.7|18.3|ba|Dovlići
+Hotel Pino|h|4|||||128|16m|o
+Vila Andrea|h|||Brus 2. 2|||10b|1ar|o
+@ba_brka|44.6|18.5|ba|Brka
+Pansion "MD"|mh|||bb|||1s2|1qt|o
+Lovačka kuća "Vjetrenik"|ch||||||tk|1ed|mo
+@ba_kozarskadubica|45.0|16.6|ba|Kozarska Dubica
+Zepter Hotel|h|||Dubička 10|79240||1f8|1lq|o
+Mira's Farmstay|ch||||||125|sc|mo
+@ba_bileca|42.7|18.2|ba|Bileća
+Motel Dijamant|mo|||Peka Pavlovića bb|89230||1bw|1tw|o
+Vidikovac|mo||||||14k|1h7|o
+@ba_dvorovi|44.6|19.1|ba|Dvorovi
+Neno|mo||||||1gn|13b|o
+Мотел Зока|mo|||Karađorđeva a119|76311||1l8|18e|o
+@ba_rogatica|43.6|18.9|ba|Rogatica
+Hotel Park Rogatica|h||5|Srpske sloge 32|73220||1jg|sh|o
+@ba_rudo|43.5|19.2|ba|Rudo
+Hotel Comsar|h|||Vožda Karađorđa Petrovića|73260||wo|1a8|o
+@ba_igman|43.6|18.1|ba|Igman
+Hotel Monti Sarajevo|h|||Veliko polje bb|71240||156|19w|o
+@ba_vucijaluka|43.8|18.4|ba|Vučija Luka
+Vukov Konak|mh|||67|||10j|yx|o
+@ba_mosko|42.6|18.2|ba|Mosko
+Конак|mo|||Mosko|89204||1b5|1jc|o

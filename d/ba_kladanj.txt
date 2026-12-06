@@ -1,0 +1,4 @@
+@ba_kladanj|44.0|18.4|ba|Kladanj
+Hotel Bosna|h|||Alije Izetbegovića|75280||1qn|29j|o
+Hotel Muška Voda|h||||||1u9|1hc|o
+Mimoza|mo||||||1je|2ai|o

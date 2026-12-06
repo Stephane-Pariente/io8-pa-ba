@@ -1,0 +1,54 @@
+@ba_neum|42.7|17.4|ba|Neum
+Apartman Darden|mh||4|Mimoza 116|88390||1oc|1px|o
+Apartmani|mh||||||1ou|1of|o
+Apartmani Iva|mh||||||1rx|1nt|o
+Ero|mh||||88390||1rn|1ki|o
+Grand Hotel Neum|h|||Zagrebačka 2|88390||1p9|1oe|o
+Hotel Adria|h|||Zagrebačka 2a|88390||1p0|1p5|o
+Hotel Agava|h|||Zagrebačka 2d|88390||1ow|1pa|o
+Hotel ORKA|h|||Jazine bb|||1mr|1ra|o
+Hotel Posejdon|h||||88390||1rs|1j5|o
+Jadran|h||||||1q6|1o2|o
+Jadranka|mo||||||1rp|1lh|o
+Luna|h|||Zagrebačka 49a|88930||1pc|1os|o
+Marea Hotel & Spa|h|4||Ulica Ruđera Boškovića|88390||1ra|1mf|o
+More|mo||||||1r6|1nd|o
+Putica|mh||||||1pu|1ns|o
+Ravno Station Hotel|h||||||1g1|4el|o
+Sunce|h||||||1qn|1n0|o
+Suzana|mo||||||1r6|1n8|o
+Vapore|h||||||1qv|1mj|o
+Villa Hortus|mh|||Dalmatinska 12|88390||1ot|1q4|o
+Villa Matić|mh||||||1ot|1qw|o
+Villa Plava|mh|||Ruđera Boškovića 58|88390||1rm|1la|o
+Villa Raguž|h||||||1sg|1hr|o
+Zenit|h||||||1rf|1m3|o
+villa Babić|mh|||Mimoza 177|88390||1ob|1q2|o
+villa Barbara|mh||||||1rk|1l3|o
+villa Bellevue|mh||||||1rk|1ky|o
+villa Bora|mh||||||1rm|1k4|o
+villa Cytrus|mh||||88390||1rz|1iu|o
+villa Karaka|mh||||||1nh|1qj|o
+villa Knežević|mh||||88390||1s0|1it|o
+villa Kresić|mh||||||1rm|1lj|o
+villa Marica|mh||||||1ng|1qm|o
+villa Matusko|mh|||Mimoza 106B|88390||1oj|1q5|o
+villa Millenium|h||||88390||1s3|1ie|o
+villa Nova|mh||||||1rk|1l6|o
+villa Obad|mh|||Mimoza 122|88390||1oa|1pw|o
+villa Obradović|mh||||||1p9|1oy|o
+villa San|mh||||||1nj|1qi|o
+villa Tiha Luka|mh|||Mimoza 124|88390||1o9|1pv|o
+Apartman Villa Luce|ap|||Mimoza 88|88390||1oj|1ph|mo
+Apartmani Hukic|ap|||Mimoza 130|88390||1o5|1ps|mo
+Apartmani Jure|ap||||88390||1ph|1ns|mo
+Apartmani Liberan|ap||||||1r8|1og|mo
+Apartmani Omerbasic|ap|||Mimoza 86|88390||1oj|1pg|mo
+Apartmani Tia|ap||||||1nd|1qt|mo
+Hôtel (nom non renseigné)|h||||||1oq|1pa|mo
+Hôtel (nom non renseigné)|h||||||1qw|1mr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rs|1lu|mo
+Maison d'hôtes (nom non renseigné)|mh||||88390||1oc|1q2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ot|1qv|mo
+Villa Neum|ap|||Primorska 85|||1rz|1im|mo
+Villa Senka|ap|||Hrvatskih velikana 39|88390||1pr|1ns|mo

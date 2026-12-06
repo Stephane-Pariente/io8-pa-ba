@@ -1,0 +1,12 @@
+@ba_foca|43.3|18.3|ba|Foča
+Brioni|mo||||||1h2|3yp|o
+Hotel "Kompas"|h||||||1rf|3p5|o
+Hotel Zelengora|h|||Njegoševa 1|73300||1ls|3ob|o
+Lalovic guesthouse and camping|mh||||||1ed|1di|o
+Motel Bavaria|mo||||73300||1cy|3gg|o
+Pansion Baša|mo||||||26e|3st|o
+Pansion Odmor|mh||||||1hz|3vg|o
+Pavgord|mo||||||1ig|3cg|o
+Ranč Brajlović|mh||||||261|3tl|o
+Vikendica pored Drine|mh||||||1s2|3t0|o
+Apartman Marina|ap||||||1jx|3me|mo

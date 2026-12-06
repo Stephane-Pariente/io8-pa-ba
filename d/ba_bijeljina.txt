@@ -1,0 +1,13 @@
+@ba_bijeljina|44.6|19.0|ba|Bijeljina
+Apartmani|mh||||||1bc|1rb|o
+Hotel "Drina"|h|||Kneza Miloša 1|76300||17n|1pd|o
+Hotel Ras|h||||||1ey|256|o
+Hotel Sveti Stefan|h|||Karađorđeva 102|76311||1lf|21b|o
+Ima Dana|h||||||18c|1pq|o
+Milošević|mo||||||16f|1m1|o
+Motel Braca Lazic|mo||||||1nm|22g|o
+Motel Brđak Ilija|mo||||||18h|1ng|o
+Motel Tomić|mo|||Pantelinska 3|||14c|1k4|o
+Motel Šumice|mo||||||1ap|192|o
+Orhideja|h|||Račanska|||1b3|1qo|o
+Malina Apartmans|ap|||Živojina Mišića 38|||1a5|1ob|mo

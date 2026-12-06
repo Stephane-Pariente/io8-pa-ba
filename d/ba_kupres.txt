@@ -1,0 +1,8 @@
+@ba_kupres|43.8|17.0|ba|Kupres
+Adria Ski|h||||||157|1gk|o
+Gradska kavana|ah||||||1hk|24s|o
+Hotel Kupres|h||||||1gd|23s|o
+Hotel Maestral|h|||Splitska 2|80320||1hg|256|o
+Konoba|mh|||Splitska 7b|80320||1h9|24x|o
+Kraljica|ah||||||1hf|252|o
+Stožer - Vrana|h|3|||||1hw|2ci|o

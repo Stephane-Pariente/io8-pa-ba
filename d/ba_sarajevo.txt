@@ -1,0 +1,241 @@
+@ba_sarajevo|43.6|18.0|ba|Sarajevo
+Hotel Aziza|h||17|Saburina 2|71000||214|3d6|o
+Hotel Hecco Deluxe|h|4|15|Ferhadija 2|71000||1zu|399|o
+Samm Šeher Hotel|h|3|12|Safvet-bega Bašagića 34|71000||20y|3bu|o
+Ottoman Castle|mh||6|Hamdije Kreševljakovića 33|71000||1z5|38y|o
+Villa Old Town|ah||6|Safvet-bega Bašagića 93|71000||22h|3c9|o
+Olywood guest house|mh||4|Zelengorska hambina carina 59|71000||1vr|383|o
+Secret Rooms Sarajevo|mh||4|Alifakovac 19|71000||1zl|3d3|o
+Vila Presjenica|mh||4|Presjenica bb|71220||y0|2sj|o
+The Good Place Hostel|ah||3|Ćemaluša 7|71000||1zt|39c|o
+Apartment near the Airport|mh||2|Hajrudina Šabanije 91|71000||1s2|2kg|o
+Ahar|h|3||Pijačna 82|71000||1v2|2ff|o
+Aida Fazlagić|mh|||Kromolj 18|||26e|36q|o
+Alić Azra priv.stan|mh|||Alipašina 13|||204|36b|o
+Aparthotel Centar Sarajevo|h|4|||||1y3|366|o
+Apartman Uma Stari Grad|mh|||Garaplina 5|71000||1yk|3cp|o
+Apartmens Orange a&a|mh|||Karpuzova 9|||20u|3an|o
+Apartment "Relaxation"|mh||||||1s1|29e|o
+Apartment Berković|mh|||Porodice Font 2b|71000||1x2|35m|o
+Apartment Kirlic|mh|||Branilaca Sarajeva 35|||1zo|394|o
+Apartment Luna|mh||||||1xv|2w3|o
+Apartment View Sarajevo|mh|||Šekerova|71000||21y|394|o
+Bakalović Ernest priv.kuća|mh|||Antuna Hangija 107|||20k|34b|o
+Barcelone|h||||||1zw|3c6|o
+Bešlić Akif|mh|||Koševsko brdo 6|||234|353|o
+Biser|mh||||||20k|3ce|o
+Bosmal Arjaan By Rotana|h||||||1wf|2w1|o
+Boss|mo||||||20u|2g1|o
+Bossova Kuća|mh||||||1zr|2vf|o
+Boutique 36|h|||Safvet-bega Bašagića 36|||20z|3bu|o
+Boutique Guest House EMPL 74|mh|||Sutjeska br. 18/3|71000||20k|36k|o
+Bp|h|||Nerkeza Smailagića 14 A|||1vd|2my|o
+City Boutique Hotel|h|||Mula Mustafe Bašeskije 2|71000||1zz|39f|o
+City One Diamond|h|||Hadžiristića|71000||1zl|3aq|o
+Courtyard|h|||Hamdije Kreševljakovića 1|||1z0|37e|o
+Dani|mh|||Himze Polovine 33|||23k|38i|o
+Delimanović Elvedina priv.kuća|mh|||Nahorevska 238|||277|37r|o
+Dom Barice|mo|||Barice 52|||28m|3fj|o
+Dom Faletići|mo||||||25h|3ld|o
+Doršner Zoran priv.kuća|mh|||Maria Mikulića 1|||21u|34v|o
+Downtown Apartments|h|||Mjedenica 50|71000||1z3|3ab|o
+Džaferović Mensura priv.kuća|mh|||Garaplina 6|||1yl|3cn|o
+ETN hotel|h||||||20q|3c5|o
+Exotic Nature Hostel|ah|||Budžak|71000||1z0|3cb|o
+FG Boutique Hostel|ah|||Mula Mustafe Bašeskije 8|71000||200|39w|o
+Ferhat Tuzlak priv.kuća|mh|||Očaktanum|||21o|3ca|o
+Ferijalac|ah|||Omera Stupca 19|||206|345|o
+Fočin han|h||||||20f|3bw|o
+Franz Ferdinand|ah|||Jelića 4|||204|3ae|o
+Grabonjić Sanjin priv.kuća|mh|||Avdage Šahinagića 28|||1za|3co|o
+Guest House Bistrik|ah|||Garaplina 14|71000||1yg|3cm|o
+Guesthouse Hill Sarajevo|mh|||Urijan Dedina 116|||1xl|36d|o
+Guesthouse Nina|ah|||Kovači čikma 1|||20b|3c1|o
+Guesthouse Relax and Fly Sarajevo|mh||||||1sk|2l6|o
+Haris Youth Hostel|ah||||||20u|3e1|o
+Haris Youth Hostel Central|ah||||||202|3cv|o
+Haru's home|mh||||||1yx|3ch|o
+Heritage Hotel Petrakija|h|||Petrakijina 16|71000||20b|39r|o
+Hodžić Kenan priv.stan|mh|||Kromolj 25b|||264|368|o
+Hostel Balkan Han|ah|||Dalmatinska 6|71000||20b|38t|o
+Hostel City Center Sarajevo|ah||||||1zs|3ai|o
+Hostel Denal|ah|||Dugi sokak 17|71000||1zc|3ch|o
+Hostel Eternal Flame|h||||||1zu|390|o
+Hostel Inn|ah|||Sime Milutinovića Sarajlije 15|||1zo|3ai|o
+Hostel Kucha|ah|||Zaima Šarca 24|71000||220|391|o
+Hostel Like|ah|||Nevjestina 7|71000||201|3ea|o
+Hostel Ljubicica|ah|||Mula Mustafe Bašeskije 65|71000||20a|3bp|o
+Hostel Lucky|ah|||Mehmeda Mujezinovića 12|71000||1z3|3cx|o
+Hostel MASSIMO|ah|||Dženetića čikma 8|71000||208|39p|o
+Hostel Mak|ah|||Ferhadija|71000||202|39z|o
+Hostel Residence|mh|||Saliha Hadžihusejnovića Muvekita 1|||1zs|3ag|o
+Hotal VIP|h||||||208|3al|o
+Hotel "Palas"|mo||||||20o|30b|o
+Hotel Art|h||||||1zz|3as|o
+Hotel Astra|h|||Zelenih beretki 9|71000||1zr|3ai|o
+Hotel Astra Garni|h||||||1zs|3b9|o
+Hotel Bastina|h||||||208|3be|o
+Hotel Bastina|h|||Mudželiti mali 2|||1zv|3b1|o
+Hotel Belvedere|h|||Višnjik 2|||224|37o|o
+Hotel Bosnia|h||||||1zp|38r|o
+Hotel Brass|h||||||1tf|2gz|o
+Hotel Braća Mujić|h|||Džemala Bijedića 212|||1v1|2h4|o
+Hotel Central|h||||||1zn|3ac|o
+Hotel Cosmopolit|h||||||1zm|37w|o
+Hotel Delminium|h|||Bojnička 100|71210||1y2|2c2|o
+Hotel Eleven|h|||Branilaca Sarajeva 53|71000||1zn|39o|o
+Hotel Europe|h|||Vladislava Skarića 8|||1zt|3ap|o
+Hotel Exclusive|h|||Safeta Zajke 420|||24s|2f5|o
+Hotel Grad|h|4||Safeta Hadžića 19|71000||1wd|2wl|o
+Hotel Grand|h||||||214|330|o
+Hotel Hecco|h|3|||||220|3c6|o
+Hotel Holiday|h|||Zmaja od Bosne 4|71000||1z9|348|o
+Hotel Hondo|h|||Zaima Šarca 23|71000||21u|394|o
+Hotel Imzit|h|||IV Viteške brigade 1|71000||1rt|2a7|o
+Hotel Irmak|h||||||20l|3ca|o
+Hotel Italia|h||||||204|2zj|o
+Hotel Jezero|h||||||24u|36m|o
+Hotel Mujanic|mo||||||1vg|1yn|o
+Hotel Noble|h|||Čurčiluk veliki 1|71000||1zv|3b0|o
+Hotel Old Sarajevo|h|||Bravadžiluk 38|71000||1zx|3c3|o
+Hotel Ovo malo duše|h|||Čurčiluk veliki 1|||1zw|3b0|o
+Hotel President|h|||Bazardžani 1|||1zq|3bh|o
+Hotel Rimski Most|h||||||1sn|27l|o
+Hotel Saraj|h|||Nevjestina 5|||205|3e0|o
+Hotel Seos|h|3|||||1q8|1lb|o
+Hotel Sokak|h||||||207|3al|o
+Hotel Story|h|||Saliha Hadžihusejnovića Muvekita 4|71000||1zw|3ah|o
+Hotel Suljović|h||||||1ty|2jc|o
+Hotel Unica|h||||||1yz|38l|o
+Hotel Union|h||||||1zz|347|o
+Hotel old town|h|||Čurčiluk mali 11A|71000||1zt|3b5|o
+Ibis Styles|h||||||1wz|2p2|o
+Isa begov hotel|h||||||1zh|3bh|o
+Jusubašić|mh|||Alipašina|||23z|34b|o
+Kadrić Sulejman priv.stan|mh|||Obala Kulina bana|||1zg|3ad|o
+Kapetanović Maida priv.kuća|mh|||Mihrivode 3|||22n|3ca|o
+Kapetanović Smajil priv.kuća|mh|||Varaždinska 1|||1w7|2xy|o
+Konak Kandilj|h||||||1yy|3bb|o
+Krunić priv.kuća|mh|||Zatikuša 16|||21n|38z|o
+Krvavac Senada priv.stan|mh|||Asima Ferhatovića 17|||242|370|o
+Le Petit Prince|h|||Safvet-bega Bašagića 63|71000||21l|3bw|o
+Lejla Apartman|mh|||Višnjik 27|71000||224|37y|o
+Lejla Apartment Sarajevo|mh||||71000||224|37y|o
+Leopold Chillout Hostel|ah|||Saliha Hadžihusejnovića Muvekita 2|71000||1zt|3ai|o
+Libris Hotel|h||||||203|3cw|o
+M Jasmin|h||||||1wo|30x|o
+Maglić Valida|mh|||Halim-hodžina|||21y|3b1|o
+Meris's|mh|||Braće Kadić|71000||253|387|o
+Mersudin Arnautović priv.kuća|mh|||Tvornička|||1ue|2dt|o
+Mevluda Demirdžić \ Gradilište|mh|||Adžemovića|||211|3ap|o
+Miladinović Milivoje i Ksenija priv.stan|mh|||Alekse Šantića 3|||20t|36y|o
+Mirsen|mo||||||23e|2ed|o
+Mod|h||||||1z0|38r|o
+Mostarlic|mo|||Mostarsko raskršće bb|71240||1xi|1u8|o
+Motel|mo||||||1ws|2hf|o
+Motel Europa|mo|||Aleja Bosne Srebrene 34|||1v1|2lq|o
+Motel FS|mo|||Zovik 42|71000||1fi|1cn|o
+Mujović Mediha priv.stan|mh|||Braće Begić|||21v|34h|o
+Mövenpick Sarajevo|h|||Fra Filipa Lastrića 3|71000||1y7|30b|o
+Nova Bentbasa|h|||Bentbaša bb|71000||207|3dk|o
+ONE LOVE Hostel|ah|||Pehlivanuša 67|71000||21c|39l|o
+OldTown Rooms|ah|||Hamdije Kreševljakovića 90|71000||1z6|3aj|o
+One Love 2|ah|||Safvet-bega Bašagića 124|71000||22c|3cl|o
+Opal Home|h|||Despićeva|71000||1zl|3ap|o
+Ornament Hotel|h||||||1zi|3ba|o
+Osmanagić Muzafer priv.stan|mh|||Hamdije Kreševljakovića 12|||1yz|37s|o
+Ovadija Mirko priv.kuća|mh|||Avdage Šahinagića 20|||1zc|3cm|o
+Pansion Otoka|h||||||1y3|2ti|o
+Pansion Stari Grad|h|||Sagrdžije 29|||20g|3br|o
+Pansion Vijećnica|h|||Mustaj-pašin Mejdan 5|71000||201|3cm|o
+Pekara Inn|mo||||||22x|37y|o
+Pension Sebilj|ah|||Bravadžiluk mali|71000||1zv|3bx|o
+Perla Hotel|h|||Bentbaša 11|||206|3d3|o
+Pešto Senad priv.kuća|mh|||Jekovac|||20g|3d3|o
+Pigeon Square Rooms|ah|||Safvet-bega Bašagića 4|71000||20a|3bw|o
+Planinarsko turistički dom Čavljak|h|||bb|71000||2bx|3gc|o
+Plavi zamak|h||||||1wr|2zu|o
+Radon Plaza Hotel|h|||Džemala Bijedića 185|71000||1vo|2l8|o
+Rahmanović Elma \ Bašić|mh|||Obala Kulina bana 17|||1zc|39m|o
+Ranch Svjetla Sarajeva|mh|||Nahorevska bb|||2kx|3i5|o
+Redžić Almira priv.kuća|mh|||Hulusina 2|||1yy|3br|o
+Residence Inn|h|4||Skenderija 43|71000||1z3|393|o
+SHL house|h||||||1tb|2gk|o
+Sadžak Aida priv.kuća|mh|||Ramića sokak|||20y|3ec|o
+Sana|h||||||20b|3bb|o
+Saraybosna|mh||||||23f|32h|o
+Skend|mh||||||1yh|36k|o
+Soukbunar 173|mh|||Soukbunar 173|||1xg|370|o
+Sretno|mo||||||sc|3f5|o
+Stari Točak|mh||||||1sk|2jd|o
+Studentski domovi Bjelave|ah|||Bardakčije 1|||22c|392|o
+Swissôtel SCC|h|||Vrbanja 1|||1yx|357|o
+Tarčin Forest Resort|h||||||1g9|t4|o
+Tower Hostel|ah||||||21h|3d6|o
+Traveller's Home|ah|||Ćumurija 4|71000||1zi|3af|o
+Tufna Hotel|h||||||201|3as|o
+Tuka Maja priv.stan|mh|||27|||23i|37w|o
+Tuzović Bajazit priv.stan|mh|||Himze Polovine 21|||23e|38z|o
+Vagabond|ah|||Stari Pazar|||200|3ah|o
+Vila Como A Casa|h|||Braće Eškenazi 5|||21a|3a9|o
+Villa Atelier|ah||||||22f|3gy|o
+Villa Basamak|h||||||20q|3a9|o
+Villa Orient|h|3|||||201|3c1|o
+Villa Sky|h||||||1zp|3d8|o
+Waterfall hostel|ah||||||1zn|3bs|o
+Zebax|mh||||||213|2g0|o
+at Oggy's|ah|||Budžak|71000||1z0|3c5|o
+priv.kuća Muratović Osmana|mh|||Jukićeva 98|||247|346|o
+priv.kuća Ušanović Jasenka|mh|||Šejh-Mehmedova|||226|39k|o
+priv.stan Armim Efendić|mh|||38|||22f|38t|o
+priv.stan Imamović Samir|mh|||Mehmedbega Kapetanovića Ljubušaka 1|||20i|372|o
+priv.stan Tuzović Sabina|mh|||Branilaca Šipa 18|||263|339|o
+prv.kuća dir.Asim|mh|||Zaima Šarca|||21n|390|o
+Đulić Jasmina i Amira|mh|||Avde Jabučice 43 i 45|||20d|35j|o
+Đurić Amira i Jasmina|mh|||Avde Jabučice 45 i 43|||20d|35j|o
+Đuzo Adis priv.kuća|mh|||Dejzina Bikića 2|||25w|320|o
+Šabić Malik priv.kuća|mh|||Ahmeda Muradbegovića 1|||23z|384|o
+Šarene zgrade|mh||||||1zk|2tq|o
+Apartment Bellevue Sarajevo|ap||20|Streljačka 41|71000||235|3ex|mo
+Armin|ap||3|Blažuj 27|71000||1u1|1z4|mo
+Apartment CENTER|ap||2||||1zh|351|mo
+Apartment CITY|ap||2||||1zo|355|mo
+Heart of the nature by Armin|ap||2|Blažuj 27|71000||1u3|1z5|mo
+Apartment BONBON1|ap||1|Muhameda Kantardžića 1|||1zp|39p|mo
+Apartman Leon|ap|3|||||1xu|2vj|mo
+Apartmani Tuffo|ap|||Oprkanj 6|||1zz|3c1|mo
+Apartment Incognito|ap||||||219|3er|mo
+Apartment Lulu|ap||||||1z6|3ai|mo
+Apartments Alifakovac|ap||||||1zp|3cy|mo
+Apartments RUBIK|ap||||||212|3al|mo
+Appartement touristique (nom non renseigné)|ap|||Mehmeda Handžića 18|71000||21j|39l|mo
+Appartement touristique (nom non renseigné)|ap||||||202|35h|mo
+Atifa Apartments|ap||||||20r|377|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Očaktanum 84|||21r|3c7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vw|2sv|mo
+Central Apartments|ap|||Mis Irbina 24|71000||1zn|37t|mo
+Cityscape Luxury Flat|ap||||||1z5|39v|mo
+Ferhadija A&E Apartment|ap||||||1zz|39w|mo
+Green Gate Appartements|ap|||Hamida Svrze 14|||21j|3bo|mo
+Hôtel (nom non renseigné)|h||||||1tk|22f|mo
+Hôtel (nom non renseigné)|h||||||1vu|2ss|mo
+Hôtel (nom non renseigné)|h|||Sarajevskih gazija|||22t|3hg|mo
+Hôtel (nom non renseigné)|h||||||1y1|362|mo
+Ivanjska 4|ap|||Ivanjska 4|71000||20a|30b|mo
+Majdan Appartements|ap|||Porčina 1|||20y|3er|mo
+Musemić Nedžida priv.stan|ap|||Štrosmajerova|||1zu|3aa|mo
+Old Town Sarajevo center apartment|ap|||Ferhadija 27|||201|3am|mo
+Paradise Garden|ch|4|||||22f|3fy|mo
+SJJ Apartment|ap|||Stupska 19/II 1|71000||1up|2i8|mo
+Safehouse|ap||||||20k|2zy|mo
+Sarajevo Rooms|ap|||Karpuzova 32|||20u|3am|mo
+Stara Pošta|ap||||||1z8|3bv|mo
+Stara pruga|ap||||||1yw|3dl|mo
+Stilski apartman|ap|||Hamdije Kreševljakovića 61|71000||1z9|3aj|mo
+T&N Apartment|ap||||||209|34g|mo
+Talirević Ismet priv.stan|ap|||Hasana Sušića 44|||23f|38k|mo
+The One - Sarajevo|ap|||Muamera Omerbegovića 5|||1y8|36b|mo
+Villa Stadler|ap|||Josipa Štadlera 34|||20j|3aw|mo
+Čurćić Marija\Herman priv.stan|ap|||Avde Hume 2|||20z|35o|mo
+Šemić Senad priv.stan|ap|||Hakije Kulenovića|||22c|358|mo
+Žubi Edmond priv.stan|ap|||Ferhadija 1|||1zv|39f|mo

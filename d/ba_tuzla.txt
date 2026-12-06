@@ -1,0 +1,28 @@
+@ba_tuzla|44.3|18.4|ba|Tuzla
+Hotel Vertigos|h||17|Kulina bana 4|||1ut|243|o
+Apartman Hasić|mh|||Behrambegova 4|||1ud|1yz|o
+Dom Penzionera|h||||||1t6|25i|o
+Fondacija EDUCO - St. centar Tuzla|mh||||||1q9|298|o
+Hotel Lukavac|h||||||1t7|10n|o
+Hotel Minero|h||||||1s6|1ye|o
+Hotel Miris Dunja 88|h|||Goli Brijeg 8|75000||1to|24k|o
+Hotel President|h||||||1en|1no|o
+Hotel Salis|h||||||1sq|1w0|o
+Hotel Soni Lux|h|||Kulina bana 8|||1u1|269|o
+Mellain hotel|h||||||1t0|27t|o
+Motel|mo|||Jevrejska 5|||1u2|24u|o
+Motel Ferguson|mo|||Mihatovići 1|75000||1sr|1d5|o
+Motel Milenium|mo||||||1tv|zx|o
+Motel Royal|mo|3|||||1t9|200|o
+Panonska oaza|h|||Džindić Mahala 19|75000||1v7|24i|o
+Pansion "Centar" Tuzla|h||||||1u1|24p|o
+Pansion Kipovi|mh|||Franjevačka 10|75000||1u3|23y|o
+Prenocište Stari Grad|mh||||||1u1|243|o
+Stan na dan Tuzla Banja Residence Apt. B1.3|ap||2|Srpska Varoš 2|75000||1u4|26x|mo
+Apartmani Roki|ap|||Pavkuša|||1uo|25r|mo
+Apartmani Vila Berta Tuzla|ap|||Strajka Mitrovića 48|75000||1uv|2as|mo
+Appartement touristique (nom non renseigné)|ap|||Amalije Lebeničnik 23|75000||1ss|200|mo
+Aqua|ap||||||1qj|2ny|mo
+Avdagic|ap|||Hukići|||1pf|2h1|mo
+Motel (nom non renseigné)|mo||||||1ti|25p|mo
+Nela|ap|||Bulevar 2. korpusa Armije BiH|75000||1sb|26f|mo

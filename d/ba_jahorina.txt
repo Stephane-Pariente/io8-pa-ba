@@ -1,0 +1,42 @@
+@ba_jahorina|43.6|18.4|ba|Jahorina
+Aparthotel Rajska|ap||16|Olimpijska bb|71423||yw|1cl|o
+Aparthotel Centrala|h||||||11n|1a1|o
+Aparthotel Vučko|h||||||11k|1b0|o
+Apartmani Vukadin|h||||||11w|1a3|o
+Bord|h|||Olimpijska 16|71423||112|1b4|o
+Dom Partizan|h|||Olimpijska 66|71423||zi|1b7|o
+Horizont aparthotel|ap||||||yd|1df|o
+Hotel Bistrica|h|||Olimpijska 29|||10f|1d0|o
+Hotel Jahorina|h|||Olimpijska 37|71423||zg|1cz|o
+Hotel Košuta|h|||Olimpijska 3|71423||zy|1cl|o
+Hotel Nebojša|h||||||10o|1ci|o
+Hotel Snješko|h|||Miloša Crnjanskog 15|71423||11v|19u|o
+Hotel Termag|h||||||11k|1ak|o
+Hotel Vila Tamara|h||||||191|14o|o
+Jahorina apartmani Jović|h|||Obućina Bare 76|71423||10v|18f|o
+Kristal|h|||Miloša Crnjanskog 13|71423||11z|19t|o
+Lavina|h|||Olimpijska 44|71423||z1|1cf|o
+Pansion Bella|mh|||Obućina bare 10a|71423||118|18m|o
+Pansion Winter|mh|||Obućina bare 69|71423||10w|18p|o
+Rajska Vrata|mh|||Olimpijska 41|71420||yt|1c9|o
+Rajska dolina|h|||Miloša Crnjanskog 2|71423||12e|1a9|o
+Rajska dolina lux|h||||||12d|19t|o
+Ruski dom|h|||Olimpijska 27|71423||10i|1dc|o
+Snježna kraljica|mh||||||121|1a1|o
+Studio Jahorina|h||||||zo|1cc|o
+Vila Danica|mh||||||10d|195|o
+Šator|h|||Miloša Crnjanskog 143|71423||10l|19f|o
+Apartmani Elbrus|ap||4|Obućina Bare 120|||10j|196|mo
+Alpha Ski Camp|ap||||||18x|14o|mo
+Apartman Jahorinski IZLOG|ap|||Miloša Crnjanskog 51|71423||125|19c|mo
+Apartmani Dvosjed|ap||||||zb|1c1|mo
+BESTBLICK Apartments Jahorina|ap||||||10j|17q|mo
+Chalete Pahulja|ch||||||18m|14v|mo
+Galeria|ap||||||11t|1ag|mo
+Groodvy House|ap|||Olimpijska bb|71423||102|1cz|mo
+Hôtel (nom non renseigné)|h||||||19m|14c|mo
+Jahorinski konaci|ap|||Miloša Crnjanskog 5|71423||11y|1a2|mo
+Pater Pan|ap|||Obućina Bare 107|||10k|18m|mo
+Prijatelji|ap|||Obućina Bare 125|71423||10g|192|mo
+Villa In Jahorina|ap|||Miloša Crnjanskog 55|71423||12e|192|mo
+Villa Marmot|ch||||||112|18y|mo

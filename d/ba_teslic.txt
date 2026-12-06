@@ -1,0 +1,19 @@
+@ba_teslic|44.3|17.2|ba|Teslić
+Hotel "Hajdučke vode"|h|3|22||||2ab|32q|o
+Apolon|h|3|||||2fe|1ct|o
+Caffe EDEN|mh||||||2f1|62h|o
+Hotel Hercegovina|h||||||28s|59a|o
+Hotel Kardial|h||||||28y|58h|o
+Hotel Krajina|h||||||28u|591|o
+Hotel Posavina|h||||||290|58t|o
+Hotel Srbija|h||||||28g|58y|o
+Hotel St. Petar|h||||||2fa|1cs|o
+Jesik|mh|3|||||1js|2e3|o
+Motel Jotan|mo|1|||||2b8|31u|o
+Motel Kiseljak|mo||||||28z|57c|o
+Motel Rođo|mo|||Đulić bb|74270||2as|4rg|o
+VILA GAJ Srebrenik|mh||||||1bv|1vx|o
+Јелић|mh||||||2a8|53g|o
+Трогир|h||||||1fv|4ss|o
+Birko|ap||||||2f2|1dc|mo
+Motel (nom non renseigné)|mo||||||2ge|51f|mo

@@ -1,0 +1,14 @@
+@ba_visoko|43.8|18.0|ba|Visoko
+Apartman Balkan|mh||3|Muzaferija 11|71300||1ha|1c0|o
+Aura City Apartman|mh||1|Branilaca 63|71300||1i5|1bx|o
+Bella|mo|3|||||1hp|1qb|o
+Hostel Restaurant Nihad|ah||||||1ml|19t|o
+Hotel "Piramida Sunca"|mo||||||1h6|1ej|o
+Kula Banjer|mh|||1|71300||1ie|1hl|o
+Motel Breza|mo|||Maršala Tita|||1pf|20j|o
+Villa Irena|mh||||||1ho|1co|o
+Apartman Alijagić|ap|||Ibrahima Hodžića 2|||1ic|1ex|mo
+Appartement touristique (nom non renseigné)|ap||||||1bb|1h4|mo
+Green Forest Visoko|ch|||Biskupići bb|71300||1jm|14e|mo
+Holiday Home Nature Neno, Visoko, Bosnia and Herzegovina|ap||||||1eb|199|mo
+Motel (nom non renseigné)|mo||||||1gi|1ef|mo

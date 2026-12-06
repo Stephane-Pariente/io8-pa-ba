@@ -1,0 +1,4 @@
+@ba_vidovice|44.8|18.4|ba|Vidovice
+Motel Zlatko|mo|||Posavskih branitelja 184|||211|1ft|o
+Janjić's|ap|||Podliparska 11|76275||1ff|2jn|mo
+Koliba Brezova šuma|ch|||Palih boraca 21|76373||1c5|1w7|mo

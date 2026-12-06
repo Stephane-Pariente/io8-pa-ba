@@ -1,0 +1,117 @@
+@ba_meugorje|43.0|17.5|ba|Međugorje
+Hotel Palace Medjugorje|h|4|67|Bana Josipa Jelačića 4|88266||1ge|1eb|o
+Hotel Quercus|h|4|43|Dr. Franje Tuđmana 9|88266||1i2|1ee|o
+Pansion Stipanović|mh||21||88266||1k7|1au|o
+Casa Dela|h||8|Bencuni 19|88266||1ic|1a9|o
+Aldona|mh||||||1gg|1ei|o
+Ana|h|||Kacide 4|||1fm|1dh|o
+Angela|h|||Kacide 2|||1fm|1dg|o
+Antonio|h||||||1hh|1dx|o
+Aurora|h|||25|||1h0|1fh|o
+B&A&J&A d.o.o.|mh|||2|||1g2|1gl|o
+Barbarić|h||||||1hw|1dp|o
+Bevanda|h||||||1ha|1d5|o
+Bojić|mh|||64|||1fl|1d3|o
+Boženka i Ivan|mh||||||1gu|1fl|o
+Chicago|mh||||||1fp|1gi|o
+Cross|mh|||Franjevačkih Mučenika 71|||1fi|1dg|o
+Damar|h|||Fra Slavka Barbarića 16|||1h2|1ep|o
+Dubrovnik|h|||Pape Ivana Pavla II 10|||1h2|1dq|o
+Ero|h|||Kardinala Stepica 49|||1io|1c0|o
+Family|mh|||Fra Vendelina Vasilja 2|88266||1f3|1d0|o
+Fo'Rest village resort|h||||||1ij|193|o
+Franka|mh|||43|||1g0|1dg|o
+Globtour Inn|h|||Bijakovići bb|88266||1gu|1ff|o
+Glorija|h||||||1hi|1du|o
+Gmv|h||||||1i4|1dm|o
+Haus St. Josef|mh|||60|||1fr|1d8|o
+Herceg Etno Selo|h|4|||||1kh|171|o
+Hotel Brotnjo|h||||||1qv|1hw|o
+Hotel Grace|h||||||1hc|1dd|o
+Hotel Herceg|h||||||1ic|1cu|o
+Hotel IN|h||||||1hi|1d3|o
+Hotel Ivanković|h||||||1f0|1fy|o
+Hotel Joy|h||||||1ax|15t|o
+Hotel Marino|h|3|||||1h7|1eg|o
+Hotel Martin|h||||||1hl|1d2|o
+Hotel Matal|h|3|||||1hc|1ef|o
+Hotel Mir|h|3|||||1g5|1fk|o
+Hotel Quattro|h||||||1j2|1bt|o
+Hotel Sole|h|4|||||1iq|1ea|o
+Hotel Wojtyla|h|||Franjevačkih mučenika 28A|88266||1gc|1db|o
+Ihtis|h||||||1iw|1c8|o
+Ita|mh||||||1fo|1g9|o
+Iva|mh|||Franjevačkih Mučenika 17|||1gf|1dn|o
+Jadranka & Jozo|mh|||Pape Ivana Pavla II 82|88266||1i2|1dw|o
+Jana|h|4|||||1gw|1ep|o
+Jarkić|mh|||Fra Slavka Barbarića 54|||1g2|1fy|o
+Jelka|mh|||Podbrdo 20|||1ec|1fe|o
+Jerko|h|||23|||1gd|1dn|o
+Karolinapen|mh||||||1en|1ci|o
+Kata|mh|||Fra Slavka Barbarića 13|||1h5|1ep|o
+Klara|mh||||||1fj|1d0|o
+Krstine|h|||65 65|88266||1kz|19p|o
+Laudato|h||||||1eg|1fh|o
+Leone|h||||||1gv|1ec|o
+Luburić|h|3|||||1jt|1bx|o
+Luna|h||||||1h3|1ez|o
+Magnificat|h||||||1dh|1f0|o
+Marben|h||||||1hm|1df|o
+Matali|mh||||||1i2|1dt|o
+Medić|mh||||||1gn|1du|o
+Medjugorje Hotel & Spa|h|||Fra Slavka Barbarića 29|88266||1h0|1fp|o
+Merci|h|||45|||1fy|1di|o
+Milina|h|||7|||1hh|1e0|o
+Mir|mh||||||1ic|1dd|o
+Mts|h||||||1ht|1dr|o
+Nicola|h|4|||||1y9|1ng|o
+Obala|mh||||||1h8|1da|o
+Olea Vitis|h||||||1iq|1c5|o
+Olivia|h|||52|||1fy|1db|o
+Orbis 2|h||||||1gh|1dr|o
+Orbis 3|h||||||1gx|1dt|o
+Pansion "NN"|h|||Franjevačkih mučenika 12|88266||1gm|1df|o
+Pansion Ambro|h||||||1im|1cc|o
+Pansion Bencun|h|3|||||1if|18k|o
+Pansion Cago|mo|||Franjevačkih mučenika 28|88266||1ga|1dg|o
+Pansion Ivan|h||||||1j2|1bo|o
+Pansion Ivona|h||||||1ij|1ag|o
+Pansion Maglica|mh|||Franjevačkih mučenika 66|88266||1fk|1d1|o
+Pansion Nada|h||||||1ga|1dn|o
+Pansion Porta|h||||||1it|1ao|o
+Pension Camera Ljubica|mh||||||1iu|197|o
+Pero šego|mh|||51|||1fv|1dg|o
+Pervan|h|5|||||1gk|1e1|o
+Phoenix|h||||||1i8|1dv|o
+Primorac|h||||||1hu|1du|o
+Restaurant - pansion Palma|h|||33|||1g7|1dl|o
+Rooms Sole correct location|mh||||||1hw|1ca|o
+Rosanda|h||||||1i1|1dm|o
+Slavonija|mh|||1|||1fx|1gi|o
+Soldo|h||||||1it|18q|o
+St. Nicola|h|||38|||1gn|1fh|o
+Sulic|h||||||1hd|1ek|o
+Tau|h||||||1fi|1dp|o
+Toni|h|||55|||1fs|1de|o
+Vesna|h|||19|||1ge|1dv|o
+Villa Aurora|h|3|||||1if|184|o
+Villa Gabriel|h|||Fra Vendelina Vasilja 1|88266||1f3|1cw|o
+Villa M|h||||||1fo|1cj|o
+Villa Monaco|h||||||1q6|1di|o
+Villa Monaco|h|||Fra Vendelina Vasilja 9|88266||1ez|1cu|o
+Villa Pace|h||||||1gu|1eh|o
+Villa Regina Hotel|h||||||1hd|1dd|o
+Villa San Antonio|h|||Bana Josipa Jelačića 9|88266||1gk|1ek|o
+Villa Santa Maria Međugorje|h|4||Dr. Franje Tuđmana 7|88266||1i3|1eb|o
+dental grace|h||||||1hi|1ds|o
+hotel dina|h||||||1hf|1d7|o
+Željko|h||||||1fn|1ct|o
+Apartments Laura|ap|||Vukovarska 26c|88266||1hg|1eh|mo
+Beno|ap||||||1ha|1dk|mo
+Glory|ch|3|||||1i6|183|mo
+Ivanka & Rajko Elez|ch||||||1h7|16i|mo
+Pansion Panna Marija|ch||||||1fr|1j6|mo
+Slapovi|ch||||||18f|tn|mo
+Villa Zovko|ch||||||1hu|16q|mo
+Vinoteka Dodig|ch||||||1kb|19s|mo
+villa Mia|ap||||||1h4|1cy|mo

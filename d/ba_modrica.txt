@@ -1,0 +1,9 @@
+@ba_modrica|44.7|18.1|ba|Modriča
+Dvorac|h|||Cara Lazara|74480||20k|1gm|o
+Hotel ATHOS|h||||||22h|1id|o
+Hotel Plaža|h||||||2sl|2ut|o
+Hotel i destilerija Monogram|h||||||1pw|26c|o
+Konak|h|||Husein Kapetana Gradaščevića 92|76250||1ds|2hd|o
+Motel Bellevu|mo||||74480||23d|1da|o
+Nova Lađa|mo||||||32y|1pc|o
+Ranč Ristić|ap||4|Ždreban bb|74480||1jc|26w|mo

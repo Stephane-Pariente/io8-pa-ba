@@ -1,0 +1,17 @@
+@ba_busovaca|43.8|17.6|ba|Busovača
+City Code Hotel|h||||||32w|2cl|o
+Gajba|h|||9|||31z|2dx|o
+Hotel "Tisa"|h||||||29v|288|o
+Hotel Dubrovnik|h||||||33y|2db|o
+Hotel Zenica|h||||||346|2er|o
+Internacional|h||||||34x|2dq|o
+Motel Bor|mo||||||2o2|1jd|o
+Motel Richi|mo||||||352|2d5|o
+Motel Sunce|mo|||Kaonik|72260||2jx|243|o
+Pansion Mečava|mh|||Busovačke Staje|72260||20l|1kq|o
+Reumal|h||||||19n|2bj|o
+Rudar|h||||||33w|2bw|o
+Ski Mići|mh|||Busovačke Staje|72260||20n|1ks|o
+Chalet (nom non renseigné)|ch||||||17y|169|mo
+Chalet (nom non renseigné)|ch||||||18e|16e|mo
+Hôtel (nom non renseigné)|h||||||33y|2dc|mo

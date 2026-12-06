@@ -1,0 +1,15 @@
+@ba_istocnosarajevo|43.7|18.2|ba|Istočno Sarajevo
+Apartment Istočno Sarajevo 2|mh|||Hilandarska 7|||xc|19s|o
+Apartment Veletić Istočno Sarajevo|mh|||Aerodromska 33|||u0|140|o
+Barka|mo||||||u2|13w|o
+Green Garden|mo||||||11t|19l|o
+Hotel "Beograd"|h||||||ww|17e|o
+Hotel BOB|h|||Vojvode Momčila Đujića 46a|71123||13h|1lq|o
+Hotel Espana|h|||Ive Andrićа|71123||zh|1a3|o
+M3|h||||||tv|14a|o
+Motel Imzit|mo||||||110|155|o
+Motel Topalović|mo|||Vuka Karadžića 14|71123||zb|1by|o
+Pansion Harmony|h||||||14d|1iu|o
+Veljine|mo||||||yu|19j|o
+Apartment MIA|ap||2|Dabrobosanska 17|71123||yt|17h|mo
+Apartmani Lana (correct location)|ap|||Ferida Srnje 16|71000||11z|18f|mo

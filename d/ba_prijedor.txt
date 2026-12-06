@@ -1,0 +1,12 @@
+@ba_prijedor|44.8|16.3|ba|Prijedor
+Hotel Bijele vode|h|4|31||||1nm|4q8|o
+Arena - Novi Grad|h||||||29j|th|o
+Bomar|h||||||yc|4qc|o
+Hotel Brčko Gas|mo||||||1ek|368|o
+Hotel Prijedor|h||||||1cb|34m|o
+La pont|h||||||1cf|346|o
+Motel Atlantis|mo|||1. Maja 24|79101||1cp|3bx|o
+Peti Neplan|mo||||||xq|4sa|o
+Apartman Nives 1|ap||1|Славка Родића / Slavka Rodića 2|79000||1ev|38z|mo
+Hôtel (nom non renseigné)|h||||||1nm|4oh|mo
+Maison d'hôtes (nom non renseigné)|mh|||bb|||1ay|3h9|mo

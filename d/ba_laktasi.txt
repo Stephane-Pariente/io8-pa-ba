@@ -1,0 +1,14 @@
+@ba_laktasi|44.7|17.1|ba|Laktaši
+Hotel San|h|4|72|Karađorđeva 44|78250||1kr|1k8|o
+Hotel Pasha|h|3|16|Omladinska 8|78250||1ek|1g0|o
+Hotel Braća Đukić|h||13||||1d5|25n|o
+Motel Antic's|mo|3|9|Omladinska 160|78250||1ig|1ip|o
+Hotel Bijeli dvor|h|3||Svetosavska 136|78250||1co|1eo|o
+Hotel Laktaši|h|4||Karađorđeva 37|78250||1km|1j3|o
+Hotel Vila Viktorija|h|4||Cara Dušana 53|78250||151|107|o
+Hotel Ćubić|h|3||Svetosavska 227|78250||1bg|1de|o
+Kaldera Boutique Hotel|h|||Ulica XVI krajiške motorizovane brigade 103|78250||1zj|1oc|o
+Motel Bomi|mo|3||Prijedorska 2|78250||15p|109|o
+Motel Jezero|mo|3|||||16w|10s|o
+Vikendica Bojan|mh||||||1au|234|o
+Motel (nom non renseigné)|mo||||||1cn|1eo|mo

@@ -1,0 +1,14 @@
+@ba_livno|43.6|16.6|ba|Livno
+Motel Bacchus|mo||18|Drinova Međa bb|80101||1jj|32v|o
+Motel Vujeva|mo||10||80101||1vc|2u7|o
+Dinara|h|||Trg branitelja Livna 18|||1r9|34b|o
+Heidi|mo||||||1ev|19g|o
+Hotel Park|h||||||1qe|33h|o
+Motel Panorama|mo||||80101||1kq|31r|o
+Novitas|h|3|||||1pl|322|o
+Apartman Lucija|ap|||Bugojanska 2|80101||1q7|367|mo
+Apartman Luka|ap|||Fra Eugena Matića 17|80101||1po|377|mo
+Apartman Zdenka|ap||||||1oy|2v0|mo
+Appartement touristique (nom non renseigné)|ap||||||1po|377|mo
+Duman|ap||||||1sa|35c|mo
+MaToni Apartment|ap||||||1pz|35h|mo

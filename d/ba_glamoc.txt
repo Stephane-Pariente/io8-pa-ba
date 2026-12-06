@@ -1,0 +1,6 @@
+@ba_glamoc|43.9|16.7|ba|Glamoč
+Hotel Split|h|||Trg zrtava fašističkog terora 29|80230||13z|15m|o
+Hotel restoran Split|h|||Trg zrtava fašističkog terora 29|80230||13z|15m|o
+Appartement touristique (nom non renseigné)|ap||||||134|18e|mo
+Etno selo Nenadić|ap||||||133|18d|mo
+Lake Bungalows Glamoč|ch||||||116|1ct|mo

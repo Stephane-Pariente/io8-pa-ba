@@ -1,0 +1,12 @@
+@ba_gorazde|43.5|18.7|ba|Goražde
+Ambasador|mh|||Šukrije Kukavice 82|73000||1aa|237|o
+Bijele Vode|h||||||1r8|1or|o
+Dola|mh||||||15n|197|o
+Drinska Bašta|mh||||73000||19b|23f|o
+Hotel Behar|h|||Alije Hodžića|73000||1af|245|o
+Kod Sese|mh|||Šukrije Kukavice|73000||19y|22p|o
+Motel "Jagodić"|mo||||||1gy|306|o
+Pansion Rasadnik|mh||||||18w|25m|o
+Somun|mh||||||1ap|240|o
+Vikend kuća "Brdo"|mh||||||15u|1h0|o
+Motel (nom non renseigné)|mo||||||1b4|23w|mo

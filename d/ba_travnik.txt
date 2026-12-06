@@ -1,0 +1,17 @@
+@ba_travnik|44.0|17.4|ba|Travnik
+Aba|mo|3|||||1rf|23n|o
+Hotel "Novi Travnik"|h||||||1c1|215|o
+Hotel IUT|h|3|||||1r3|1wf|o
+Lipa|h||||||1r2|20j|o
+Motel "Andrija"|mo||||||1dw|21x|o
+Oniks|mh||||||1r0|237|o
+Pansion Biletići|mo||||||2ff|1ca|o
+Pansion Vlašić Ski|mo||||||2fc|1c7|o
+Vezir Palace|h||||||1rr|22z|o
+Apartmani Smreka Vlašić|ap|||Babanovac|72270||2fc|1cr|mo
+Apartment Adi|ap||||||1qw|224|mo
+Appartement touristique (nom non renseigné)|ap|||Varoš 10|72270||1r4|231|mo
+Leipzig Square Apartment|ap|||Prnjavor 22|72270||1r3|20a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1en|232|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o8|1v6|mo
+Panorama Travnik|ap|||Gornje Osoje 15|||1r7|23v|mo

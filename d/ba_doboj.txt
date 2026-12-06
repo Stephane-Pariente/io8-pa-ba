@@ -1,0 +1,19 @@
+@ba_doboj|44.4|17.8|ba|Doboj
+Bistrica|mo||||||1d3|29z|o
+Hotel AA Jelah|h||||||1z4|19a|o
+Hotel Brčko gas|h||||||2ii|25y|o
+Hotel Galeb|h||||||14s|2b8|o
+Hotel INTEGRA|h||||||2it|24y|o
+Hotel Park|h|4||Kneza Lazara 1|74000||2kb|26x|o
+Hotel Split|h||||||235|1k5|o
+Motel Gajić|mo||||||3id|205|o
+Ukus Hotel & Boutique|h||||||1q6|1js|o
+Nordsee Holzhaus|ap||2||||3iy|2o9|mo
+Apartmani Kuzmanovic stan na dan|ap||||||2li|27t|mo
+Apartment Katarina|ap|||Busletic BB, Doboj 74000|74000||37r|290|mo
+Apartment Lara|ap|||Svetog Save 31|74000||2jz|27m|mo
+Chalet (nom non renseigné)|ch||||||3l6|1yo|mo
+Chalet (nom non renseigné)|ch||||||22d|1ag|mo
+Laura|ap|||Svetog Save|||2k0|27m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2kw|23o|mo
+Motel (nom non renseigné)|mo||||||2p1|2a2|mo
